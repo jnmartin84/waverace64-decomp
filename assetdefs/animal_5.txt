@@ -1,0 +1,9 @@
+rom 0x3EF030 0x3EF8C0 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx animal_5_vtx_0000
+0x000040 vtx animal_5_vtx_0040
+0x000080 tex RGBA16 64 16 animal_5_tex_0080
+0x000880 tex RGBA16 16 32 animal_5_tex_0880
+0x000C80 gfx animal_5_dl_0C80
+0x000D50 gfx animal_5_dl_0D50

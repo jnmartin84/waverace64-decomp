@@ -1,0 +1,93 @@
+rom 0x234420 0x241070 mio0
+base 0x0D000000
+uses segment1
+0x000000 tex RGBA16 64 32 course_ceremony_tex_0000
+0x001000 tex RGBA16 64 32 course_ceremony_tex_1000
+0x002000 tex RGBA16 128 16 course_ceremony_tex_2000
+0x003000 tex RGBA16 64 32 course_ceremony_tex_3000
+0x004000 tex RGBA16 64 32 course_ceremony_tex_4000
+0x005000 tex RGBA16 64 32 course_ceremony_tex_5000
+0x006000 tex RGBA16 64 32 course_ceremony_tex_6000
+0x007000 tex RGBA16 64 32 course_ceremony_tex_7000
+0x008000 tex RGBA16 64 32 course_ceremony_tex_8000
+0x009000 tex RGBA16 64 32 course_ceremony_tex_9000
+0x00A000 tex RGBA16 32 32 course_ceremony_tex_A000
+0x00A800 tex RGBA16 64 32 course_ceremony_tex_A800
+0x00B800 tex RGBA16 64 32 course_ceremony_tex_B800
+0x00C800 tex RGBA16 32 32 course_ceremony_tex_C800
+0x00D000 tex RGBA16 16 16 course_ceremony_tex_D000
+0x00D200 tex RGBA16 32 32 course_ceremony_tex_D200
+0x00DA00 tex RGBA16 32 32 course_ceremony_tex_DA00
+0x00E200 tex RGBA16 32 32 course_ceremony_tex_E200
+0x00EA00 tex RGBA16 32 32 course_ceremony_tex_EA00
+0x00F200 tex RGBA16 32 64 course_ceremony_tex_F200
+0x010200 tex RGBA16 32 64 course_ceremony_tex_10200
+0x011200 tex RGBA16 32 64 course_ceremony_tex_11200
+0x012200 tex RGBA16 32 64 course_ceremony_tex_12200
+0x013200 tex RGBA16 64 32 course_ceremony_tex_13200
+0x014200 tex RGBA16 32 64 course_ceremony_tex_14200
+0x015200 tex RGBA16 32 32 course_ceremony_tex_15200
+0x015A00 vtx course_ceremony_vtx_15A00
+0x015C00 vtx course_ceremony_vtx_15C00
+0x015C90 vtx course_ceremony_vtx_15C90
+0x015D20 vtx course_ceremony_vtx_15D20
+0x015E80 vtx course_ceremony_vtx_15E80
+0x0160A0 vtx course_ceremony_vtx_160A0
+0x0162A0 vtx course_ceremony_vtx_162A0
+0x016620 vtx course_ceremony_vtx_16620
+0x016860 vtx course_ceremony_vtx_16860
+0x016970 vtx course_ceremony_vtx_16970
+0x016B70 vtx course_ceremony_vtx_16B70
+0x016BF0 vtx course_ceremony_vtx_16BF0
+0x016C60 vtx course_ceremony_vtx_16C60
+0x016DE0 vtx course_ceremony_vtx_16DE0
+0x016F30 vtx course_ceremony_vtx_16F30
+0x016F70 vtx course_ceremony_vtx_16F70
+0x016FF0 vtx course_ceremony_vtx_16FF0
+0x017070 vtx course_ceremony_vtx_17070
+0x0170B0 vtx course_ceremony_vtx_170B0
+0x017130 vtx course_ceremony_vtx_17130
+0x0171F0 vtx course_ceremony_vtx_171F0
+0x017270 vtx course_ceremony_vtx_17270
+0x0172B0 vtx course_ceremony_vtx_172B0
+0x017330 vtx course_ceremony_vtx_17330
+0x017370 vtx course_ceremony_vtx_17370
+0x017430 vtx course_ceremony_vtx_17430
+0x0174F0 vtx course_ceremony_vtx_174F0
+0x017570 vtx course_ceremony_vtx_17570
+0x0175F0 vtx course_ceremony_vtx_175F0
+0x017630 vtx course_ceremony_vtx_17630
+0x017670 vtx course_ceremony_vtx_17670
+0x017850 vtx course_ceremony_vtx_17850
+0x0178D0 vtx course_ceremony_vtx_178D0
+0x0178F0 vtx course_ceremony_vtx_178F0
+0x017A70 vtx course_ceremony_vtx_17A70
+0x017AD0 vtx course_ceremony_vtx_17AD0
+0x017B90 vtx course_ceremony_vtx_17B90
+0x017C50 vtx course_ceremony_vtx_17C50
+0x017D10 vtx course_ceremony_vtx_17D10
+0x017F10 vtx course_ceremony_vtx_17F10
+0x017F90 vtx course_ceremony_vtx_17F90
+0x018000 vtx course_ceremony_vtx_18000
+0x018180 vtx course_ceremony_vtx_18180
+0x0182C0 vtx course_ceremony_vtx_182C0
+0x0184C0 vtx course_ceremony_vtx_184C0
+0x018540 vtx course_ceremony_vtx_18540
+0x0185A0 vtx course_ceremony_vtx_185A0
+0x018720 vtx course_ceremony_vtx_18720
+0x018840 vtx course_ceremony_vtx_18840
+0x018900 vtx course_ceremony_vtx_18900
+0x018C80 vtx course_ceremony_vtx_18C80
+0x018D30 vtx course_ceremony_vtx_18D30
+0x018E00 vtx course_ceremony_vtx_18E00
+0x018E20 vtx course_ceremony_vtx_18E20
+0x018E30 vtx course_ceremony_vtx_18E30
+0x018E40 vtx course_ceremony_vtx_18E40
+0x018F10 vtx course_ceremony_vtx_18F10
+0x019020 vtx course_ceremony_vtx_19020
+0x019090 vtx course_ceremony_vtx_19090
+0x019150 gfx course_ceremony_dl_19150
+0x019AC8 gfx course_ceremony_dl_19AC8
+0x019AE0 gfx course_ceremony_dl_19AE0
+0x01AD10 gfx course_ceremony_dl_1AD10
+0x01AD28 lights1 course_ceremony_lights_1AD28

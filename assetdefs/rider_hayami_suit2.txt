@@ -1,0 +1,128 @@
+rom 0x3AB060 0x3B3EB0 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx rider_hayami_suit2_vtx_0000
+0x000100 vtx rider_hayami_suit2_vtx_0100
+0x000160 vtx rider_hayami_suit2_vtx_0160
+0x000190 vtx rider_hayami_suit2_vtx_0190
+0x0001D0 vtx rider_hayami_suit2_vtx_01D0
+0x000240 vtx rider_hayami_suit2_vtx_0240
+0x000270 vtx rider_hayami_suit2_vtx_0270
+0x0002B0 vtx rider_hayami_suit2_vtx_02B0
+0x0002F0 vtx rider_hayami_suit2_vtx_02F0
+0x000320 vtx rider_hayami_suit2_vtx_0320
+0x0003F0 vtx rider_hayami_suit2_vtx_03F0
+0x000550 vtx rider_hayami_suit2_vtx_0550
+0x000640 vtx rider_hayami_suit2_vtx_0640
+0x000680 vtx rider_hayami_suit2_vtx_0680
+0x0006F0 vtx rider_hayami_suit2_vtx_06F0
+0x000750 vtx rider_hayami_suit2_vtx_0750
+0x0007E0 vtx rider_hayami_suit2_vtx_07E0
+0x000820 vtx rider_hayami_suit2_vtx_0820
+0x0008E0 vtx rider_hayami_suit2_vtx_08E0
+0x000930 vtx rider_hayami_suit2_vtx_0930
+0x000980 vtx rider_hayami_suit2_vtx_0980
+0x0009E0 vtx rider_hayami_suit2_vtx_09E0
+0x000A40 vtx rider_hayami_suit2_vtx_0A40
+0x000B30 vtx rider_hayami_suit2_vtx_0B30
+0x000BF0 vtx rider_hayami_suit2_vtx_0BF0
+0x000C40 vtx rider_hayami_suit2_vtx_0C40
+0x000C80 vtx rider_hayami_suit2_vtx_0C80
+0x000CC0 vtx rider_hayami_suit2_vtx_0CC0
+0x000D70 vtx rider_hayami_suit2_vtx_0D70
+0x000E20 vtx rider_hayami_suit2_vtx_0E20
+0x000E70 vtx rider_hayami_suit2_vtx_0E70
+0x000EF0 vtx rider_hayami_suit2_vtx_0EF0
+0x000FA0 vtx rider_hayami_suit2_vtx_0FA0
+0x000FE0 vtx rider_hayami_suit2_vtx_0FE0
+0x001020 vtx rider_hayami_suit2_vtx_1020
+0x001080 vtx rider_hayami_suit2_vtx_1080
+0x0010C0 vtx rider_hayami_suit2_vtx_10C0
+0x001100 vtx rider_hayami_suit2_vtx_1100
+0x001140 vtx rider_hayami_suit2_vtx_1140
+0x001180 vtx rider_hayami_suit2_vtx_1180
+0x0011C0 vtx rider_hayami_suit2_vtx_11C0
+0x0012A0 vtx rider_hayami_suit2_vtx_12A0
+0x001420 vtx rider_hayami_suit2_vtx_1420
+0x001470 vtx rider_hayami_suit2_vtx_1470
+0x0014C0 vtx rider_hayami_suit2_vtx_14C0
+0x001500 vtx rider_hayami_suit2_vtx_1500
+0x001540 vtx rider_hayami_suit2_vtx_1540
+0x001580 vtx rider_hayami_suit2_vtx_1580
+0x0015E0 vtx rider_hayami_suit2_vtx_15E0
+0x001780 tex CI8 64 32 rider_hayami_suit2_tex_1780
+0x001F80 tex CI8 32 64 rider_hayami_suit2_tex_1F80
+0x002780 tex CI8 16 32 rider_hayami_suit2_tex_2780
+0x002980 tex CI8 16 64 rider_hayami_suit2_tex_2980
+0x002D80 tex CI8 16 16 rider_hayami_suit2_tex_2D80
+0x002E80 tex CI8 16 16 rider_hayami_suit2_tex_2E80
+0x002F80 tex CI8 16 16 rider_hayami_suit2_tex_2F80
+0x003080 tex CI8 16 16 rider_hayami_suit2_tex_3080
+0x003180 tex CI8 64 32 rider_hayami_suit2_tex_3180
+0x003980 tex CI8 64 32 rider_hayami_suit2_tex_3980
+0x004180 tex CI8 64 32 rider_hayami_suit2_tex_4180
+0x004980 tex CI8 32 32 rider_hayami_suit2_tex_4980
+0x004D80 tex CI8 32 32 rider_hayami_suit2_tex_4D80
+0x005180 tex CI8 32 32 rider_hayami_suit2_tex_5180
+0x005580 tex CI8 32 32 rider_hayami_suit2_tex_5580
+0x005980 tlut rider_hayami_suit2_tlut_5980
+0x005B80 tex CI8 8 1 rider_hayami_suit2_tex_5B80
+0x005B88 tex CI8 32 32 rider_hayami_suit2_tex_5B88
+0x005F88 tex CI8 64 32 rider_hayami_suit2_tex_5F88
+0x006788 tex CI8 32 32 rider_hayami_suit2_tex_6788
+0x006B88 tex CI8 32 32 rider_hayami_suit2_tex_6B88
+0x006F88 tex CI8 32 32 rider_hayami_suit2_tex_6F88
+0x007388 tlut rider_hayami_suit2_tlut_7388
+0x007588 tex CI8 8 1 rider_hayami_suit2_tex_7588
+0x007590 tex CI8 16 64 rider_hayami_suit2_tex_7590
+0x007990 tex CI8 16 32 rider_hayami_suit2_tex_7990
+0x007B90 tex CI8 32 64 rider_hayami_suit2_tex_7B90
+0x008390 tex CI8 32 32 rider_hayami_suit2_tex_8390
+0x008790 tex CI8 64 32 rider_hayami_suit2_tex_8790
+0x008F90 tex CI8 64 32 rider_hayami_suit2_tex_8F90
+0x009790 tex CI8 16 16 rider_hayami_suit2_tex_9790
+0x009890 tex CI8 32 16 rider_hayami_suit2_tex_9890
+0x009A90 tlut rider_hayami_suit2_tlut_9A90
+0x009C90 tex CI8 16 32 rider_hayami_suit2_tex_9C90
+0x009E90 tex CI8 32 64 rider_hayami_suit2_tex_9E90
+0x00A690 tex CI8 16 32 rider_hayami_suit2_tex_A690
+0x00A890 tex CI8 32 32 rider_hayami_suit2_tex_A890
+0x00AC90 tex CI8 32 32 rider_hayami_suit2_tex_AC90
+0x00B090 tex CI8 32 32 rider_hayami_suit2_tex_B090
+0x00B490 tex CI8 16 16 rider_hayami_suit2_tex_B490
+0x00B590 tex CI8 64 32 rider_hayami_suit2_tex_B590
+0x00BD90 tex CI8 64 32 rider_hayami_suit2_tex_BD90
+0x00C590 tex CI8 64 32 rider_hayami_suit2_tex_C590
+0x00CD90 tex CI8 64 32 rider_hayami_suit2_tex_CD90
+0x00D590 tex CI8 16 32 rider_hayami_suit2_tex_D590
+0x00D790 tex CI8 32 64 rider_hayami_suit2_tex_D790
+0x00DF90 tex CI8 16 32 rider_hayami_suit2_tex_DF90
+0x00E190 tex CI8 16 32 rider_hayami_suit2_tex_E190
+0x00E390 tex CI8 64 32 rider_hayami_suit2_tex_E390
+0x00EB90 tex CI8 32 32 rider_hayami_suit2_tex_EB90
+0x00EF90 tex CI8 32 32 rider_hayami_suit2_tex_EF90
+0x00F390 tlut rider_hayami_suit2_tlut_F390
+0x00F590 gfx rider_hayami_suit2_forearm_dl
+0x00F668 gfx rider_hayami_suit2_dl_F668
+0x00F6A8 gfx rider_hayami_suit2_foot_dl
+0x00F808 gfx rider_hayami_suit2_dl_F808
+0x00F848 gfx rider_hayami_suit2_hand_dl
+0x00F9A8 gfx rider_hayami_suit2_dl_F9A8
+0x00F9E8 gfx rider_hayami_suit2_shin_dl
+0x00FAF0 gfx rider_hayami_suit2_dl_FAF0
+0x00FB30 gfx rider_hayami_suit2_thigh_dl
+0x00FC18 gfx rider_hayami_suit2_dl_FC18
+0x00FC58 gfx rider_hayami_suit2_upper_arm_dl
+0x00FD40 gfx rider_hayami_suit2_dl_FD40
+0x00FD80 gfx rider_hayami_suit2_pelvis_dl
+0x00FF70 gfx rider_hayami_suit2_dl_FF70
+0x00FFB0 gfx rider_hayami_suit2_torso_dl
+0x010260 gfx rider_hayami_suit2_dl_10260
+0x0102A0 gfx rider_hayami_suit2_head_dl
+0x0106B0 gfx rider_hayami_suit2_dl_106B0
+0x0106F0 gfx rider_hayami_suit2_steering_dl
+0x010868 gfx rider_hayami_suit2_dl_10868
+0x0108A8 gfx rider_hayami_suit2_hull_dl
+0x010D80 gfx rider_hayami_suit2_dl_10D80
+0x010DC0 gfx rider_hayami_suit2_handlebar_dl
+0x010EB0 gfx rider_hayami_suit2_dl_10EB0

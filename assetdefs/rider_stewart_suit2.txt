@@ -1,0 +1,155 @@
+rom 0x3B8900 0x3C15F0 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx rider_stewart_suit2_vtx_0000
+0x0000B0 vtx rider_stewart_suit2_vtx_00B0
+0x000100 vtx rider_stewart_suit2_vtx_0100
+0x000160 vtx rider_stewart_suit2_vtx_0160
+0x0001A0 vtx rider_stewart_suit2_vtx_01A0
+0x0001D0 vtx rider_stewart_suit2_vtx_01D0
+0x000210 vtx rider_stewart_suit2_vtx_0210
+0x000270 vtx rider_stewart_suit2_vtx_0270
+0x0002B0 vtx rider_stewart_suit2_vtx_02B0
+0x0002F0 vtx rider_stewart_suit2_vtx_02F0
+0x000370 vtx rider_stewart_suit2_vtx_0370
+0x0003E0 vtx rider_stewart_suit2_vtx_03E0
+0x000410 vtx rider_stewart_suit2_vtx_0410
+0x000480 vtx rider_stewart_suit2_vtx_0480
+0x000540 vtx rider_stewart_suit2_vtx_0540
+0x000570 vtx rider_stewart_suit2_vtx_0570
+0x0005D0 vtx rider_stewart_suit2_vtx_05D0
+0x000630 vtx rider_stewart_suit2_vtx_0630
+0x000670 vtx rider_stewart_suit2_vtx_0670
+0x0006D0 vtx rider_stewart_suit2_vtx_06D0
+0x000730 vtx rider_stewart_suit2_vtx_0730
+0x0007D0 vtx rider_stewart_suit2_vtx_07D0
+0x000810 vtx rider_stewart_suit2_vtx_0810
+0x0008D0 vtx rider_stewart_suit2_vtx_08D0
+0x000920 vtx rider_stewart_suit2_vtx_0920
+0x000980 vtx rider_stewart_suit2_vtx_0980
+0x0009E0 vtx rider_stewart_suit2_vtx_09E0
+0x000AD0 vtx rider_stewart_suit2_vtx_0AD0
+0x000B20 vtx rider_stewart_suit2_vtx_0B20
+0x000B70 vtx rider_stewart_suit2_vtx_0B70
+0x000BE0 vtx rider_stewart_suit2_vtx_0BE0
+0x000C50 vtx rider_stewart_suit2_vtx_0C50
+0x000CA0 vtx rider_stewart_suit2_vtx_0CA0
+0x000D90 vtx rider_stewart_suit2_vtx_0D90
+0x000E50 vtx rider_stewart_suit2_vtx_0E50
+0x000EC0 vtx rider_stewart_suit2_vtx_0EC0
+0x000F00 vtx rider_stewart_suit2_vtx_0F00
+0x000F40 vtx rider_stewart_suit2_vtx_0F40
+0x000FC0 vtx rider_stewart_suit2_vtx_0FC0
+0x001010 vtx rider_stewart_suit2_vtx_1010
+0x0010C0 vtx rider_stewart_suit2_vtx_10C0
+0x001160 vtx rider_stewart_suit2_vtx_1160
+0x0011E0 vtx rider_stewart_suit2_vtx_11E0
+0x001220 vtx rider_stewart_suit2_vtx_1220
+0x001290 vtx rider_stewart_suit2_vtx_1290
+0x0012F0 vtx rider_stewart_suit2_vtx_12F0
+0x001330 vtx rider_stewart_suit2_vtx_1330
+0x001370 vtx rider_stewart_suit2_vtx_1370
+0x0013B0 vtx rider_stewart_suit2_vtx_13B0
+0x0013F0 vtx rider_stewart_suit2_vtx_13F0
+0x001430 vtx rider_stewart_suit2_vtx_1430
+0x001510 vtx rider_stewart_suit2_vtx_1510
+0x001690 vtx rider_stewart_suit2_vtx_1690
+0x0016E0 vtx rider_stewart_suit2_vtx_16E0
+0x001730 vtx rider_stewart_suit2_vtx_1730
+0x001770 vtx rider_stewart_suit2_vtx_1770
+0x0017B0 vtx rider_stewart_suit2_vtx_17B0
+0x0017F0 vtx rider_stewart_suit2_vtx_17F0
+0x001850 vtx rider_stewart_suit2_vtx_1850
+0x0019F0 tex CI8 32 32 rider_stewart_suit2_tex_19F0
+0x001DF0 tex CI8 32 32 rider_stewart_suit2_tex_1DF0
+0x0021F0 tex CI8 32 64 rider_stewart_suit2_tex_21F0
+0x0029F0 tex CI8 16 32 rider_stewart_suit2_tex_29F0
+0x002BF0 tex CI8 16 64 rider_stewart_suit2_tex_2BF0
+0x002FF0 tex CI8 16 16 rider_stewart_suit2_tex_2FF0
+0x0030F0 tex CI8 16 16 rider_stewart_suit2_tex_30F0
+0x0031F0 tex CI8 16 16 rider_stewart_suit2_tex_31F0
+0x0032F0 tex CI8 16 16 rider_stewart_suit2_tex_32F0
+0x0033F0 tex CI8 32 32 rider_stewart_suit2_tex_33F0
+0x0037F0 tex CI8 32 32 rider_stewart_suit2_tex_37F0
+0x003BF0 tex CI8 32 32 rider_stewart_suit2_tex_3BF0
+0x003FF0 tex CI8 32 32 rider_stewart_suit2_tex_3FF0
+0x0043F0 tex CI8 32 32 rider_stewart_suit2_tex_43F0
+0x0047F0 tex CI8 32 32 rider_stewart_suit2_tex_47F0
+0x004BF0 tex CI8 32 32 rider_stewart_suit2_tex_4BF0
+0x004FF0 tex CI8 32 32 rider_stewart_suit2_tex_4FF0
+0x0053F0 tex CI8 32 32 rider_stewart_suit2_tex_53F0
+0x0057F0 tex CI8 32 32 rider_stewart_suit2_tex_57F0
+0x005BF0 tlut rider_stewart_suit2_tlut_5BF0
+0x005DF0 tex CI8 8 1 rider_stewart_suit2_tex_5DF0
+0x005DF8 tex CI8 64 32 rider_stewart_suit2_tex_5DF8
+0x0065F8 tex CI8 32 32 rider_stewart_suit2_tex_65F8
+0x0069F8 tex CI8 32 32 rider_stewart_suit2_tex_69F8
+0x006DF8 tex CI8 32 32 rider_stewart_suit2_tex_6DF8
+0x0071F8 tex CI8 32 32 rider_stewart_suit2_tex_71F8
+0x0075F8 tlut rider_stewart_suit2_tlut_75F8
+0x0077F8 tex CI8 32 32 rider_stewart_suit2_tex_77F8
+0x007BF8 tex CI8 32 32 rider_stewart_suit2_tex_7BF8
+0x007FF8 tlut rider_stewart_suit2_tlut_7FF8
+0x0081F8 tex CI8 8 1 rider_stewart_suit2_tex_81F8
+0x008200 tex CI8 16 64 rider_stewart_suit2_tex_8200
+0x008600 tex CI8 32 32 rider_stewart_suit2_tex_8600
+0x008A00 tex CI8 32 32 rider_stewart_suit2_tex_8A00
+0x008E00 tex CI8 16 32 rider_stewart_suit2_tex_8E00
+0x009000 tex CI8 64 32 rider_stewart_suit2_tex_9000
+0x009800 tex CI8 64 32 rider_stewart_suit2_tex_9800
+0x00A000 tex CI8 16 16 rider_stewart_suit2_tex_A000
+0x00A100 tex CI8 32 16 rider_stewart_suit2_tex_A100
+0x00A300 tlut rider_stewart_suit2_tlut_A300
+0x00A500 tex CI8 16 32 rider_stewart_suit2_tex_A500
+0x00A700 tex CI8 16 64 rider_stewart_suit2_tex_A700
+0x00AB00 tex CI8 16 32 rider_stewart_suit2_tex_AB00
+0x00AD00 tex CI8 32 32 rider_stewart_suit2_tex_AD00
+0x00B100 tex CI8 32 32 rider_stewart_suit2_tex_B100
+0x00B500 tex CI8 32 32 rider_stewart_suit2_tex_B500
+0x00B900 tex CI8 16 16 rider_stewart_suit2_tex_B900
+0x00BA00 tex CI8 64 32 rider_stewart_suit2_tex_BA00
+0x00C200 tex CI8 64 32 rider_stewart_suit2_tex_C200
+0x00CA00 tex CI8 64 32 rider_stewart_suit2_tex_CA00
+0x00D200 tex CI8 64 32 rider_stewart_suit2_tex_D200
+0x00DA00 tex CI8 16 32 rider_stewart_suit2_tex_DA00
+0x00DC00 tex CI8 32 64 rider_stewart_suit2_tex_DC00
+0x00E400 tex CI8 16 32 rider_stewart_suit2_tex_E400
+0x00E600 tex CI8 16 32 rider_stewart_suit2_tex_E600
+0x00E800 tex CI8 64 32 rider_stewart_suit2_tex_E800
+0x00F000 tex CI8 32 32 rider_stewart_suit2_tex_F000
+0x00F400 tex CI8 32 32 rider_stewart_suit2_tex_F400
+0x00F800 tlut rider_stewart_suit2_tlut_F800
+0x00FA00 gfx rider_stewart_suit2_forearm_dl
+0x00FB08 gfx rider_stewart_suit2_dl_FB08
+0x00FB48 gfx rider_stewart_suit2_foot_dl
+0x00FCA8 gfx rider_stewart_suit2_dl_FCA8
+0x00FCE8 gfx rider_stewart_suit2_hand_dl
+0x00FE50 gfx rider_stewart_suit2_dl_FE50
+0x00FE90 gfx rider_stewart_suit2_shin_dl
+0x00FF98 gfx rider_stewart_suit2_dl_FF98
+0x00FFD8 gfx rider_stewart_suit2_thigh_dl
+0x010120 gfx rider_stewart_suit2_dl_10120
+0x010160 gfx rider_stewart_suit2_upper_arm_dl
+0x0102A8 gfx rider_stewart_suit2_dl_102A8
+0x0102E8 gfx rider_stewart_suit2_pelvis_dl
+0x0104C0 gfx rider_stewart_suit2_dl_104C0
+0x010500 gfx rider_stewart_suit2_torso_dl
+0x0107D0 gfx rider_stewart_suit2_dl_107D0
+0x010810 gfx rider_stewart_suit2_ponytail1_dl
+0x0108D8 gfx rider_stewart_suit2_dl_108D8
+0x010918 gfx rider_stewart_suit2_ponytail2_dl
+0x0109E0 gfx rider_stewart_suit2_dl_109E0
+0x010A20 gfx rider_stewart_suit2_ponytail3_dl
+0x010B00 gfx rider_stewart_suit2_dl_10B00
+0x010B40 gfx rider_stewart_suit2_ponytail4_dl
+0x010C20 gfx rider_stewart_suit2_dl_10C20
+0x010C60 gfx rider_stewart_suit2_ponytail5_dl
+0x010D28 gfx rider_stewart_suit2_dl_10D28
+0x010D68 gfx rider_stewart_suit2_head_dl
+0x011178 gfx rider_stewart_suit2_dl_11178
+0x0111B8 gfx rider_stewart_suit2_steering_dl
+0x011330 gfx rider_stewart_suit2_dl_11330
+0x011370 gfx rider_stewart_suit2_hull_dl
+0x011860 gfx rider_stewart_suit2_dl_11860
+0x0118A0 gfx rider_stewart_suit2_handlebar_dl
+0x011990 gfx rider_stewart_suit2_dl_11990

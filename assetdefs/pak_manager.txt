@@ -1,0 +1,252 @@
+rom 0x2E5FB0 0x2F9BE0 mio0
+base 0x08000000
+uses segment1
+0x000000 gfx pak_manager_dl_0000
+0x000008 tex IA8 16 16 pak_glyph_0
+0x000108 tex IA8 16 16 pak_glyph_1
+0x000208 tex IA8 16 16 pak_glyph_2
+0x000308 tex IA8 16 16 pak_glyph_3
+0x000408 tex IA8 16 16 pak_glyph_4
+0x000508 tex IA8 16 16 pak_glyph_5
+0x000608 tex IA8 16 16 pak_glyph_6
+0x000708 tex IA8 16 16 pak_glyph_7
+0x000808 tex IA8 16 16 pak_glyph_8
+0x000908 tex IA8 16 16 pak_glyph_9
+0x000A08 tex IA8 16 16 pak_glyph_10
+0x000B08 tex IA8 16 16 pak_glyph_11
+0x000C08 tex IA8 16 16 pak_glyph_12
+0x000D08 tex IA8 16 16 pak_glyph_13
+0x000E08 tex IA8 16 16 pak_glyph_14
+0x000F08 tex IA8 16 16 pak_glyph_15
+0x001008 tex IA8 16 16 pak_glyph_16
+0x001108 tex IA8 16 16 pak_glyph_17
+0x001208 tex IA8 16 16 pak_glyph_18
+0x001308 tex IA8 16 16 pak_glyph_19
+0x001408 tex IA8 16 16 pak_glyph_20
+0x001508 tex IA8 16 16 pak_glyph_21
+0x001608 tex IA8 16 16 pak_glyph_22
+0x001708 tex IA8 16 16 pak_glyph_23
+0x001808 tex IA8 16 16 pak_glyph_24
+0x001908 tex IA8 16 16 pak_glyph_25
+0x001A08 tex IA8 16 16 pak_glyph_26
+0x001B08 tex IA8 16 16 pak_glyph_27
+0x001C08 tex IA8 16 16 pak_glyph_28
+0x001D08 tex IA8 16 16 pak_glyph_29
+0x001E08 tex IA8 16 16 pak_glyph_30
+0x001F08 tex IA8 16 16 pak_glyph_31
+0x002008 tex IA8 16 16 pak_glyph_32
+0x002108 tex IA8 16 16 pak_glyph_33
+0x002208 tex IA8 16 16 pak_glyph_34
+0x002308 tex IA8 16 16 pak_glyph_35
+0x002408 tex IA8 16 16 pak_glyph_36
+0x002508 tex IA8 16 16 pak_glyph_37
+0x002608 tex IA8 16 16 pak_glyph_38
+0x002708 tex IA8 16 16 pak_glyph_39
+0x002808 tex IA8 16 16 pak_glyph_40
+0x002908 tex IA8 16 16 pak_glyph_41
+0x002A08 tex IA8 16 16 pak_glyph_42
+0x002B08 tex IA8 16 16 pak_glyph_43
+0x002C08 tex IA8 16 16 pak_glyph_44
+0x002D08 tex IA8 16 16 pak_glyph_45
+0x002E08 tex IA8 16 16 pak_glyph_46
+0x002F08 tex IA8 16 16 pak_glyph_47
+0x003008 tex IA8 16 16 pak_glyph_48
+0x003108 tex IA8 16 16 pak_glyph_49
+0x003208 tex IA8 16 16 pak_glyph_50
+0x003308 tex IA8 16 16 pak_glyph_51
+0x003408 tex IA8 16 16 pak_glyph_52
+0x003508 tex IA8 16 16 pak_glyph_53
+0x003608 tex IA8 16 16 pak_glyph_54
+0x003708 tex IA8 16 16 pak_glyph_55
+0x003808 tex IA8 16 16 pak_glyph_56
+0x003908 tex IA8 16 16 pak_glyph_57
+0x003A08 tex IA8 16 16 pak_glyph_58
+0x003B08 tex IA8 16 16 pak_glyph_59
+0x003C08 tex IA8 16 16 pak_glyph_60
+0x003D08 tex IA8 16 16 pak_glyph_61
+0x003E08 tex IA8 16 16 pak_glyph_62
+0x003F08 tex IA8 16 16 pak_glyph_63
+0x004008 tex IA8 16 16 pak_glyph_64
+0x004108 tex IA8 16 16 pak_glyph_65
+0x004208 tex IA8 16 16 pak_glyph_66
+0x004308 tex IA8 16 16 pak_glyph_67
+0x004408 tex IA8 16 16 pak_glyph_68
+0x004508 tex IA8 16 16 pak_glyph_69
+0x004608 tex IA8 16 16 pak_glyph_70
+0x004708 tex IA8 16 16 pak_glyph_71
+0x004808 tex IA8 16 16 pak_glyph_72
+0x004908 tex IA8 16 16 pak_glyph_73
+0x004A08 tex IA8 16 16 pak_glyph_74
+0x004B08 tex IA8 16 16 pak_glyph_75
+0x004C08 tex IA8 16 16 pak_glyph_76
+0x004D08 tex IA8 16 16 pak_glyph_77
+0x004E08 tex IA8 16 16 pak_glyph_78
+0x004F08 tex IA8 16 16 pak_glyph_79
+0x005008 tex IA8 16 16 pak_glyph_80
+0x005108 tex IA8 16 16 pak_glyph_81
+0x005208 tex IA8 16 16 pak_glyph_82
+0x005308 tex IA8 16 16 pak_glyph_83
+0x005408 tex IA8 16 16 pak_glyph_84
+0x005508 tex IA8 16 16 pak_glyph_85
+0x005608 tex IA8 16 16 pak_glyph_86
+0x005708 tex IA8 16 16 pak_glyph_87
+0x005808 tex IA8 16 16 pak_glyph_88
+0x005908 tex IA8 16 16 pak_glyph_89
+0x005A08 tex IA8 16 16 pak_glyph_90
+0x005B08 tex IA8 16 16 pak_glyph_91
+0x005C08 tex IA8 16 16 pak_glyph_92
+0x005D08 tex IA8 16 16 pak_glyph_93
+0x005E08 tex IA8 16 16 pak_glyph_94
+0x005F08 tex IA8 16 16 pak_glyph_95
+0x006008 tex IA8 16 16 pak_glyph_96
+0x006108 tex IA8 16 16 pak_glyph_97
+0x006208 tex IA8 16 16 pak_glyph_98
+0x006308 tex IA8 16 16 pak_glyph_99
+0x006408 tex IA8 16 16 pak_glyph_100
+0x006508 tex IA8 16 16 pak_glyph_101
+0x006608 tex IA8 16 16 pak_glyph_102
+0x006708 tex IA8 16 16 pak_glyph_103
+0x006808 tex IA8 16 16 pak_glyph_104
+0x006908 tex IA8 16 16 pak_glyph_105
+0x006A08 tex IA8 16 16 pak_glyph_106
+0x006B08 tex IA8 16 16 pak_glyph_107
+0x006C08 tex IA8 16 16 pak_glyph_108
+0x006D08 tex IA8 16 16 pak_glyph_109
+0x006E08 tex IA8 16 16 pak_glyph_110
+0x006F08 tex IA8 16 16 pak_glyph_111
+0x007008 tex IA8 16 16 pak_glyph_112
+0x007108 tex IA8 16 16 pak_glyph_113
+0x007208 tex IA8 16 16 pak_glyph_114
+0x007308 tex IA8 16 16 pak_glyph_115
+0x007408 tex IA8 16 16 pak_glyph_116
+0x007508 tex IA8 16 16 pak_glyph_117
+0x007608 tex IA8 16 16 pak_glyph_118
+0x007708 tex IA8 16 16 pak_glyph_119
+0x007808 tex IA8 16 16 pak_glyph_120
+0x007908 tex IA8 16 16 pak_glyph_121
+0x007A08 tex IA8 16 16 pak_glyph_122
+0x007B08 tex IA8 16 16 pak_glyph_123
+0x007C08 tex IA8 16 16 pak_glyph_124
+0x007D08 tex IA8 16 16 pak_glyph_125
+0x007E08 tex IA8 16 16 pak_glyph_126
+0x007F08 tex IA8 16 16 pak_glyph_127
+0x008008 tex IA8 16 16 pak_glyph_128
+0x008108 tex IA8 16 16 pak_glyph_129
+0x008208 tex IA8 16 16 pak_glyph_130
+0x008308 tex IA8 16 16 pak_glyph_131
+0x008408 tex IA8 16 16 pak_glyph_132
+0x008508 gfx pak_manager_dl_8508
+0x008510 tex IA8 192 44 pak_button_frame
+0x00A610 gfx pak_manager_dl_A610
+0x00A618 tex IA8 496 20 pak_row_frame
+0x00CCD8 gfx pak_manager_dl_CCD8
+0x00CCE0 tex IA8 512 10 pak_manager_tex_CCE0
+0x00E0E0 gfx pak_manager_dl_E0E0
+0x00E0E8 tex IA8 360 64 pak_message_0
+0x013AE8 gfx pak_manager_dl_13AE8
+0x013AF0 tex IA8 360 64 pak_message_1
+0x0194F0 gfx pak_manager_dl_194F0
+0x0194F8 tex IA8 360 64 pak_message_2
+0x01EEF8 gfx pak_manager_dl_1EEF8
+0x01EF00 tex IA8 360 64 pak_message_3
+0x024900 gfx pak_manager_dl_24900
+0x024908 tex IA8 360 64 pak_message_4
+0x02A308 gfx pak_manager_dl_2A308
+0x02A310 tex IA8 360 64 pak_message_5
+0x02FD10 gfx pak_manager_dl_2FD10
+0x02FD18 tex IA8 136 20 pak_manager_tex_2FD18
+0x0307B8 gfx pak_manager_dl_307B8
+0x0307C0 tex IA8 40 20 pak_manager_tex_307C0
+0x030AE0 gfx pak_manager_dl_30AE0
+0x030AE8 tex IA8 176 20 pak_manager_tex_30AE8
+0x0318A8 gfx pak_manager_dl_318A8
+0x0318B0 tex IA8 16 20 pak_manager_tex_318B0
+0x0319F0 gfx pak_manager_dl_319F0
+0x0319F8 tex IA8 112 20 pak_manager_tex_319F8
+0x0322B8 gfx pak_manager_dl_322B8
+0x0322C0 tex IA8 64 20 pak_manager_tex_322C0
+0x0327C0 gfx pak_manager_dl_327C0
+0x0327C8 tex IA8 112 20 pak_manager_tex_327C8
+0x033088 gfx pak_manager_dl_33088
+0x033090 tex IA8 56 20 pak_manager_tex_33090
+0x0334F0 gfx pak_manager_dl_334F0
+0x0334F8 tex IA8 48 20 pak_manager_tex_334F8
+0x0338B8 gfx pak_manager_dl_338B8
+0x0338C0 tex IA8 16 18 pak_digit_0
+0x0339E0 gfx pak_manager_dl_339E0
+0x0339E8 tex IA8 16 18 pak_digit_1
+0x033B08 gfx pak_manager_dl_33B08
+0x033B10 tex IA8 16 18 pak_digit_2
+0x033C30 gfx pak_manager_dl_33C30
+0x033C38 tex IA8 16 18 pak_digit_3
+0x033D58 gfx pak_manager_dl_33D58
+0x033D60 tex IA8 16 18 pak_digit_4
+0x033E80 gfx pak_manager_dl_33E80
+0x033E88 tex IA8 16 18 pak_digit_5
+0x033FA8 gfx pak_manager_dl_33FA8
+0x033FB0 tex IA8 16 18 pak_digit_6
+0x0340D0 gfx pak_manager_dl_340D0
+0x0340D8 tex IA8 16 18 pak_digit_7
+0x0341F8 gfx pak_manager_dl_341F8
+0x034200 tex IA8 16 18 pak_digit_8
+0x034320 gfx pak_manager_dl_34320
+0x034328 tex IA8 16 18 pak_digit_9
+0x034448 gfx pak_manager_dl_34448
+0x034450 tex RGBA16 512 4 pak_manager_tex_34450
+0x035450 tex RGBA16 512 4 pak_manager_tex_35450
+0x036450 tex RGBA16 512 4 pak_manager_tex_36450
+0x037450 tex RGBA16 512 4 pak_manager_tex_37450
+0x038450 tex RGBA16 512 4 pak_manager_tex_38450
+0x039450 tex RGBA16 512 4 pak_manager_tex_39450
+0x03A450 tex RGBA16 512 4 pak_manager_tex_3A450
+0x03B450 tex RGBA16 512 4 pak_manager_tex_3B450
+0x03C450 tex RGBA16 512 4 pak_manager_tex_3C450
+0x03D450 tex RGBA16 512 4 pak_manager_tex_3D450
+0x03E450 tex RGBA16 512 4 pak_manager_tex_3E450
+0x03F450 tex RGBA16 512 4 pak_manager_tex_3F450
+0x040450 tex RGBA16 512 4 pak_manager_tex_40450
+0x041450 tex RGBA16 512 4 pak_manager_tex_41450
+0x042450 tex RGBA16 512 2 pak_manager_tex_42450
+0x042C50 gfx pak_manager_dl_42C50
+0x042C58 tex RGBA16 512 4 pak_manager_tex_42C58
+0x043C58 tex RGBA16 512 4 pak_manager_tex_43C58
+0x044C58 tex RGBA16 512 4 pak_manager_tex_44C58
+0x045C58 tex RGBA16 512 4 pak_manager_tex_45C58
+0x046C58 tex RGBA16 512 4 pak_manager_tex_46C58
+0x047C58 tex RGBA16 512 4 pak_manager_tex_47C58
+0x048C58 tex RGBA16 512 4 pak_manager_tex_48C58
+0x049C58 tex RGBA16 512 2 pak_manager_tex_49C58
+0x04A458 gfx pak_manager_dl_4A458
+0x04A460 tex RGBA16 512 20 pak_row_background
+0x04F460 gfx pak_manager_dl_4F460
+0x04F468 tex RGBA16 180 11 pak_manager_tex_4F468
+0x0503E0 tex RGBA16 180 11 pak_manager_tex_503E0
+0x051358 tex RGBA16 180 10 pak_manager_tex_51358
+0x052168 gfx pak_manager_dl_52168
+0x052170 tex RGBA16 512 4 pak_manager_tex_52170
+0x053170 tex RGBA16 512 4 pak_manager_tex_53170
+0x054170 tex RGBA16 512 4 pak_manager_tex_54170
+0x055170 tex RGBA16 512 4 pak_manager_tex_55170
+0x056170 tex RGBA16 512 4 pak_manager_tex_56170
+0x057170 tex RGBA16 512 4 pak_manager_tex_57170
+0x058170 tex RGBA16 512 4 pak_manager_tex_58170
+0x059170 tex RGBA16 512 4 pak_manager_tex_59170
+0x05A170 tex RGBA16 512 4 pak_manager_tex_5A170
+0x05B170 tex RGBA16 512 4 pak_manager_tex_5B170
+0x05C170 tex RGBA16 512 4 pak_manager_tex_5C170
+0x05D170 tex RGBA16 512 4 pak_manager_tex_5D170
+0x05E170 tex RGBA16 512 4 pak_manager_tex_5E170
+0x05F170 tex RGBA16 512 4 pak_manager_tex_5F170
+0x060170 tex RGBA16 512 4 pak_manager_tex_60170
+0x061170 tex RGBA16 512 4 pak_manager_tex_61170
+0x062170 tex RGBA16 512 4 pak_manager_tex_62170
+0x063170 tex RGBA16 512 4 pak_manager_tex_63170
+0x064170 tex RGBA16 512 4 pak_manager_tex_64170
+0x065170 tex RGBA16 512 4 pak_manager_tex_65170
+0x066170 viewport pak_manager_viewport_66170
+0x066180 gfx pak_manager_dl_66180
+0x0661F8 gfx pak_manager_dl_661F8
+0x066A80 gfx pak_manager_dl_66A80
+0x0671B8 gfx pak_manager_dl_671B8
+0x0675B8 gfx pak_manager_dl_675B8
+0x0675E8 gfx pak_manager_dl_675E8

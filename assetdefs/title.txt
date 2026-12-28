@@ -1,0 +1,64 @@
+rom 0x2F9BE0 0x30BC50 mio0
+base 0x08038000
+uses segment1
+0x000000 gfx title_dl_0000
+0x000008 tex IA8 96 10 text_normal_championship
+0x0003C8 gfx title_dl_03C8
+0x0003D0 tex IA8 80 10 text_normal_time_trials
+0x0006F0 gfx title_dl_06F0
+0x0006F8 tex IA8 56 10 text_normal_options
+0x000928 gfx title_dl_0928
+0x000930 tex IA8 80 10 text_normal_stunt_mode
+0x000C50 gfx title_dl_0C50
+0x000C58 tex IA8 40 10 text_normal_2p_vs
+0x000DE8 gfx title_dl_0DE8
+0x000DF0 tex IA8 64 10 text_normal_warm_up
+0x001070 gfx title_dl_1070
+0x001078 tex IA8 136 12 text_normal_press_start
+0x0016D8 gfx title_dl_16D8
+0x0016E0 tex IA8 384 20 text_tip_no_controller
+0x0034E0 gfx title_dl_34E0
+0x0034E8 tex IA8 424 20 text_tip_reconnect
+0x005608 gfx title_dl_5608
+0x005610 tex IA8 256 6 title_copyright_line
+0x005C10 gfx title_dl_5C10
+0x005C18 tex IA8 128 12 text_normal_copyright
+0x006218 gfx title_dl_6218
+0x006220 tex RGBA32 256 4 title_tex_6220
+0x007220 tex RGBA32 256 4 title_tex_7220
+0x008220 tex RGBA32 256 4 title_tex_8220
+0x009220 tex RGBA32 256 4 title_tex_9220
+0x00A220 tex RGBA32 256 4 title_tex_A220
+0x00B220 tex RGBA32 256 4 title_tex_B220
+0x00C220 tex RGBA32 256 4 title_tex_C220
+0x00D220 tex RGBA32 256 4 title_tex_D220
+0x00E220 tex RGBA32 256 4 title_tex_E220
+0x00F220 tex RGBA32 256 4 title_tex_F220
+0x010220 tex RGBA32 256 4 title_tex_10220
+0x011220 tex RGBA32 256 4 title_tex_11220
+0x012220 tex RGBA32 256 4 title_tex_12220
+0x013220 tex RGBA32 256 4 title_tex_13220
+0x014220 tex RGBA32 256 4 title_tex_14220
+0x015220 tex RGBA32 256 4 title_tex_15220
+0x016220 tex RGBA32 256 4 title_tex_16220
+0x017220 tex RGBA32 256 4 title_tex_17220
+0x018220 tex RGBA32 256 4 title_tex_18220
+0x019220 tex RGBA32 256 4 title_tex_19220
+0x01A220 tex RGBA32 256 4 title_tex_1A220
+0x01B220 tex RGBA32 256 4 title_tex_1B220
+0x01C220 tex RGBA32 256 4 title_tex_1C220
+0x01D220 tex RGBA32 256 4 title_tex_1D220
+0x01E220 tex RGBA32 256 4 title_tex_1E220
+0x01F220 tex RGBA32 256 4 title_tex_1F220
+0x020220 gfx title_dl_20220
+0x020228 tex RGBA32 84 4 title_tex_20228
+0x020768 tex RGBA32 84 4 title_tex_20768
+0x020CA8 tex RGBA32 84 4 title_tex_20CA8
+0x0211E8 tex RGBA32 84 4 title_tex_211E8
+0x021728 tex RGBA32 84 4 title_tex_21728
+0x021C68 tex RGBA32 84 4 title_tex_21C68
+0x0221A8 tex RGBA32 84 4 title_tex_221A8
+0x0226E8 viewport title_viewport_226E8
+0x0226F8 gfx title_dl_226F8
+0x022F88 gfx title_dl_22F88
+0x023230 gfx title_dl_23230

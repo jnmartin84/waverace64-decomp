@@ -1,0 +1,125 @@
+rom 0x39D300 0x3A6540 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx rider_mariner_vtx_0000
+0x0000D0 vtx rider_mariner_vtx_00D0
+0x000100 vtx rider_mariner_vtx_0100
+0x000160 vtx rider_mariner_vtx_0160
+0x000190 vtx rider_mariner_vtx_0190
+0x0001D0 vtx rider_mariner_vtx_01D0
+0x0002F0 vtx rider_mariner_vtx_02F0
+0x0003A0 vtx rider_mariner_vtx_03A0
+0x0003D0 vtx rider_mariner_vtx_03D0
+0x000430 vtx rider_mariner_vtx_0430
+0x000500 vtx rider_mariner_vtx_0500
+0x000570 vtx rider_mariner_vtx_0570
+0x0005F0 vtx rider_mariner_vtx_05F0
+0x000660 vtx rider_mariner_vtx_0660
+0x000720 vtx rider_mariner_vtx_0720
+0x0007C0 vtx rider_mariner_vtx_07C0
+0x000830 vtx rider_mariner_vtx_0830
+0x0008B0 vtx rider_mariner_vtx_08B0
+0x0009F0 vtx rider_mariner_vtx_09F0
+0x000A50 vtx rider_mariner_vtx_0A50
+0x000AB0 vtx rider_mariner_vtx_0AB0
+0x000B50 vtx rider_mariner_vtx_0B50
+0x000BD0 vtx rider_mariner_vtx_0BD0
+0x000C80 vtx rider_mariner_vtx_0C80
+0x000D40 vtx rider_mariner_vtx_0D40
+0x000DE0 vtx rider_mariner_vtx_0DE0
+0x000E60 vtx rider_mariner_vtx_0E60
+0x000EE0 vtx rider_mariner_vtx_0EE0
+0x000F80 vtx rider_mariner_vtx_0F80
+0x001020 vtx rider_mariner_vtx_1020
+0x0010B0 vtx rider_mariner_vtx_10B0
+0x001160 vtx rider_mariner_vtx_1160
+0x0011A0 vtx rider_mariner_vtx_11A0
+0x0011E0 vtx rider_mariner_vtx_11E0
+0x001240 vtx rider_mariner_vtx_1240
+0x001280 vtx rider_mariner_vtx_1280
+0x0012C0 vtx rider_mariner_vtx_12C0
+0x001300 vtx rider_mariner_vtx_1300
+0x001340 vtx rider_mariner_vtx_1340
+0x001380 vtx rider_mariner_vtx_1380
+0x001500 vtx rider_mariner_vtx_1500
+0x0015E0 vtx rider_mariner_vtx_15E0
+0x001630 vtx rider_mariner_vtx_1630
+0x001680 vtx rider_mariner_vtx_1680
+0x0016C0 vtx rider_mariner_vtx_16C0
+0x001700 vtx rider_mariner_vtx_1700
+0x001740 vtx rider_mariner_vtx_1740
+0x0017A0 vtx rider_mariner_vtx_17A0
+0x001940 tex CI8 32 32 rider_mariner_tex_1940
+0x001D40 tex CI8 32 32 rider_mariner_tex_1D40
+0x002140 tex CI8 16 64 rider_mariner_tex_2140
+0x002540 tex CI8 32 64 rider_mariner_tex_2540
+0x002D40 tex CI8 16 32 rider_mariner_tex_2D40
+0x002F40 tex CI8 32 32 rider_mariner_tex_2F40
+0x003340 tex CI8 32 32 rider_mariner_tex_3340
+0x003740 tex CI8 32 32 rider_mariner_tex_3740
+0x003B40 tex CI8 32 32 rider_mariner_tex_3B40
+0x003F40 tex CI8 32 32 rider_mariner_tex_3F40
+0x004340 tex CI8 32 32 rider_mariner_tex_4340
+0x004740 tex CI8 32 32 rider_mariner_tex_4740
+0x004B40 tex CI8 32 32 rider_mariner_tex_4B40
+0x004F40 tex CI8 32 32 rider_mariner_tex_4F40
+0x005340 tlut rider_mariner_tlut_5340
+0x005540 tex CI8 8 1 rider_mariner_tex_5540
+0x005548 tex CI8 64 32 rider_mariner_tex_5548
+0x005D48 tex CI8 32 32 rider_mariner_tex_5D48
+0x006148 tex CI8 48 32 rider_mariner_tex_6148
+0x006748 tex CI8 32 32 rider_mariner_tex_6748
+0x006B48 tex CI8 32 32 rider_mariner_tex_6B48
+0x006F48 tlut rider_mariner_tlut_6F48
+0x007148 tex CI8 8 1 rider_mariner_tex_7148
+0x007150 tex CI8 32 64 rider_mariner_tex_7150
+0x007950 tex CI8 32 64 rider_mariner_tex_7950
+0x008150 tex CI8 32 32 rider_mariner_tex_8150
+0x008550 tex CI8 16 32 rider_mariner_tex_8550
+0x008750 tex CI8 64 32 rider_mariner_tex_8750
+0x008F50 tex CI8 64 32 rider_mariner_tex_8F50
+0x009750 tex CI8 32 16 rider_mariner_tex_9750
+0x009950 tlut rider_mariner_tlut_9950
+0x009B50 tex CI8 16 32 rider_mariner_tex_9B50
+0x009D50 tex CI8 32 64 rider_mariner_tex_9D50
+0x00A550 tex CI8 16 32 rider_mariner_tex_A550
+0x00A750 tex CI8 32 32 rider_mariner_tex_A750
+0x00AB50 tex CI8 32 32 rider_mariner_tex_AB50
+0x00AF50 tex CI8 32 32 rider_mariner_tex_AF50
+0x00B350 tex CI8 16 16 rider_mariner_tex_B350
+0x00B450 tex CI8 64 32 rider_mariner_tex_B450
+0x00BC50 tex CI8 64 32 rider_mariner_tex_BC50
+0x00C450 tex CI8 64 32 rider_mariner_tex_C450
+0x00CC50 tex CI8 64 32 rider_mariner_tex_CC50
+0x00D450 tex CI8 16 32 rider_mariner_tex_D450
+0x00D650 tex CI8 32 64 rider_mariner_tex_D650
+0x00DE50 tex CI8 16 32 rider_mariner_tex_DE50
+0x00E050 tex CI8 16 32 rider_mariner_tex_E050
+0x00E250 tex CI8 64 32 rider_mariner_tex_E250
+0x00EA50 tex CI8 32 32 rider_mariner_tex_EA50
+0x00EE50 tex CI8 32 32 rider_mariner_tex_EE50
+0x00F250 tlut rider_mariner_tlut_F250
+0x00F450 gfx rider_mariner_forearm_dl
+0x00F570 gfx rider_mariner_dl_F570
+0x00F5B0 gfx rider_mariner_foot_dl
+0x00F728 gfx rider_mariner_dl_F728
+0x00F768 gfx rider_mariner_hand_dl
+0x00F838 gfx rider_mariner_dl_F838
+0x00F878 gfx rider_mariner_shin_dl
+0x00F998 gfx rider_mariner_dl_F998
+0x00F9D8 gfx rider_mariner_thigh_dl
+0x00FAF0 gfx rider_mariner_dl_FAF0
+0x00FB30 gfx rider_mariner_upper_arm_dl
+0x00FC48 gfx rider_mariner_dl_FC48
+0x00FC88 gfx rider_mariner_pelvis_dl
+0x00FEB8 gfx rider_mariner_dl_FEB8
+0x00FEF8 gfx rider_mariner_torso_dl
+0x010270 gfx rider_mariner_dl_10270
+0x0102B0 gfx rider_mariner_head_dl
+0x010668 gfx rider_mariner_dl_10668
+0x0106A8 gfx rider_mariner_steering_dl
+0x010820 gfx rider_mariner_dl_10820
+0x010860 gfx rider_mariner_hull_dl
+0x010D50 gfx rider_mariner_dl_10D50
+0x010D90 gfx rider_mariner_handlebar_dl
+0x010E80 gfx rider_mariner_dl_10E80

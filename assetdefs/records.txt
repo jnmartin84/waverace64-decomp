@@ -1,0 +1,23 @@
+rom 0x3320E0 0x333340 mio0
+base 0x080B0000
+uses segment1
+0x000000 pose records_anim_0_poses
+0x000A68 s16 records_anim_0_part_1
+0x000AE0 s16 records_anim_0_part_2
+0x000B58 s16 records_anim_0_part_3
+0x000BD0 s16 records_anim_0_part_4
+0x000C48 s16 records_anim_0_part_5
+0x000CC0 s16 records_anim_0_part_6
+0x000D38 s16 records_anim_0_part_7
+0x000DB0 s16 records_anim_0_part_8
+0x000E28 ptr records_anim_0
+0x000E50 pose records_anim_1_poses
+0x001450 s16 records_anim_1_part_1
+0x001470 s16 records_anim_1_part_2
+0x001490 s16 records_anim_1_part_3
+0x0014B0 s16 records_anim_1_part_4
+0x0014D0 s16 records_anim_1_part_5
+0x0014F0 s16 records_anim_1_part_6
+0x001510 s16 records_anim_1_part_7
+0x001530 s16 records_anim_1_part_8
+0x001550 ptr records_anim_1

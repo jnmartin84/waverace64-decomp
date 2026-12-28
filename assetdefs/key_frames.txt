@@ -1,0 +1,16 @@
+rom 0x165C00 0x1AE660 raw
+base 0x08000000
+uses segment1
+0x000000 pose podium_1_poses
+0x01B000 s16 podium_1_order
+0x01F800 u32 podium_1_header
+0x01F850 pose podium_2_poses
+0x0315C8 s16 podium_2_order
+0x03455C u32 podium_2_header
+0x0345AC pose podium_3_poses
+0x043570 s16 podium_3_order
+0x045D68 u32 podium_3_header
+0x045DB8 pose podium_4_poses
+0x0483B0 s16 podium_4_order
+0x048A04 u32 podium_4_header
+0x048A58 u32 key_frames_pad_48A58

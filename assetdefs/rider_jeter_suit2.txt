@@ -1,0 +1,128 @@
+rom 0x3C6590 0x3CF0A0 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx rider_jeter_suit2_vtx_0000
+0x000030 vtx rider_jeter_suit2_vtx_0030
+0x000080 vtx rider_jeter_suit2_vtx_0080
+0x0000D0 vtx rider_jeter_suit2_vtx_00D0
+0x000100 vtx rider_jeter_suit2_vtx_0100
+0x000160 vtx rider_jeter_suit2_vtx_0160
+0x000190 vtx rider_jeter_suit2_vtx_0190
+0x0001D0 vtx rider_jeter_suit2_vtx_01D0
+0x0002F0 vtx rider_jeter_suit2_vtx_02F0
+0x0003C0 vtx rider_jeter_suit2_vtx_03C0
+0x0003F0 vtx rider_jeter_suit2_vtx_03F0
+0x0004A0 vtx rider_jeter_suit2_vtx_04A0
+0x000550 vtx rider_jeter_suit2_vtx_0550
+0x0005E0 vtx rider_jeter_suit2_vtx_05E0
+0x000640 vtx rider_jeter_suit2_vtx_0640
+0x000680 vtx rider_jeter_suit2_vtx_0680
+0x0006F0 vtx rider_jeter_suit2_vtx_06F0
+0x000750 vtx rider_jeter_suit2_vtx_0750
+0x0007E0 vtx rider_jeter_suit2_vtx_07E0
+0x000820 vtx rider_jeter_suit2_vtx_0820
+0x0008E0 vtx rider_jeter_suit2_vtx_08E0
+0x000930 vtx rider_jeter_suit2_vtx_0930
+0x000980 vtx rider_jeter_suit2_vtx_0980
+0x0009E0 vtx rider_jeter_suit2_vtx_09E0
+0x000A50 vtx rider_jeter_suit2_vtx_0A50
+0x000B40 vtx rider_jeter_suit2_vtx_0B40
+0x000C00 vtx rider_jeter_suit2_vtx_0C00
+0x000C70 vtx rider_jeter_suit2_vtx_0C70
+0x000CD0 vtx rider_jeter_suit2_vtx_0CD0
+0x000D60 vtx rider_jeter_suit2_vtx_0D60
+0x000E00 vtx rider_jeter_suit2_vtx_0E00
+0x000EB0 vtx rider_jeter_suit2_vtx_0EB0
+0x000EE0 vtx rider_jeter_suit2_vtx_0EE0
+0x000F60 vtx rider_jeter_suit2_vtx_0F60
+0x000FA0 vtx rider_jeter_suit2_vtx_0FA0
+0x001010 vtx rider_jeter_suit2_vtx_1010
+0x001070 vtx rider_jeter_suit2_vtx_1070
+0x0010B0 vtx rider_jeter_suit2_vtx_10B0
+0x0010F0 vtx rider_jeter_suit2_vtx_10F0
+0x001130 vtx rider_jeter_suit2_vtx_1130
+0x001170 vtx rider_jeter_suit2_vtx_1170
+0x0011B0 vtx rider_jeter_suit2_vtx_11B0
+0x001290 vtx rider_jeter_suit2_vtx_1290
+0x001410 vtx rider_jeter_suit2_vtx_1410
+0x001460 vtx rider_jeter_suit2_vtx_1460
+0x0014B0 vtx rider_jeter_suit2_vtx_14B0
+0x0014F0 vtx rider_jeter_suit2_vtx_14F0
+0x001530 vtx rider_jeter_suit2_vtx_1530
+0x001570 vtx rider_jeter_suit2_vtx_1570
+0x0015D0 vtx rider_jeter_suit2_vtx_15D0
+0x001770 tex CI8 32 32 rider_jeter_suit2_tex_1770
+0x001B70 tex CI8 32 32 rider_jeter_suit2_tex_1B70
+0x001F70 tex CI8 32 32 rider_jeter_suit2_tex_1F70
+0x002370 tex CI8 32 32 rider_jeter_suit2_tex_2370
+0x002770 tex CI8 32 64 rider_jeter_suit2_tex_2770
+0x002F70 tex CI8 16 32 rider_jeter_suit2_tex_2F70
+0x003170 tex CI8 16 64 rider_jeter_suit2_tex_3170
+0x003570 tex CI8 32 32 rider_jeter_suit2_tex_3570
+0x003970 tex CI8 32 32 rider_jeter_suit2_tex_3970
+0x003D70 tex CI8 32 32 rider_jeter_suit2_tex_3D70
+0x004170 tex CI8 32 32 rider_jeter_suit2_tex_4170
+0x004570 tex CI8 32 32 rider_jeter_suit2_tex_4570
+0x004970 tex CI8 32 32 rider_jeter_suit2_tex_4970
+0x004D70 tex CI8 32 32 rider_jeter_suit2_tex_4D70
+0x005170 tex CI8 32 32 rider_jeter_suit2_tex_5170
+0x005570 tlut rider_jeter_suit2_tlut_5570
+0x005770 tex CI8 8 1 rider_jeter_suit2_tex_5770
+0x005778 tex CI8 32 32 rider_jeter_suit2_tex_5778
+0x005B78 tex CI8 64 32 rider_jeter_suit2_tex_5B78
+0x006378 tex CI8 32 32 rider_jeter_suit2_tex_6378
+0x006778 tex CI8 32 32 rider_jeter_suit2_tex_6778
+0x006B78 tex CI8 32 32 rider_jeter_suit2_tex_6B78
+0x006F78 tlut rider_jeter_suit2_tlut_6F78
+0x007178 tex CI8 8 1 rider_jeter_suit2_tex_7178
+0x007180 tex CI8 32 64 rider_jeter_suit2_tex_7180
+0x007980 tex CI8 32 64 rider_jeter_suit2_tex_7980
+0x008180 tex CI8 32 32 rider_jeter_suit2_tex_8180
+0x008580 tex CI8 16 32 rider_jeter_suit2_tex_8580
+0x008780 tex CI8 64 32 rider_jeter_suit2_tex_8780
+0x008F80 tex CI8 64 32 rider_jeter_suit2_tex_8F80
+0x009780 tex CI8 32 16 rider_jeter_suit2_tex_9780
+0x009980 tlut rider_jeter_suit2_tlut_9980
+0x009B80 tex CI8 16 32 rider_jeter_suit2_tex_9B80
+0x009D80 tex CI8 32 64 rider_jeter_suit2_tex_9D80
+0x00A580 tex CI8 16 32 rider_jeter_suit2_tex_A580
+0x00A780 tex CI8 32 32 rider_jeter_suit2_tex_A780
+0x00AB80 tex CI8 32 32 rider_jeter_suit2_tex_AB80
+0x00AF80 tex CI8 32 32 rider_jeter_suit2_tex_AF80
+0x00B380 tex CI8 16 16 rider_jeter_suit2_tex_B380
+0x00B480 tex CI8 64 32 rider_jeter_suit2_tex_B480
+0x00BC80 tex CI8 64 32 rider_jeter_suit2_tex_BC80
+0x00C480 tex CI8 64 32 rider_jeter_suit2_tex_C480
+0x00CC80 tex CI8 64 32 rider_jeter_suit2_tex_CC80
+0x00D480 tex CI8 16 32 rider_jeter_suit2_tex_D480
+0x00D680 tex CI8 32 64 rider_jeter_suit2_tex_D680
+0x00DE80 tex CI8 16 32 rider_jeter_suit2_tex_DE80
+0x00E080 tex CI8 16 32 rider_jeter_suit2_tex_E080
+0x00E280 tex CI8 64 32 rider_jeter_suit2_tex_E280
+0x00EA80 tex CI8 32 32 rider_jeter_suit2_tex_EA80
+0x00EE80 tex CI8 32 32 rider_jeter_suit2_tex_EE80
+0x00F280 tlut rider_jeter_suit2_tlut_F280
+0x00F480 gfx rider_jeter_suit2_forearm_dl
+0x00F600 gfx rider_jeter_suit2_dl_F600
+0x00F640 gfx rider_jeter_suit2_foot_dl
+0x00F7A8 gfx rider_jeter_suit2_dl_F7A8
+0x00F7E8 gfx rider_jeter_suit2_hand_dl
+0x00F8B8 gfx rider_jeter_suit2_dl_F8B8
+0x00F8F8 gfx rider_jeter_suit2_shin_dl
+0x00FA18 gfx rider_jeter_suit2_dl_FA18
+0x00FA58 gfx rider_jeter_suit2_thigh_dl
+0x00FB88 gfx rider_jeter_suit2_dl_FB88
+0x00FBC8 gfx rider_jeter_suit2_upper_arm_dl
+0x00FCE0 gfx rider_jeter_suit2_dl_FCE0
+0x00FD20 gfx rider_jeter_suit2_pelvis_dl
+0x00FF10 gfx rider_jeter_suit2_dl_FF10
+0x00FF50 gfx rider_jeter_suit2_torso_dl
+0x010208 gfx rider_jeter_suit2_dl_10208
+0x010248 gfx rider_jeter_suit2_head_dl
+0x010600 gfx rider_jeter_suit2_dl_10600
+0x010640 gfx rider_jeter_suit2_steering_dl
+0x0107B8 gfx rider_jeter_suit2_dl_107B8
+0x0107F8 gfx rider_jeter_suit2_hull_dl
+0x010CE8 gfx rider_jeter_suit2_dl_10CE8
+0x010D28 gfx rider_jeter_suit2_handlebar_dl
+0x010E18 gfx rider_jeter_suit2_dl_10E18

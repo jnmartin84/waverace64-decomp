@@ -1,0 +1,52 @@
+rom 0x3E8EE0 0x3EACF0 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx animal_1_vtx_0000
+0x0000A0 vtx animal_1_vtx_00A0
+0x000110 vtx animal_1_vtx_0110
+0x000210 vtx animal_1_vtx_0210
+0x0002A0 vtx animal_1_vtx_02A0
+0x000390 vtx animal_1_vtx_0390
+0x0003F0 vtx animal_1_vtx_03F0
+0x000460 vtx animal_1_vtx_0460
+0x0004F0 vtx animal_1_vtx_04F0
+0x000570 vtx animal_1_vtx_0570
+0x0005F0 tex IA16 16 8 animal_1_tex_05F0
+0x0006F0 tex IA16 16 8 animal_1_tex_06F0
+0x0007F0 tex IA16 8 8 animal_1_tex_07F0
+0x000870 tex IA16 32 8 animal_1_tex_0870
+0x000A70 tex IA16 32 16 animal_1_tex_0A70
+0x000E70 tex IA16 16 16 animal_1_tex_0E70
+0x001070 gfx animal_1_dl_1070
+0x0012F0 u32 animal_1_pad_12F0
+0x0012F8 gfx animal_1_dl_12F8
+0x001460 gfx animal_1_dl_1460
+0x0015C8 u32 animal_1_pad_15C8
+0x0015D0 gfx animal_1_dl_15D0
+0x001658 gfx animal_1_dl_1658
+0x0016E0 u32 animal_1_pad_16E0
+0x0016E8 gfx animal_1_dl_16E8
+0x001770 gfx animal_1_dl_1770
+0x0017F8 u32 animal_1_pad_17F8
+0x0017FC pose animal_1_anim_1_poses
+0x001CAC s16 animal_1_anim_1_part_1
+0x001CD4 s16 animal_1_anim_1_part_2
+0x001CFC s16 animal_1_anim_1_part_3
+0x001D24 s16 animal_1_anim_1_part_4
+0x001D4C s16 animal_1_anim_1_part_5
+0x001D74 ptr animal_1_anim_1
+0x001D90 pose animal_1_anim_2_poses
+0x002948 s16 animal_1_anim_2_part_1
+0x0029AC s16 animal_1_anim_2_part_2
+0x002A10 s16 animal_1_anim_2_part_3
+0x002A74 s16 animal_1_anim_2_part_4
+0x002AD8 s16 animal_1_anim_2_part_5
+0x002B3C ptr animal_1_anim_2
+0x002B58 pose animal_1_anim_0_poses
+0x003008 s16 animal_1_anim_0_part_1
+0x003030 s16 animal_1_anim_0_part_2
+0x003058 s16 animal_1_anim_0_part_3
+0x003080 s16 animal_1_anim_0_part_4
+0x0030A8 s16 animal_1_anim_0_part_5
+0x0030D0 ptr animal_1_anim_0
+0x0030EC ptr animal_1_anims

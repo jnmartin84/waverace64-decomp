@@ -1,0 +1,39 @@
+rom 0x268040 0x271E00 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 64 32 course_shared_marine_fortress_tex_0000
+0x001000 tex RGBA16 32 32 course_shared_marine_fortress_tex_1000
+0x001800 tex RGBA16 64 32 course_shared_marine_fortress_tex_1800
+0x002800 tex RGBA16 32 64 course_shared_marine_fortress_tex_2800
+0x003800 tex RGBA16 32 32 course_shared_marine_fortress_tex_3800
+0x004000 tex RGBA16 64 32 course_shared_marine_fortress_tex_4000
+0x005000 tex RGBA16 32 64 course_shared_marine_fortress_tex_5000
+0x006000 tex RGBA16 32 64 course_shared_marine_fortress_tex_6000
+0x007000 tex RGBA16 32 64 course_shared_marine_fortress_tex_7000
+0x008000 tex RGBA16 32 32 course_shared_marine_fortress_tex_8000
+0x008800 tex RGBA16 32 64 course_shared_marine_fortress_tex_8800
+0x009800 tex RGBA16 32 32 course_shared_marine_fortress_tex_9800
+0x00A000 tex RGBA16 32 32 course_shared_marine_fortress_tex_A000
+0x00A800 tex RGBA16 32 32 course_shared_marine_fortress_tex_A800
+0x00B000 tex RGBA16 32 32 course_shared_marine_fortress_tex_B000
+0x00B800 tex RGBA16 32 32 course_shared_marine_fortress_tex_B800
+0x00C000 tex RGBA16 32 32 course_shared_marine_fortress_tex_C000
+0x00C800 tex RGBA16 32 32 course_shared_marine_fortress_tex_C800
+0x00D000 vtx course_shared_marine_fortress_vtx_D000
+0x00D080 vtx course_shared_marine_fortress_vtx_D080
+0x00D180 vtx course_shared_marine_fortress_vtx_D180
+0x00D300 vtx course_shared_marine_fortress_vtx_D300
+0x00D3E0 vtx course_shared_marine_fortress_vtx_D3E0
+0x00D560 gfx course_shared_marine_fortress_dl_D560
+0x00D5D8 gfx course_shared_marine_fortress_dl_D5D8
+0x00D5E8 gfx course_shared_marine_fortress_dl_D5E8
+0x00D678 gfx course_shared_marine_fortress_dl_D678
+0x00D688 gfx course_shared_marine_fortress_dl_D688
+0x00D720 gfx course_shared_marine_fortress_dl_D720
+0x00D730 gfx course_shared_marine_fortress_dl_D730
+0x00D738 gfx course_shared_marine_fortress_dl_D738
+0x00D7C8 gfx course_shared_marine_fortress_dl_D7C8
+0x00D7D8 gfx course_shared_marine_fortress_dl_D7D8
+0x00D7E0 gfx course_shared_marine_fortress_dl_D7E0
+0x00D8A8 gfx course_shared_marine_fortress_dl_D8A8
+0x00D8B8 gfx course_shared_marine_fortress_dl_D8B8

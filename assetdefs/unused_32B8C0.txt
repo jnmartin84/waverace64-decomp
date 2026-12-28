@@ -1,0 +1,4 @@
+rom 0x32B8C0 0x32B8E0 mio0
+base 0x08000000
+uses segment1
+0x000000 u32 unused_32B8C0_data_0000

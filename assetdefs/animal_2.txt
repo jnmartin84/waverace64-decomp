@@ -1,0 +1,44 @@
+rom 0x3EACF0 0x3ECC60 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx animal_2_vtx_0000
+0x000040 vtx animal_2_vtx_0040
+0x000080 vtx animal_2_vtx_0080
+0x0000C0 vtx animal_2_vtx_00C0
+0x000100 vtx animal_2_vtx_0100
+0x000140 vtx animal_2_vtx_0140
+0x000180 vtx animal_2_vtx_0180
+0x0001C0 vtx animal_2_vtx_01C0
+0x000200 vtx animal_2_vtx_0200
+0x000240 tex RGBA16 64 32 animal_2_tex_0240
+0x001240 tex RGBA16 32 32 animal_2_tex_1240
+0x001A40 tex RGBA16 64 32 animal_2_tex_1A40
+0x002A40 gfx animal_2_dl_2A40
+0x002AB8 gfx animal_2_dl_2AB8
+0x002AC0 gfx animal_2_dl_2AC0
+0x002B38 gfx animal_2_dl_2B38
+0x002B40 gfx animal_2_dl_2B40
+0x002BB8 gfx animal_2_dl_2BB8
+0x002BC0 gfx animal_2_dl_2BC0
+0x002C38 gfx animal_2_dl_2C38
+0x002C40 gfx animal_2_dl_2C40
+0x002CB8 gfx animal_2_dl_2CB8
+0x002CC0 gfx animal_2_dl_2CC0
+0x002D38 gfx animal_2_dl_2D38
+0x002D40 gfx animal_2_dl_2D40
+0x002DB8 gfx animal_2_dl_2DB8
+0x002DC0 gfx animal_2_dl_2DC0
+0x002E38 gfx animal_2_dl_2E38
+0x002E40 gfx animal_2_dl_2E40
+0x002EB8 gfx animal_2_dl_2EB8
+0x002EC0 pose animal_2_anim_0_poses
+0x003190 s16 animal_2_anim_0_part_1
+0x0031B8 s16 animal_2_anim_0_part_2
+0x0031E0 s16 animal_2_anim_0_part_3
+0x003208 ptr animal_2_anim_0
+0x00321C pose animal_2_anim_1_poses
+0x0034EC s16 animal_2_anim_1_part_1
+0x003514 s16 animal_2_anim_1_part_2
+0x00353C s16 animal_2_anim_1_part_3
+0x003564 ptr animal_2_anim_1
+0x003578 ptr animal_2_anims

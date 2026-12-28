@@ -1,0 +1,138 @@
+rom 0x3423E0 0x345D70 mio0
+base 0x08000000
+uses segment1
+0x000000 gfx unused_3423E0_dl_0000
+0x000008 tex RGBA16 16 16 editor_icon_0
+0x000208 gfx unused_3423E0_dl_0208
+0x000210 tex RGBA16 16 16 editor_icon_1
+0x000410 gfx unused_3423E0_dl_0410
+0x000418 tex RGBA16 16 16 editor_icon_2
+0x000618 gfx unused_3423E0_dl_0618
+0x000620 tex RGBA16 12 12 editor_arrow
+0x000740 gfx unused_3423E0_dl_0740
+0x000748 tex RGBA16 12 12 editor_cross_large
+0x000868 gfx unused_3423E0_dl_0868
+0x000870 tex RGBA16 16 16 editor_icon_3
+0x000A70 gfx unused_3423E0_dl_0A70
+0x000A78 tex RGBA16 16 16 editor_icon_4
+0x000C78 gfx unused_3423E0_dl_0C78
+0x000C80 tex RGBA16 16 16 editor_icon_5
+0x000E80 gfx unused_3423E0_dl_0E80
+0x000E88 tex RGBA16 16 16 editor_icon_6
+0x001088 gfx unused_3423E0_dl_1088
+0x001090 tex RGBA16 16 16 editor_icon_7
+0x001290 gfx unused_3423E0_dl_1290
+0x001298 tex RGBA16 16 16 editor_icon_8
+0x001498 gfx unused_3423E0_dl_1498
+0x0014A0 tex RGBA16 16 16 editor_icon_9
+0x0016A0 gfx unused_3423E0_dl_16A0
+0x0016A8 tex RGBA16 16 16 editor_icon_10
+0x0018A8 gfx unused_3423E0_dl_18A8
+0x0018B0 tex RGBA16 16 16 editor_icon_11
+0x001AB0 gfx unused_3423E0_dl_1AB0
+0x001AB8 tex RGBA16 16 16 editor_icon_12
+0x001CB8 gfx unused_3423E0_dl_1CB8
+0x001CC0 tex RGBA16 16 16 editor_icon_13
+0x001EC0 gfx unused_3423E0_dl_1EC0
+0x001EC8 tex RGBA16 16 16 editor_icon_14
+0x0020C8 gfx unused_3423E0_dl_20C8
+0x0020D0 tex RGBA16 16 16 editor_icon_15
+0x0022D0 gfx unused_3423E0_dl_22D0
+0x0022D8 tex RGBA16 16 16 editor_icon_16
+0x0024D8 gfx unused_3423E0_dl_24D8
+0x0024E0 tex RGBA16 16 16 editor_icon_17
+0x0026E0 gfx unused_3423E0_dl_26E0
+0x0026E8 tex RGBA16 16 16 editor_icon_18
+0x0028E8 gfx unused_3423E0_dl_28E8
+0x0028F0 tex RGBA16 16 16 editor_icon_19
+0x002AF0 gfx unused_3423E0_dl_2AF0
+0x002AF8 tex RGBA16 16 16 editor_icon_20
+0x002CF8 gfx unused_3423E0_dl_2CF8
+0x002D00 tex RGBA16 16 16 editor_icon_21
+0x002F00 gfx unused_3423E0_dl_2F00
+0x002F08 tex RGBA16 16 16 editor_icon_22
+0x003108 gfx unused_3423E0_dl_3108
+0x003110 tex RGBA16 16 16 editor_icon_23
+0x003310 gfx unused_3423E0_dl_3310
+0x003318 tex RGBA16 16 16 editor_icon_24
+0x003518 gfx unused_3423E0_dl_3518
+0x003520 tex RGBA16 16 16 editor_icon_25
+0x003720 gfx unused_3423E0_dl_3720
+0x003728 tex RGBA16 16 16 editor_icon_26
+0x003928 gfx unused_3423E0_dl_3928
+0x003930 tex RGBA16 16 16 editor_icon_27
+0x003B30 gfx unused_3423E0_dl_3B30
+0x003B38 tex RGBA16 16 16 editor_icon_28
+0x003D38 gfx unused_3423E0_dl_3D38
+0x003D40 tex RGBA16 16 16 editor_icon_29
+0x003F40 gfx unused_3423E0_dl_3F40
+0x003F48 tex RGBA16 16 16 editor_icon_30
+0x004148 gfx unused_3423E0_dl_4148
+0x004150 tex RGBA16 16 16 editor_icon_31
+0x004350 gfx unused_3423E0_dl_4350
+0x004358 tex RGBA16 16 16 editor_icon_32
+0x004558 gfx unused_3423E0_dl_4558
+0x004560 tex RGBA16 16 16 editor_icon_33
+0x004760 gfx unused_3423E0_dl_4760
+0x004768 tex RGBA16 16 16 editor_icon_34
+0x004968 gfx unused_3423E0_dl_4968
+0x004970 tex RGBA16 16 16 editor_icon_35
+0x004B70 gfx unused_3423E0_dl_4B70
+0x004B78 tex RGBA16 16 16 editor_icon_36
+0x004D78 gfx unused_3423E0_dl_4D78
+0x004D80 tex RGBA16 16 16 editor_icon_37
+0x004F80 gfx unused_3423E0_dl_4F80
+0x004F88 tex RGBA16 16 16 editor_icon_38
+0x005188 gfx unused_3423E0_dl_5188
+0x005190 tex RGBA16 16 16 editor_icon_39
+0x005390 gfx unused_3423E0_dl_5390
+0x005398 tex RGBA16 16 16 editor_icon_40
+0x005598 gfx unused_3423E0_dl_5598
+0x0055A0 tex RGBA16 16 16 editor_icon_41
+0x0057A0 gfx unused_3423E0_dl_57A0
+0x0057A8 tex RGBA16 16 16 editor_icon_42
+0x0059A8 gfx unused_3423E0_dl_59A8
+0x0059B0 tex RGBA16 16 16 editor_icon_43
+0x005BB0 gfx unused_3423E0_dl_5BB0
+0x005BB8 tex RGBA16 16 16 editor_icon_44
+0x005DB8 gfx unused_3423E0_dl_5DB8
+0x005DC0 tex RGBA16 16 16 editor_icon_45
+0x005FC0 gfx unused_3423E0_dl_5FC0
+0x005FC8 tex RGBA16 16 16 editor_icon_46
+0x0061C8 gfx unused_3423E0_dl_61C8
+0x0061D0 tex RGBA16 8 8 editor_cross_small
+0x006250 gfx unused_3423E0_dl_6250
+0x006258 tex RGBA16 16 16 editor_icon_47
+0x006458 gfx unused_3423E0_dl_6458
+0x006460 tex RGBA16 16 16 editor_icon_48
+0x006660 gfx unused_3423E0_dl_6660
+0x006668 tex RGBA16 16 16 editor_icon_49
+0x006868 gfx unused_3423E0_dl_6868
+0x006870 tex RGBA16 12 16 editor_controller_pak
+0x0069F0 gfx unused_3423E0_dl_69F0
+0x0069F8 tex RGBA16 16 16 editor_icon_50
+0x006BF8 gfx unused_3423E0_dl_6BF8
+0x006C00 tex RGBA16 16 16 editor_icon_51
+0x006E00 gfx unused_3423E0_dl_6E00
+0x006E08 tex RGBA16 16 16 editor_icon_52
+0x007008 gfx unused_3423E0_dl_7008
+0x007010 tex RGBA16 16 16 editor_icon_53
+0x007210 gfx unused_3423E0_dl_7210
+0x007218 tex RGBA16 12 12 editor_corners
+0x007338 gfx unused_3423E0_dl_7338
+0x007340 tex RGBA16 16 16 editor_icon_54
+0x007540 gfx unused_3423E0_dl_7540
+0x007548 tex RGBA16 32 32 editor_portrait
+0x007D48 gfx unused_3423E0_dl_7D48
+0x007D50 tex RGBA16 16 16 editor_icon_55
+0x007F50 gfx unused_3423E0_dl_7F50
+0x007F58 tex IA8 128 192 editor_kana
+0x00DF58 gfx unused_3423E0_dl_DF58
+0x00DF60 tex I8 8 16 editor_DF60
+0x00DFE0 gfx unused_3423E0_dl_DFE0
+0x00DFE8 tex I8 16 16 editor_DFE8
+0x00E0E8 vtx unused_3423E0_vtx_E0E8
+0x00E128 gfx unused_3423E0_dl_E128
+0x00E148 vtx unused_3423E0_vtx_E148
+0x00E188 gfx unused_3423E0_dl_E188
+0x00E1A8 gfx unused_3423E0_dl_E1A8

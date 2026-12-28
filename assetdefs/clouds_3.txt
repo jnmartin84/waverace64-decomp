@@ -1,0 +1,4 @@
+rom 0x370F20 0x3718B0 mio0
+base 0x08007400
+uses segment1
+0x000000 tex IA16 64 32 clouds_3

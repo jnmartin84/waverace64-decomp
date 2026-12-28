@@ -1,0 +1,56 @@
+rom 0x32B8E0 0x330990 mio0
+base 0x080B0000
+uses segment1
+0x000000 gfx watercraft_select_dl_0000
+0x000008 tex RGBA16 130 92 craft_select_panel
+0x005D78 gfx watercraft_select_dl_5D78
+0x005D80 tex RGBA16 121 8 watercraft_select_tex_5D80
+0x006510 gfx watercraft_select_dl_6510
+0x006518 tex RGBA16 9 6 craft_select_mark
+0x006588 gfx watercraft_select_dl_6588
+0x006590 tex IA8 64 36 craft_select_80B6590
+0x006E90 gfx watercraft_select_dl_6E90
+0x006E98 tex IA8 64 36 craft_select_80B6E98
+0x007798 gfx watercraft_select_dl_7798
+0x0077A0 tex RGBA16 96 96 craft_select_background
+0x00BFA0 gfx watercraft_select_dl_BFA0
+0x00BFA8 tex IA8 88 10 craft_select_80BBFA8
+0x00C318 gfx watercraft_select_dl_C318
+0x00C320 tex IA8 176 18 text_title_watercraft_select
+0x00CF80 gfx watercraft_select_dl_CF80
+0x00CF88 tex IA8 64 10 text_setting_handling
+0x00D208 gfx watercraft_select_dl_D208
+0x00D210 tex IA8 48 10 text_setting_engine
+0x00D3F0 gfx watercraft_select_dl_D3F0
+0x00D3F8 tex IA8 32 10 text_setting_grip
+0x00D538 gfx watercraft_select_dl_D538
+0x00D540 tex IA8 32 8 text_small_light
+0x00D640 gfx watercraft_select_dl_D640
+0x00D648 tex IA8 40 8 text_small_heavy
+0x00D788 gfx watercraft_select_dl_D788
+0x00D790 tex IA8 32 8 text_small_dash
+0x00D890 gfx watercraft_select_dl_D890
+0x00D898 tex IA8 48 8 text_small_top_end
+0x00DA18 gfx watercraft_select_dl_DA18
+0x00DA20 tex IA8 40 8 text_small_loose
+0x00DB60 gfx watercraft_select_dl_DB60
+0x00DB68 tex IA8 32 8 text_small_tight
+0x00DC68 gfx watercraft_select_dl_DC68
+0x00DC70 tex IA8 128 8 text_small_watercraft_settings
+0x00E070 gfx watercraft_select_dl_E070
+0x00E078 tex IA8 48 8 text_small_custom
+0x00E1F8 viewport watercraft_select_viewport_E1F8
+0x00E208 viewport watercraft_select_viewport_E208
+0x00E218 viewport watercraft_select_viewport_E218
+0x00E228 viewport watercraft_select_viewport_E228
+0x00E238 viewport watercraft_select_viewport_E238
+0x00E248 gfx watercraft_select_dl_E248
+0x00E2B8 gfx watercraft_select_dl_E2B8
+0x00E358 gfx watercraft_select_dl_E358
+0x00E3C8 gfx watercraft_select_dl_E3C8
+0x00E468 gfx watercraft_select_dl_E468
+0x00E478 gfx watercraft_select_dl_E478
+0x00E488 gfx watercraft_select_dl_E488
+0x00E498 gfx watercraft_select_dl_E498
+0x00E4A8 gfx watercraft_select_dl_E4A8
+0x00E500 gfx watercraft_select_dl_E500

@@ -1,0 +1,30 @@
+rom 0x337780 0x338470 mio0
+base 0x08060000
+uses segment1
+0x000000 gfx change_names_dl_0000
+0x000008 tex IA8 63 40 change_names_tex_0008
+0x0009E0 gfx change_names_dl_09E0
+0x0009E8 tex RGBA16 16 14 change_names_tex_09E8
+0x000BA8 gfx change_names_dl_0BA8
+0x000BB0 tex IA8 184 18 text_title_change_names
+0x0018A0 gfx change_names_dl_18A0
+0x0018A8 tex IA8 56 8 text_small_backspace
+0x001A68 gfx change_names_dl_1A68
+0x001A70 tex IA8 40 8 text_small_space
+0x001BB0 gfx change_names_dl_1BB0
+0x001BB8 tex IA8 48 8 text_small_default
+0x001D38 gfx change_names_dl_1D38
+0x001D40 tex IA8 24 8 text_small_end
+0x001E00 viewport change_names_viewport_1E00
+0x001E10 viewport change_names_viewport_1E10
+0x001E20 viewport change_names_viewport_1E20
+0x001E30 viewport change_names_viewport_1E30
+0x001E40 viewport change_names_viewport_1E40
+0x001E50 gfx change_names_dl_1E50
+0x001EC0 gfx change_names_dl_1EC0
+0x001F70 gfx change_names_dl_1F70
+0x001F80 gfx change_names_dl_1F80
+0x001F90 gfx change_names_dl_1F90
+0x001FA0 gfx change_names_dl_1FA0
+0x001FB0 gfx change_names_dl_1FB0
+0x002290 gfx change_names_dl_2290

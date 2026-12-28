@@ -1,0 +1,4 @@
+rom 0x3733B0 0x3738D0 mio0
+base 0x08004400
+uses segment1
+0x000000 tex IA16 32 32 splash_0

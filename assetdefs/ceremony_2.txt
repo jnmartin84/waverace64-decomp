@@ -1,0 +1,23 @@
+rom 0x340F20 0x3423E0 mio0
+base 0x08090000
+uses segment1
+0x000000 vtx ceremony_2_vtx_0000
+0x000430 vtx ceremony_2_vtx_0430
+0x000470 vtx ceremony_2_vtx_0470
+0x0004F0 vtx ceremony_2_vtx_04F0
+0x000510 gfx ceremony_2_dl_0510
+0x000A88 gfx ceremony_2_dl_0A88
+0x000A90 gfx ceremony_2_dl_0A90
+0x000A98 tex IA8 56 10 text_normal_winner
+0x000CC8 gfx ceremony_2_dl_0CC8
+0x000CD0 tex IA8 72 10 text_normal_2nd_place
+0x000FA0 gfx ceremony_2_dl_0FA0
+0x000FA8 tex IA8 72 10 text_normal_3rd_place
+0x001278 gfx ceremony_2_dl_1278
+0x001280 tex IA8 72 10 text_normal_4th_place
+0x001550 gfx ceremony_2_dl_1550
+0x001558 tex IA8 192 10 text_normal_challenge_next_class
+0x001CD8 gfx ceremony_2_dl_1CD8
+0x001CE0 tex IA8 240 18 text_title_total_point_ranking
+0x002DC0 gfx ceremony_2_dl_2DC0
+0x002DC8 tex IA8 24 12 text_normal_new

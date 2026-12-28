@@ -1,0 +1,21 @@
+rom 0x29CB00 0x29F7E0 mio0
+base 0x8029A200
+uses segment1
+0x000000 vtx kind9_0_vtx_0000
+0x000100 vtx kind9_0_vtx_0100
+0x000300 vtx kind9_0_vtx_0300
+0x000500 vtx kind9_0_vtx_0500
+0x000600 vtx kind9_0_vtx_0600
+0x0006E0 vtx kind9_0_vtx_06E0
+0x000720 vtx kind9_0_vtx_0720
+0x000760 tex RGBA16 64 32 kind9_0_tex_0760
+0x001760 tex RGBA16 64 32 kind9_0_tex_1760
+0x002760 tex RGBA16 32 32 kind9_0_tex_2760
+0x002F60 tex RGBA16 32 32 kind9_0_tex_2F60
+0x003760 tex RGBA16 32 32 kind9_0_tex_3760
+0x003F60 tex RGBA16 32 32 kind9_0_tex_3F60
+0x004760 tex RGBA16 64 32 kind9_0_tex_4760
+0x005760 gfx kind9_0_dl_5760
+0x005870 gfx kind9_0_dl_5870
+0x005880 gfx kind9_0_dl_5880
+0x005AD8 gfx kind9_0_dl_5AD8

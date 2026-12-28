@@ -1,0 +1,4 @@
+rom 0x3679D0 0x3684B0 mio0
+base 0x08000400
+uses segment1
+0x000000 tex RGBA32 32 32 waves_7

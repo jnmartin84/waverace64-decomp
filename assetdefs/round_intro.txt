@@ -1,0 +1,37 @@
+rom 0x333E60 0x336790 mio0
+base 0x08047000
+uses segment1
+0x000000 gfx round_intro_dl_0000
+0x000008 tex RGBA16 156 3 round_intro_tex_0008
+0x0003B0 gfx round_intro_dl_03B0
+0x0003B8 tex RGBA16 156 3 round_intro_tex_03B8
+0x000760 gfx round_intro_dl_0760
+0x000768 tex RGBA16 104 3 round_intro_tex_0768
+0x0009D8 gfx round_intro_dl_09D8
+0x0009E0 tex RGBA16 104 3 round_intro_tex_09E0
+0x000C50 gfx round_intro_dl_0C50
+0x000C58 tex IA8 64 22 round_intro_place_0
+0x0011D8 gfx round_intro_dl_11D8
+0x0011E0 tex IA8 64 22 round_intro_place_1
+0x001760 gfx round_intro_dl_1760
+0x001768 tex IA8 64 22 round_intro_place_2
+0x001CE8 gfx round_intro_dl_1CE8
+0x001CF0 tex IA8 64 22 round_intro_place_3
+0x002270 gfx round_intro_dl_2270
+0x002278 tex IA8 64 22 round_intro_place_4
+0x0027F8 gfx round_intro_dl_27F8
+0x002800 tex IA8 176 18 text_title_championship
+0x003460 gfx round_intro_dl_3460
+0x003468 tex IA8 224 18 text_title_normal_6_rounds
+0x004428 gfx round_intro_dl_4428
+0x004430 tex IA8 192 18 text_title_hard_7_rounds
+0x0051B0 gfx round_intro_dl_51B0
+0x0051B8 tex IA8 216 18 text_title_expert_8_rounds
+0x0060E8 gfx round_intro_dl_60E8
+0x0060F0 tex IA8 232 18 text_title_reverse_8_rounds
+0x007140 gfx round_intro_dl_7140
+0x007148 tex IA8 88 8 text_small_course_record
+0x007408 viewport round_intro_viewport_7408
+0x007418 gfx round_intro_dl_7418
+0x007480 gfx round_intro_dl_7480
+0x0074E0 gfx round_intro_dl_74E0

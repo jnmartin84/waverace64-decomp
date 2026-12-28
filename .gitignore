@@ -1,0 +1,13 @@
+# the ROM and everything made from it
+*.z64
+*.n64
+*.v64
+/assets/
+/build/
+
+# the compiler, downloaded by the build
+/tools/ido5.3/
+
+__pycache__/
+.venv/
+.DS_Store

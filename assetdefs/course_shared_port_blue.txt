@@ -1,0 +1,55 @@
+rom 0x2789E0 0x2829A0 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 32 32 course_shared_port_blue_tex_0000
+0x000800 tex RGBA16 64 32 course_shared_port_blue_tex_0800
+0x001800 tex RGBA16 64 32 course_shared_port_blue_tex_1800
+0x002800 tex RGBA16 64 32 course_shared_port_blue_tex_2800
+0x003800 tex RGBA16 32 64 course_shared_port_blue_tex_3800
+0x004800 tex RGBA16 64 32 course_shared_port_blue_tex_4800
+0x005800 tex RGBA16 32 32 course_shared_port_blue_tex_5800
+0x006000 tex RGBA16 32 64 course_shared_port_blue_tex_6000
+0x007000 tex RGBA16 32 64 course_shared_port_blue_tex_7000
+0x008000 tex RGBA16 32 32 course_shared_port_blue_tex_8000
+0x008800 tex RGBA16 32 64 course_shared_port_blue_tex_8800
+0x009800 tex RGBA16 32 64 course_shared_port_blue_tex_9800
+0x00A800 tex RGBA16 32 32 course_shared_port_blue_tex_A800
+0x00B000 tex RGBA16 32 32 course_shared_port_blue_tex_B000
+0x00B800 tex RGBA16 32 64 course_shared_port_blue_tex_B800
+0x00C800 tex RGBA16 32 32 course_shared_port_blue_tex_C800
+0x00D000 tex RGBA16 64 32 course_shared_port_blue_tex_D000
+0x00E000 tex RGBA16 32 64 course_shared_port_blue_tex_E000
+0x00F000 tex RGBA16 64 32 course_shared_port_blue_tex_F000
+0x010000 vtx course_shared_port_blue_vtx_10000
+0x0100E0 vtx course_shared_port_blue_vtx_100E0
+0x010140 vtx course_shared_port_blue_vtx_10140
+0x010200 vtx course_shared_port_blue_vtx_10200
+0x010340 vtx course_shared_port_blue_vtx_10340
+0x010400 vtx course_shared_port_blue_vtx_10400
+0x010540 vtx course_shared_port_blue_vtx_10540
+0x010600 vtx course_shared_port_blue_vtx_10600
+0x010740 vtx course_shared_port_blue_vtx_10740
+0x0107C0 vtx course_shared_port_blue_vtx_107C0
+0x010820 vtx course_shared_port_blue_vtx_10820
+0x010860 vtx course_shared_port_blue_vtx_10860
+0x0108A0 gfx course_shared_port_blue_dl_108A0
+0x0109C0 gfx course_shared_port_blue_dl_109C0
+0x0109D0 gfx course_shared_port_blue_dl_109D0
+0x0109D8 gfx course_shared_port_blue_dl_109D8
+0x010AE0 gfx course_shared_port_blue_dl_10AE0
+0x010AF0 gfx course_shared_port_blue_dl_10AF0
+0x010AF8 gfx course_shared_port_blue_dl_10AF8
+0x010C00 gfx course_shared_port_blue_dl_10C00
+0x010C10 gfx course_shared_port_blue_dl_10C10
+0x010C18 gfx course_shared_port_blue_dl_10C18
+0x010D20 gfx course_shared_port_blue_dl_10D20
+0x010D30 gfx course_shared_port_blue_dl_10D30
+0x010D38 gfx course_shared_port_blue_dl_10D38
+0x010DF0 gfx course_shared_port_blue_dl_10DF0
+0x010E00 gfx course_shared_port_blue_dl_10E00
+0x010E08 gfx course_shared_port_blue_dl_10E08
+0x010ED0 gfx course_shared_port_blue_dl_10ED0
+0x010EE8 gfx course_shared_port_blue_dl_10EE8
+0x010EF0 lights1 course_shared_port_blue_lights_10EF0
+0x010F20 gfx course_shared_port_blue_dl_10F20
+0x010F28 gfx course_shared_port_blue_dl_10F28

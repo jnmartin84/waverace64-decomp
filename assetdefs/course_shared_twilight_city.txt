@@ -1,0 +1,39 @@
+rom 0x2829A0 0x289570 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 32 32 course_shared_twilight_city_tex_0000
+0x000800 tex RGBA16 32 64 course_shared_twilight_city_tex_0800
+0x001800 tex RGBA16 32 64 course_shared_twilight_city_tex_1800
+0x002800 tex RGBA16 32 64 course_shared_twilight_city_tex_2800
+0x003800 tex RGBA16 32 64 course_shared_twilight_city_tex_3800
+0x004800 tex RGBA16 32 64 course_shared_twilight_city_tex_4800
+0x005800 tex RGBA16 64 32 course_shared_twilight_city_tex_5800
+0x006800 tex RGBA16 32 64 course_shared_twilight_city_tex_6800
+0x007800 tex RGBA16 32 64 course_shared_twilight_city_tex_7800
+0x008800 tex RGBA16 32 64 course_shared_twilight_city_tex_8800
+0x009800 tex RGBA16 64 32 course_shared_twilight_city_tex_9800
+0x00A800 tex RGBA16 32 64 course_shared_twilight_city_tex_A800
+0x00B800 tex RGBA16 32 32 course_shared_twilight_city_tex_B800
+0x00C000 tex IA16 32 64 course_shared_twilight_city_tex_C000
+0x00D000 tex RGBA16 32 64 course_shared_twilight_city_tex_D000
+0x00E000 tex RGBA16 32 64 course_shared_twilight_city_tex_E000
+0x00F000 vtx course_shared_twilight_city_vtx_F000
+0x00F0A0 vtx course_shared_twilight_city_vtx_F0A0
+0x00F120 vtx course_shared_twilight_city_vtx_F120
+0x00F1C0 vtx course_shared_twilight_city_vtx_F1C0
+0x00F240 gfx course_shared_twilight_city_dl_F240
+0x00F2C0 gfx course_shared_twilight_city_dl_F2C0
+0x00F2D0 gfx course_shared_twilight_city_dl_F2D0
+0x00F348 gfx course_shared_twilight_city_dl_F348
+0x00F358 gfx course_shared_twilight_city_dl_F358
+0x00F3D8 gfx course_shared_twilight_city_dl_F3D8
+0x00F3E8 gfx course_shared_twilight_city_dl_F3E8
+0x00F460 gfx course_shared_twilight_city_dl_F460
+0x00F470 gfx course_shared_twilight_city_dl_F470
+0x00F478 tex RGBA16 32 128 twilight_city_scroll_0
+0x011478 gfx course_shared_twilight_city_dl_11478
+0x011480 tex RGBA16 32 128 twilight_city_scroll_1
+0x013480 gfx course_shared_twilight_city_dl_13480
+0x013488 tex RGBA16 32 64 twilight_city_frame_0
+0x014488 tex RGBA16 32 64 twilight_city_frame_1
+0x015488 tex RGBA16 32 64 twilight_city_frame_2

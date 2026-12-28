@@ -1,0 +1,73 @@
+rom 0x33BEB0 0x340F20 mio0
+base 0x08060000
+uses segment1
+0x000000 gfx save_load_dl_0000
+0x000008 tex RGBA16 32 32 save_load_tex_0008
+0x000808 gfx save_load_dl_0808
+0x000810 tex RGBA16 32 32 save_load_tex_0810
+0x001010 gfx save_load_dl_1010
+0x001018 tex IA8 44 20 save_load_tex_1018
+0x001388 gfx save_load_dl_1388
+0x001390 tex IA8 44 20 save_load_tex_1390
+0x001700 gfx save_load_dl_1700
+0x001708 tex IA8 32 32 save_load_tex_1708
+0x001B08 gfx save_load_dl_1B08
+0x001B10 tex IA8 63 40 save_load_8061B10
+0x0024E8 gfx save_load_dl_24E8
+0x0024F0 tex RGBA32 24 24 save_load_tex_24F0
+0x002DF0 gfx save_load_dl_2DF0
+0x002DF8 tex IA8 40 10 text_normal_copy
+0x002F88 gfx save_load_dl_2F88
+0x002F90 tex IA8 48 10 text_normal_erase
+0x003170 gfx save_load_dl_3170
+0x003178 tex IA8 80 10 text_normal_watercraft
+0x003498 gfx save_load_dl_3498
+0x0034A0 tex IA8 88 10 text_normal_times_and_scores
+0x003810 gfx save_load_dl_3810
+0x003818 tex IA8 192 18 text_title_save_and_load
+0x004598 gfx save_load_dl_4598
+0x0045A0 tex IA8 56 8 text_small_game_pak
+0x004760 gfx save_load_dl_4760
+0x004768 tex IA8 96 8 text_small_controller_pak
+0x004A68 gfx save_load_dl_4A68
+0x004A70 tex IA8 96 16 text_tip_copying
+0x005070 gfx save_load_dl_5070
+0x005078 tex IA8 224 30 save_load_message_6
+0x006AB8 gfx save_load_dl_6AB8
+0x006AC0 tex IA8 88 16 text_tip_erasing
+0x007040 gfx save_load_dl_7040
+0x007048 tex IA8 256 30 save_load_message_5
+0x008E48 gfx save_load_dl_8E48
+0x008E50 tex IA8 240 30 save_load_message_4
+0x00AA70 gfx save_load_dl_AA70
+0x00AA78 tex IA8 256 30 save_load_message_0
+0x00C878 gfx save_load_dl_C878
+0x00C880 tex IA8 192 30 save_load_message_2
+0x00DF00 gfx save_load_dl_DF00
+0x00DF08 tex IA8 184 16 text_tip_unable_to_copy
+0x00EA88 gfx save_load_dl_EA88
+0x00EA90 tex IA8 192 16 text_tip_unable_to_erase
+0x00F690 gfx save_load_dl_F690
+0x00F698 tex IA8 48 10 text_normal_for_1p
+0x00F878 gfx save_load_dl_F878
+0x00F880 tex IA8 48 10 text_normal_for_2p
+0x00FA60 viewport save_load_viewport_FA60
+0x00FA70 viewport save_load_viewport_FA70
+0x00FA80 viewport save_load_viewport_FA80
+0x00FA90 viewport save_load_viewport_FA90
+0x00FAA0 viewport save_load_viewport_FAA0
+0x00FAB0 gfx save_load_dl_FAB0
+0x00FB30 gfx save_load_dl_FB30
+0x00FB88 gfx save_load_dl_FB88
+0x00FBE0 gfx save_load_dl_FBE0
+0x00FC08 gfx save_load_dl_FC08
+0x00FC48 gfx save_load_dl_FC48
+0x00FC68 gfx save_load_dl_FC68
+0x00FCA8 gfx save_load_dl_FCA8
+0x00FCC8 gfx save_load_dl_FCC8
+0x00FD08 gfx save_load_dl_FD08
+0x00FD78 gfx save_load_dl_FD78
+0x00FDD0 gfx save_load_dl_FDD0
+0x00FDE0 gfx save_load_dl_FDE0
+0x00FDF0 gfx save_load_dl_FDF0
+0x00FE00 gfx save_load_dl_FE00

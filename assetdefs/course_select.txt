@@ -1,0 +1,16 @@
+rom 0x330990 0x3320E0 mio0
+base 0x080A0000
+uses segment1
+0x000000 gfx course_select_dl_0000
+0x000008 tex RGBA16 118 67 course_select_level_panel
+0x003DD0 gfx course_select_dl_3DD0
+0x003DD8 tex RGBA16 118 33 course_select_lower_panel
+0x005C48 gfx course_select_dl_5C48
+0x005C50 tex IA8 192 18 text_title_course_select
+0x0069D0 gfx course_select_dl_69D0
+0x0069D8 tex IA8 64 8 text_small_best_score
+0x006BD8 gfx course_select_dl_6BD8
+0x006BE0 tex IA8 56 8 text_small_handicap
+0x006DA0 viewport course_select_viewport_6DA0
+0x006DB0 gfx course_select_dl_6DB0
+0x006E00 gfx course_select_dl_6E00

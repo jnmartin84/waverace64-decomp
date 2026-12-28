@@ -1,0 +1,33 @@
+rom 0x2D35F0 0x2DEB90 raw
+base 0x80306800
+uses segment1
+0x000000 s32 glacier_coast_gate_open_side
+0x000004 place glacier_coast_start_places
+0x000008 buoy glacier_coast_buoys_normal
+0x0001E8 buoy glacier_coast_buoys_hard
+0x0003C8 buoy glacier_coast_buoys_expert
+0x0005A8 ramp glacier_coast_ramps
+0x0005B4 point glacier_coast_points
+0x0005BC wall_grid glacier_coast_wall_grid_infos
+0x0005FC wall glacier_coast_walls
+0x0015FC u8 glacier_coast_wall_lists
+0x002004 s16 glacier_coast_wall_cells
+0x006C04 triangle_grid glacier_coast_triangle_grid_infos
+0x006C40 u16 glacier_coast_triangle_cells
+0x007FC0 u16 glacier_coast_triangle_lists
+0x008654 triangle glacier_coast_triangles
+0x00AF94 place glacier_coast_boundary_points
+0x00B100 hidden glacier_coast_hidden_points
+0x00B174 object glacier_coast_objects
+0x00B1F8 u32 course_pad_glacier_coast_pad_B1F8
+0x00B200 buoy glacier_coast_buoys_stunt
+0x00B240 ramp glacier_coast_ramps_stunt
+0x00B24C ring glacier_coast_rings
+0x00B300 point glacier_coast_points_stunt
+0x00B308 u32 course_pad_glacier_coast_pad_B308
+0x00B310 buoy glacier_coast_buoys_round_intro
+0x00B3F0 ramp glacier_coast_ramps_round_intro
+0x00B3FC point glacier_coast_points_round_intro
+0x00B404 u32 course_pad_glacier_coast_pad_B404
+0x00B410 buoy glacier_coast_buoys_reverse
+0x00B598 u32 course_pad_glacier_coast_pad_B598

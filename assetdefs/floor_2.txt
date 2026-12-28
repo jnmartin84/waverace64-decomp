@@ -1,0 +1,4 @@
+rom 0x36BBD0 0x36C210 mio0
+base 0x08001400
+uses segment1
+0x000000 tex RGBA16 16 128 floor_2

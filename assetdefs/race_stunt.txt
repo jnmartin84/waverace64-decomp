@@ -1,0 +1,66 @@
+rom 0x405810 0x40B530 mio0
+base 0x08024000
+uses segment1
+0x000000 gfx race_stunt_dl_0000
+0x000008 tex RGBA32 36 12 stunt_score
+0x0006C8 gfx race_stunt_dl_06C8
+0x0006D0 tex IA8 32 12 stunt_time
+0x000850 gfx race_stunt_dl_0850
+0x000858 tex IA8 40 12 stunt_stunt
+0x000A38 gfx race_stunt_dl_0A38
+0x000A40 tex IA8 32 12 stunt_ring
+0x000BC0 gfx race_stunt_dl_0BC0
+0x000BC8 tex RGBA32 12 16 stunt_digit_small_0
+0x000EC8 tex RGBA32 12 16 stunt_digit_small_1
+0x0011C8 tex RGBA32 12 16 stunt_digit_small_2
+0x0014C8 tex RGBA32 12 16 stunt_digit_small_3
+0x0017C8 tex RGBA32 12 16 stunt_digit_small_4
+0x001AC8 tex RGBA32 12 16 stunt_digit_small_5
+0x001DC8 tex RGBA32 12 16 stunt_digit_small_6
+0x0020C8 tex RGBA32 12 16 stunt_digit_small_7
+0x0023C8 tex RGBA32 12 16 stunt_digit_small_8
+0x0026C8 tex RGBA32 12 16 stunt_digit_small_9
+0x0029C8 gfx race_stunt_dl_29C8
+0x0029D0 tex IA8 16 16 stunt_digit_popup_0
+0x002AD0 tex IA8 16 16 stunt_digit_popup_1
+0x002BD0 tex IA8 16 16 stunt_digit_popup_2
+0x002CD0 tex IA8 16 16 stunt_digit_popup_3
+0x002DD0 tex IA8 16 16 stunt_digit_popup_4
+0x002ED0 tex IA8 16 16 stunt_digit_popup_5
+0x002FD0 tex IA8 16 16 stunt_digit_popup_6
+0x0030D0 tex IA8 16 16 stunt_digit_popup_7
+0x0031D0 tex IA8 16 16 stunt_digit_popup_8
+0x0032D0 tex IA8 16 16 stunt_digit_popup_9
+0x0033D0 gfx race_stunt_dl_33D0
+0x0033D8 tex RGBA32 16 20 stunt_digit_large_0
+0x0038D8 tex RGBA32 16 20 stunt_digit_large_1
+0x003DD8 tex RGBA32 16 20 stunt_digit_large_2
+0x0042D8 tex RGBA32 16 20 stunt_digit_large_3
+0x0047D8 tex RGBA32 16 20 stunt_digit_large_4
+0x004CD8 tex RGBA32 16 20 stunt_digit_large_5
+0x0051D8 tex RGBA32 16 20 stunt_digit_large_6
+0x0056D8 tex RGBA32 16 20 stunt_digit_large_7
+0x005BD8 tex RGBA32 16 20 stunt_digit_large_8
+0x0060D8 tex RGBA32 16 20 stunt_digit_large_9
+0x0065D8 gfx race_stunt_dl_65D8
+0x0065E0 tex IA8 32 40 stunt_802A5E0_0
+0x006AE0 tex IA8 32 40 stunt_802A5E0_1
+0x006FE0 tex IA8 32 40 stunt_802A5E0_2
+0x0074E0 tex IA8 32 40 stunt_802A5E0_3
+0x0079E0 tex IA8 32 40 stunt_802A5E0_4
+0x007EE0 tex IA8 32 40 stunt_802A5E0_5
+0x0083E0 gfx race_stunt_dl_83E0
+0x0083E8 tex RGBA32 12 16 stunt_802C3E8_0
+0x0086E8 tex RGBA32 12 16 stunt_802C3E8_1
+0x0089E8 tex RGBA32 12 16 stunt_802C3E8_2
+0x008CE8 tex RGBA32 12 16 stunt_802C3E8_3
+0x008FE8 tex RGBA32 12 16 stunt_802C3E8_4
+0x0092E8 tex RGBA32 12 16 stunt_802C3E8_5
+0x0095E8 tex RGBA32 12 16 stunt_802C3E8_6
+0x0098E8 tex RGBA32 12 16 stunt_802C3E8_7
+0x009BE8 tex RGBA32 12 16 stunt_802C3E8_8
+0x009EE8 tex RGBA32 12 16 stunt_802C3E8_9
+0x00A1E8 gfx race_stunt_dl_A1E8
+0x00A1F0 tex RGBA16 32 32 stunt_802E1F0
+0x00A9F0 gfx race_stunt_dl_A9F0
+0x00A9F8 tex RGBA16 32 32 stunt_802E9F8

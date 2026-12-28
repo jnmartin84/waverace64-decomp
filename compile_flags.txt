@@ -1,0 +1,11 @@
+-xc
+-std=gnu89
+-ferror-limit=0
+-Wno-everything
+-D_LANGUAGE_C
+-D_FINALROM
+-DNDEBUG
+-D_MIPS_SZLONG=32
+-Iinclude
+-Itools/ultralib/include
+-Itools/ultralib/include/PR

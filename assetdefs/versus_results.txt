@@ -1,0 +1,7 @@
+rom 0x333960 0x333E60 mio0
+base 0x08010000
+uses segment1
+0x000000 gfx versus_results_dl_0000
+0x000008 tex IA8 184 18 text_title_2p_vs_results
+0x000CF8 gfx versus_results_dl_0CF8
+0x000D00 tex IA8 32 8 text_small_total

@@ -1,0 +1,170 @@
+rom 0x1EFCF0 0x1FB270 mio0
+base 0x0D000000
+uses course_shared_sunset_bay segment1
+0x000000 tex RGBA16 64 32 course_sunset_bay_tex_0000
+0x001000 tex RGBA16 64 32 course_sunset_bay_tex_1000
+0x002000 tex RGBA16 64 32 course_sunset_bay_tex_2000
+0x003000 tex RGBA16 64 32 course_sunset_bay_tex_3000
+0x004000 tex RGBA16 64 32 course_sunset_bay_tex_4000
+0x005000 tex RGBA16 64 32 course_sunset_bay_tex_5000
+0x006000 tex RGBA16 64 32 course_sunset_bay_tex_6000
+0x007000 tex RGBA16 64 32 course_sunset_bay_tex_7000
+0x008000 tex RGBA16 32 32 course_sunset_bay_tex_8000
+0x008800 tex RGBA16 8 8 course_sunset_bay_tex_8800
+0x008880 tex RGBA16 8 8 course_sunset_bay_tex_8880
+0x008900 tex RGBA16 32 64 course_sunset_bay_tex_8900
+0x009900 tex RGBA16 32 32 course_sunset_bay_tex_9900
+0x00A100 tex RGBA16 32 64 course_sunset_bay_tex_A100
+0x00B100 tex RGBA16 64 32 course_sunset_bay_tex_B100
+0x00C100 tex RGBA16 64 32 course_sunset_bay_tex_C100
+0x00D100 tex RGBA16 64 32 course_sunset_bay_tex_D100
+0x00E100 tex RGBA16 64 32 course_sunset_bay_tex_E100
+0x00F100 tex RGBA16 16 16 course_sunset_bay_tex_F100
+0x00F300 tex RGBA16 32 32 course_sunset_bay_tex_F300
+0x00FB00 vtx course_sunset_bay_vtx_FB00
+0x00FD00 vtx course_sunset_bay_vtx_FD00
+0x00FF00 vtx course_sunset_bay_vtx_FF00
+0x00FF40 vtx course_sunset_bay_vtx_FF40
+0x00FF80 vtx course_sunset_bay_vtx_FF80
+0x010020 vtx course_sunset_bay_vtx_10020
+0x0100E0 vtx course_sunset_bay_vtx_100E0
+0x0101B0 vtx course_sunset_bay_vtx_101B0
+0x010250 vtx course_sunset_bay_vtx_10250
+0x0102D0 vtx course_sunset_bay_vtx_102D0
+0x0103A0 vtx course_sunset_bay_vtx_103A0
+0x0103E0 vtx course_sunset_bay_vtx_103E0
+0x010460 vtx course_sunset_bay_vtx_10460
+0x010520 vtx course_sunset_bay_vtx_10520
+0x010560 vtx course_sunset_bay_vtx_10560
+0x010760 vtx course_sunset_bay_vtx_10760
+0x010960 vtx course_sunset_bay_vtx_10960
+0x0109A0 vtx course_sunset_bay_vtx_109A0
+0x010BA0 vtx course_sunset_bay_vtx_10BA0
+0x010D20 vtx course_sunset_bay_vtx_10D20
+0x010F20 vtx course_sunset_bay_vtx_10F20
+0x011120 vtx course_sunset_bay_vtx_11120
+0x011220 vtx course_sunset_bay_vtx_11220
+0x011260 vtx course_sunset_bay_vtx_11260
+0x0112A0 vtx course_sunset_bay_vtx_112A0
+0x011420 vtx course_sunset_bay_vtx_11420
+0x011620 vtx course_sunset_bay_vtx_11620
+0x011780 vtx course_sunset_bay_vtx_11780
+0x0118A0 vtx course_sunset_bay_vtx_118A0
+0x0119E0 vtx course_sunset_bay_vtx_119E0
+0x011A50 vtx course_sunset_bay_vtx_11A50
+0x011AD0 vtx course_sunset_bay_vtx_11AD0
+0x011CD0 vtx course_sunset_bay_vtx_11CD0
+0x011E40 vtx course_sunset_bay_vtx_11E40
+0x011EC0 vtx course_sunset_bay_vtx_11EC0
+0x011F40 vtx course_sunset_bay_vtx_11F40
+0x011FC0 vtx course_sunset_bay_vtx_11FC0
+0x012040 vtx course_sunset_bay_vtx_12040
+0x012160 vtx course_sunset_bay_vtx_12160
+0x0121A0 vtx course_sunset_bay_vtx_121A0
+0x0123A0 vtx course_sunset_bay_vtx_123A0
+0x0125A0 vtx course_sunset_bay_vtx_125A0
+0x012620 vtx course_sunset_bay_vtx_12620
+0x012660 vtx course_sunset_bay_vtx_12660
+0x0126E0 vtx course_sunset_bay_vtx_126E0
+0x012780 vtx course_sunset_bay_vtx_12780
+0x0127C0 vtx course_sunset_bay_vtx_127C0
+0x012820 vtx course_sunset_bay_vtx_12820
+0x0128A0 vtx course_sunset_bay_vtx_128A0
+0x012A60 vtx course_sunset_bay_vtx_12A60
+0x012AA0 vtx course_sunset_bay_vtx_12AA0
+0x012B20 vtx course_sunset_bay_vtx_12B20
+0x012C00 vtx course_sunset_bay_vtx_12C00
+0x012CE0 vtx course_sunset_bay_vtx_12CE0
+0x012D50 vtx course_sunset_bay_vtx_12D50
+0x012E10 vtx course_sunset_bay_vtx_12E10
+0x012ED0 vtx course_sunset_bay_vtx_12ED0
+0x012F30 vtx course_sunset_bay_vtx_12F30
+0x012FB0 vtx course_sunset_bay_vtx_12FB0
+0x013130 vtx course_sunset_bay_vtx_13130
+0x0131B0 vtx course_sunset_bay_vtx_131B0
+0x013230 vtx course_sunset_bay_vtx_13230
+0x013330 vtx course_sunset_bay_vtx_13330
+0x0133D0 vtx course_sunset_bay_vtx_133D0
+0x013470 vtx course_sunset_bay_vtx_13470
+0x0134F0 vtx course_sunset_bay_vtx_134F0
+0x013570 vtx course_sunset_bay_vtx_13570
+0x013770 vtx course_sunset_bay_vtx_13770
+0x013810 vtx course_sunset_bay_vtx_13810
+0x013890 vtx course_sunset_bay_vtx_13890
+0x013A10 vtx course_sunset_bay_vtx_13A10
+0x013A40 vtx course_sunset_bay_vtx_13A40
+0x013C40 vtx course_sunset_bay_vtx_13C40
+0x013D30 vtx course_sunset_bay_vtx_13D30
+0x013DF0 vtx course_sunset_bay_vtx_13DF0
+0x013F70 vtx course_sunset_bay_vtx_13F70
+0x014030 vtx course_sunset_bay_vtx_14030
+0x0140B0 vtx course_sunset_bay_vtx_140B0
+0x0141D0 vtx course_sunset_bay_vtx_141D0
+0x0142B0 vtx course_sunset_bay_vtx_142B0
+0x014330 vtx course_sunset_bay_vtx_14330
+0x0143E0 vtx course_sunset_bay_vtx_143E0
+0x014520 vtx course_sunset_bay_vtx_14520
+0x014660 vtx course_sunset_bay_vtx_14660
+0x0147E0 vtx course_sunset_bay_vtx_147E0
+0x0148A0 vtx course_sunset_bay_vtx_148A0
+0x014A70 vtx course_sunset_bay_vtx_14A70
+0x014B30 vtx course_sunset_bay_vtx_14B30
+0x014C30 vtx course_sunset_bay_vtx_14C30
+0x014CB0 vtx course_sunset_bay_vtx_14CB0
+0x014D90 vtx course_sunset_bay_vtx_14D90
+0x014E10 vtx course_sunset_bay_vtx_14E10
+0x014F10 vtx course_sunset_bay_vtx_14F10
+0x014F50 vtx course_sunset_bay_vtx_14F50
+0x014F90 vtx course_sunset_bay_vtx_14F90
+0x0150F0 vtx course_sunset_bay_vtx_150F0
+0x015150 vtx course_sunset_bay_vtx_15150
+0x0151B0 vtx course_sunset_bay_vtx_151B0
+0x0152D0 vtx course_sunset_bay_vtx_152D0
+0x015410 vtx course_sunset_bay_vtx_15410
+0x015490 vtx course_sunset_bay_vtx_15490
+0x015510 vtx course_sunset_bay_vtx_15510
+0x015590 vtx course_sunset_bay_vtx_15590
+0x015610 vtx course_sunset_bay_vtx_15610
+0x015690 vtx course_sunset_bay_vtx_15690
+0x015710 vtx course_sunset_bay_vtx_15710
+0x015790 vtx course_sunset_bay_vtx_15790
+0x015810 vtx course_sunset_bay_vtx_15810
+0x015890 vtx course_sunset_bay_vtx_15890
+0x015910 vtx course_sunset_bay_vtx_15910
+0x015990 vtx course_sunset_bay_vtx_15990
+0x015A10 vtx course_sunset_bay_vtx_15A10
+0x015A90 vtx course_sunset_bay_vtx_15A90
+0x015B10 vtx course_sunset_bay_vtx_15B10
+0x015B90 vtx course_sunset_bay_vtx_15B90
+0x015C10 vtx course_sunset_bay_vtx_15C10
+0x015C90 vtx course_sunset_bay_vtx_15C90
+0x015D10 vtx course_sunset_bay_vtx_15D10
+0x015D90 vtx course_sunset_bay_vtx_15D90
+0x015E10 vtx course_sunset_bay_vtx_15E10
+0x015E90 vtx course_sunset_bay_vtx_15E90
+0x015F10 vtx course_sunset_bay_vtx_15F10
+0x015F90 vtx course_sunset_bay_vtx_15F90
+0x016010 gfx course_sunset_bay_dl_16010
+0x016120 gfx course_sunset_bay_dl_16120
+0x016208 gfx course_sunset_bay_dl_16208
+0x016390 gfx course_sunset_bay_dl_16390
+0x016508 gfx course_sunset_bay_dl_16508
+0x016660 gfx course_sunset_bay_dl_16660
+0x0167A8 gfx course_sunset_bay_dl_167A8
+0x0168F8 gfx course_sunset_bay_dl_168F8
+0x016A30 gfx course_sunset_bay_dl_16A30
+0x016B18 gfx course_sunset_bay_dl_16B18
+0x016BD0 gfx course_sunset_bay_dl_16BD0
+0x016C98 gfx course_sunset_bay_dl_16C98
+0x016CF8 gfx course_sunset_bay_dl_16CF8
+0x016FE0 gfx course_sunset_bay_dl_16FE0
+0x0173D8 gfx course_sunset_bay_dl_173D8
+0x017540 gfx course_sunset_bay_dl_17540
+0x017688 gfx course_sunset_bay_dl_17688
+0x017C28 gfx course_sunset_bay_dl_17C28
+0x017E10 gfx course_sunset_bay_dl_17E10
+0x017FB8 gfx course_sunset_bay_dl_17FB8
+0x0181E8 gfx course_sunset_bay_dl_181E8
+0x018618 gfx course_sunset_bay_dl_18618
+0x018A20 gfx course_sunset_bay_dl_18A20
+0x018D80 gfx course_sunset_bay_dl_18D80

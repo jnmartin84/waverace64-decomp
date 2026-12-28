@@ -1,0 +1,5 @@
+rom 0x30BC50 0x30EC20 mio0
+base 0x08042000
+uses segment1
+0x000000 gfx race_common_1_dl_0000
+0x000008 tex RGBA32 160 40 banner_finish

@@ -1,0 +1,28 @@
+rom 0x2A4ED0 0x2A9F70 raw
+base 0x80306800
+uses segment1
+0x000000 s32 dolphin_park_gate_open_side
+0x000004 place dolphin_park_start_places
+0x000008 buoy dolphin_park_buoys_normal
+0x0001F0 buoy dolphin_park_alt_buoys_normal
+0x0003F8 ramp dolphin_park_ramps
+0x000418 point dolphin_park_points
+0x0004F0 wall_grid dolphin_park_wall_grid_infos
+0x000530 wall dolphin_park_walls
+0x000C30 u8 dolphin_park_wall_lists
+0x000E30 s16 dolphin_park_wall_cells
+0x0016B0 triangle_grid dolphin_park_triangle_grid_infos
+0x0016EC u16 dolphin_park_triangle_cells
+0x002B6C u16 dolphin_park_triangle_lists
+0x0030B4 triangle dolphin_park_triangles
+0x0049B4 place dolphin_park_boundary_points
+0x004BF8 object dolphin_park_objects
+0x004C7C hidden dolphin_park_hidden_points
+0x004D20 buoy dolphin_park_buoys_stunt
+0x004D48 ramp dolphin_park_ramps_stunt
+0x004D7C ring dolphin_park_rings
+0x004E00 point dolphin_park_points_stunt
+0x004ED8 u32 course_pad_dolphin_park_pad_4ED8
+0x004EE0 buoy dolphin_park_buoys_round_intro
+0x004FB0 ramp dolphin_park_ramps_round_intro
+0x004FBC point dolphin_park_points_round_intro

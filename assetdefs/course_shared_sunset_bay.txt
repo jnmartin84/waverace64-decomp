@@ -1,0 +1,18 @@
+rom 0x2631D0 0x268040 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 32 32 course_shared_sunset_bay_tex_0000
+0x000800 tex RGBA16 32 64 course_shared_sunset_bay_tex_0800
+0x001800 tex RGBA16 32 32 course_shared_sunset_bay_tex_1800
+0x002000 tex RGBA16 32 32 course_shared_sunset_bay_tex_2000
+0x002800 tex RGBA16 32 16 course_shared_sunset_bay_tex_2800
+0x002C00 tex RGBA16 32 32 course_shared_sunset_bay_tex_2C00
+0x003400 tex RGBA16 32 32 course_shared_sunset_bay_tex_3400
+0x003C00 tex RGBA16 32 32 course_shared_sunset_bay_tex_3C00
+0x004400 tex RGBA16 32 32 course_shared_sunset_bay_tex_4400
+0x004C00 tex RGBA16 32 32 course_shared_sunset_bay_tex_4C00
+0x005400 tex RGBA16 32 64 course_shared_sunset_bay_tex_5400
+0x006400 tex RGBA16 32 32 course_shared_sunset_bay_tex_6400
+0x006C00 tex RGBA16 64 32 course_shared_sunset_bay_tex_6C00
+0x007C00 tex RGBA16 64 32 course_shared_sunset_bay_tex_7C00
+0x008C00 tex RGBA16 32 32 course_shared_sunset_bay_tex_8C00

@@ -1,0 +1,47 @@
+rom 0x320D10 0x327E90 mio0
+base 0x08024000
+uses segment1
+0x000000 gfx warm_up_dl_0000
+0x000008 tex IA8 256 14 text_tip_warm_up_first
+0x000E08 gfx warm_up_dl_0E08
+0x000E10 tex IA8 264 14 text_tip_34
+0x001C80 gfx warm_up_dl_1C80
+0x001C88 tex IA8 208 14 text_tip_35
+0x0027E8 gfx warm_up_dl_27E8
+0x0027F0 tex IA8 280 14 text_tip_36
+0x003740 gfx warm_up_dl_3740
+0x003748 tex IA8 240 14 text_tip_37
+0x004468 gfx warm_up_dl_4468
+0x004470 tex IA8 392 14 text_tip_38
+0x0059E0 gfx warm_up_dl_59E0
+0x0059E8 tex IA8 256 14 text_tip_39
+0x0067E8 gfx warm_up_dl_67E8
+0x0067F0 tex IA8 216 14 text_tip_40
+0x0073C0 gfx warm_up_dl_73C0
+0x0073C8 tex IA8 240 14 text_tip_41
+0x0080E8 gfx warm_up_dl_80E8
+0x0080F0 tex IA8 256 14 text_tip_42
+0x008EF0 gfx warm_up_dl_8EF0
+0x008EF8 tex IA8 384 14 text_tip_43
+0x00A3F8 gfx warm_up_dl_A3F8
+0x00A400 tex IA8 384 14 text_tip_44
+0x00B900 gfx warm_up_dl_B900
+0x00B908 tex IA8 216 14 text_tip_45
+0x00C4D8 gfx warm_up_dl_C4D8
+0x00C4E0 tex IA8 384 14 text_tip_46
+0x00D9E0 gfx warm_up_dl_D9E0
+0x00D9E8 tex IA8 272 14 text_tip_47
+0x00E8C8 gfx warm_up_dl_E8C8
+0x00E8D0 tex IA8 240 14 text_tip_48
+0x00F5F0 gfx warm_up_dl_F5F0
+0x00F5F8 tex IA8 192 14 text_tip_49
+0x010078 gfx warm_up_dl_10078
+0x010080 tex IA8 280 14 text_tip_50
+0x010FD0 gfx warm_up_dl_10FD0
+0x010FD8 tex IA8 296 14 text_tip_51
+0x012008 gfx warm_up_dl_12008
+0x012010 tex IA8 176 14 text_tip_52
+0x0129B0 gfx warm_up_dl_129B0
+0x0129B8 tex IA8 272 14 text_tip_53
+0x013898 gfx warm_up_dl_13898
+0x0138A0 tex IA8 416 14 text_tip_54

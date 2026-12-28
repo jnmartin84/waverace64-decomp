@@ -1,0 +1,19 @@
+rom 0x3EE830 0x3EF030 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx animal_4_vtx_0000
+0x000040 vtx animal_4_vtx_0040
+0x000080 vtx animal_4_vtx_0080
+0x0000C0 tex RGBA16 64 16 animal_4_tex_00C0
+0x0008C0 gfx animal_4_dl_08C0
+0x000938 gfx animal_4_dl_0938
+0x000940 gfx animal_4_dl_0940
+0x0009B8 gfx animal_4_dl_09B8
+0x0009C0 gfx animal_4_dl_09C0
+0x000A38 gfx animal_4_dl_0A38
+0x000A40 pose animal_4_anim_0_poses
+0x000D10 s16 animal_4_anim_0_part_1
+0x000D38 s16 animal_4_anim_0_part_2
+0x000D60 s16 animal_4_anim_0_part_3
+0x000D88 ptr animal_4_anim_0
+0x000D9C ptr animal_4_anims

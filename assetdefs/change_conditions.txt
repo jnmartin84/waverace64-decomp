@@ -1,0 +1,25 @@
+rom 0x3396A0 0x33AD40 mio0
+base 0x08010000
+uses segment1
+0x000000 gfx change_conditions_dl_0000
+0x000008 tex IA8 72 10 text_normal_defaults
+0x0002D8 gfx change_conditions_dl_02D8
+0x0002E0 tex IA8 120 10 text_normal_wave_conditions
+0x000790 gfx change_conditions_dl_0790
+0x000798 tex IA8 64 10 text_normal_default
+0x000A18 gfx change_conditions_dl_0A18
+0x000A20 tex IA8 40 10 text_normal_calm
+0x000BB0 gfx change_conditions_dl_0BB0
+0x000BB8 tex IA8 40 10 text_normal_wild
+0x000D48 gfx change_conditions_dl_0D48
+0x000D50 tex IA8 56 10 text_normal_random
+0x000F80 gfx change_conditions_dl_0F80
+0x000F88 tex IA8 128 10 text_normal_number_of_misses
+0x001488 gfx change_conditions_dl_1488
+0x001490 tex IA8 112 10 text_normal_number_of_laps
+0x0018F0 gfx change_conditions_dl_18F0
+0x0018F8 tex IA8 64 10 text_normal_warning
+0x001B78 gfx change_conditions_dl_1B78
+0x001B80 tex IA8 192 10 text_normal_records_not_saved
+0x002300 gfx change_conditions_dl_2300
+0x002308 tex IA8 248 18 text_title_change_conditions

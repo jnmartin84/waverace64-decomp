@@ -1,0 +1,32 @@
+rom 0x2BEBA0 0x2C2160 raw
+base 0x80306800
+uses segment1
+0x000000 s32 drake_lake_gate_open_side
+0x000004 place drake_lake_start_places
+0x000008 buoy drake_lake_buoys_normal
+0x0001C8 buoy drake_lake_buoys_hard
+0x000398 buoy drake_lake_buoys_expert
+0x000588 ramp drake_lake_ramps
+0x000594 point drake_lake_points
+0x0005E8 wall_grid drake_lake_wall_grid_infos
+0x000628 wall drake_lake_walls
+0x000F48 u8 drake_lake_wall_lists
+0x001370 s16 drake_lake_wall_cells
+0x002870 triangle_grid drake_lake_triangle_grid_infos
+0x0028AC u16 drake_lake_triangle_cells
+0x00294C u16 drake_lake_triangle_lists
+0x002A78 triangle drake_lake_triangles
+0x002FF8 place drake_lake_boundary_points
+0x002FFC object drake_lake_objects
+0x0031E8 u32 course_pad_drake_lake_pad_31E8
+0x0031F0 buoy drake_lake_buoys_stunt
+0x003250 ramp drake_lake_ramps_stunt
+0x003278 ring drake_lake_rings
+0x003344 point drake_lake_points_stunt
+0x003398 u32 course_pad_drake_lake_pad_3398
+0x0033A0 buoy drake_lake_buoys_round_intro
+0x003438 ramp drake_lake_ramps_round_intro
+0x003444 point drake_lake_points_round_intro
+0x00344C u32 course_pad_drake_lake_pad_344C
+0x003450 buoy drake_lake_buoys_reverse
+0x0035B8 u32 course_pad_drake_lake_pad_35B8

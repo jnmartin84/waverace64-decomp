@@ -1,0 +1,275 @@
+rom 0x3F5A30 0x405810 mio0
+base 0x0806E000
+uses segment1
+0x000000 vtx ceremony_3_vtx_0000
+0x000340 vtx ceremony_3_vtx_0340
+0x000390 vtx ceremony_3_vtx_0390
+0x000400 vtx ceremony_3_vtx_0400
+0x000460 vtx ceremony_3_vtx_0460
+0x000620 vtx ceremony_3_vtx_0620
+0x0008B0 vtx ceremony_3_vtx_08B0
+0x0009C0 vtx ceremony_3_vtx_09C0
+0x000BA0 vtx ceremony_3_vtx_0BA0
+0x000DA0 vtx ceremony_3_vtx_0DA0
+0x000F80 vtx ceremony_3_vtx_0F80
+0x000FC0 vtx ceremony_3_vtx_0FC0
+0x001040 vtx ceremony_3_vtx_1040
+0x0010E0 vtx ceremony_3_vtx_10E0
+0x001150 vtx ceremony_3_vtx_1150
+0x0011F0 vtx ceremony_3_vtx_11F0
+0x001440 vtx ceremony_3_vtx_1440
+0x001540 vtx ceremony_3_vtx_1540
+0x001670 vtx ceremony_3_vtx_1670
+0x001750 vtx ceremony_3_vtx_1750
+0x001800 vtx ceremony_3_vtx_1800
+0x0018C0 vtx ceremony_3_vtx_18C0
+0x001A20 vtx ceremony_3_vtx_1A20
+0x001AE0 vtx ceremony_3_vtx_1AE0
+0x001BB0 vtx ceremony_3_vtx_1BB0
+0x001D10 vtx ceremony_3_vtx_1D10
+0x001DD0 vtx ceremony_3_vtx_1DD0
+0x001EA0 vtx ceremony_3_vtx_1EA0
+0x002000 vtx ceremony_3_vtx_2000
+0x0020C0 vtx ceremony_3_vtx_20C0
+0x002190 vtx ceremony_3_vtx_2190
+0x0022F0 vtx ceremony_3_vtx_22F0
+0x0023B0 vtx ceremony_3_vtx_23B0
+0x002480 tex CI8 64 32 ceremony_3_tex_2480
+0x002C80 tlut ceremony_3_tlut_2C80
+0x002E80 tex CI8 32 32 ceremony_3_tex_2E80
+0x003280 tlut ceremony_3_tlut_3280
+0x003480 tex CI8 16 32 ceremony_3_tex_3480
+0x003680 tlut ceremony_3_tlut_3680
+0x003880 tex CI8 32 32 ceremony_3_tex_3880
+0x003C80 tlut ceremony_3_tlut_3C80
+0x003E80 tex CI8 16 32 ceremony_3_tex_3E80
+0x004080 tlut ceremony_3_tlut_4080
+0x004280 tex CI8 16 32 ceremony_3_tex_4280
+0x004480 tlut ceremony_3_tlut_4480
+0x004680 tex CI8 16 16 ceremony_3_tex_4680
+0x004780 tlut ceremony_3_tlut_4780
+0x004980 tex CI8 16 16 ceremony_3_tex_4980
+0x004A80 tlut ceremony_3_tlut_4A80
+0x004C80 tex CI8 16 16 ceremony_3_tex_4C80
+0x004D80 tlut ceremony_3_tlut_4D80
+0x004F80 tex CI8 16 32 ceremony_3_tex_4F80
+0x005180 tlut ceremony_3_tlut_5180
+0x005380 tex CI8 32 16 ceremony_3_tex_5380
+0x005580 tlut ceremony_3_tlut_5580
+0x005780 tex CI8 16 16 ceremony_3_tex_5780
+0x005880 tlut ceremony_3_tlut_5880
+0x005A80 tex CI8 16 16 ceremony_3_tex_5A80
+0x005B80 tlut ceremony_3_tlut_5B80
+0x005D80 tex CI8 16 16 ceremony_3_tex_5D80
+0x005E80 tlut ceremony_3_tlut_5E80
+0x006080 tex CI8 16 16 ceremony_3_tex_6080
+0x006180 tlut ceremony_3_tlut_6180
+0x006380 tex CI8 8 16 ceremony_3_tex_6380
+0x006400 tlut ceremony_3_tlut_6400
+0x006600 tex CI8 8 16 ceremony_3_tex_6600
+0x006680 tlut ceremony_3_tlut_6680
+0x006880 tex CI8 8 16 ceremony_3_tex_6880
+0x006900 tlut ceremony_3_tlut_6900
+0x006B00 vtx ceremony_3_vtx_6B00
+0x006BB0 vtx ceremony_3_vtx_6BB0
+0x006DA0 vtx ceremony_3_vtx_6DA0
+0x006EE0 vtx ceremony_3_vtx_6EE0
+0x007120 vtx ceremony_3_vtx_7120
+0x007320 vtx ceremony_3_vtx_7320
+0x007400 vtx ceremony_3_vtx_7400
+0x0074D0 vtx ceremony_3_vtx_74D0
+0x007500 vtx ceremony_3_vtx_7500
+0x0075A0 vtx ceremony_3_vtx_75A0
+0x0076C0 vtx ceremony_3_vtx_76C0
+0x007720 vtx ceremony_3_vtx_7720
+0x0077E0 vtx ceremony_3_vtx_77E0
+0x007920 vtx ceremony_3_vtx_7920
+0x0079D0 vtx ceremony_3_vtx_79D0
+0x007AD0 vtx ceremony_3_vtx_7AD0
+0x007BD0 vtx ceremony_3_vtx_7BD0
+0x007D00 vtx ceremony_3_vtx_7D00
+0x007DE0 vtx ceremony_3_vtx_7DE0
+0x007E90 vtx ceremony_3_vtx_7E90
+0x007F50 vtx ceremony_3_vtx_7F50
+0x0080B0 vtx ceremony_3_vtx_80B0
+0x008170 vtx ceremony_3_vtx_8170
+0x008240 vtx ceremony_3_vtx_8240
+0x0083A0 vtx ceremony_3_vtx_83A0
+0x008460 vtx ceremony_3_vtx_8460
+0x008530 vtx ceremony_3_vtx_8530
+0x008690 vtx ceremony_3_vtx_8690
+0x008750 vtx ceremony_3_vtx_8750
+0x008820 vtx ceremony_3_vtx_8820
+0x008980 vtx ceremony_3_vtx_8980
+0x008A40 vtx ceremony_3_vtx_8A40
+0x008B10 tex CI8 32 32 ceremony_3_tex_8B10
+0x008F10 tlut ceremony_3_tlut_8F10
+0x009110 tex CI8 16 32 ceremony_3_tex_9110
+0x009310 tlut ceremony_3_tlut_9310
+0x009510 tex CI8 32 32 ceremony_3_tex_9510
+0x009910 tlut ceremony_3_tlut_9910
+0x009B10 tex CI8 32 32 ceremony_3_tex_9B10
+0x009F10 tlut ceremony_3_tlut_9F10
+0x00A110 tex CI8 16 32 ceremony_3_tex_A110
+0x00A310 tlut ceremony_3_tlut_A310
+0x00A510 tex CI8 32 16 ceremony_3_tex_A510
+0x00A710 tlut ceremony_3_tlut_A710
+0x00A910 tex CI8 16 16 ceremony_3_tex_A910
+0x00AA10 tlut ceremony_3_tlut_AA10
+0x00AC10 tex CI8 16 16 ceremony_3_tex_AC10
+0x00AD10 tlut ceremony_3_tlut_AD10
+0x00AF10 tex CI8 8 16 ceremony_3_tex_AF10
+0x00AF90 tlut ceremony_3_tlut_AF90
+0x00B190 tex CI8 8 16 ceremony_3_tex_B190
+0x00B210 tlut ceremony_3_tlut_B210
+0x00B410 tex CI8 8 16 ceremony_3_tex_B410
+0x00B490 tlut ceremony_3_tlut_B490
+0x00B690 vtx ceremony_3_vtx_B690
+0x00B870 vtx ceremony_3_vtx_B870
+0x00B990 vtx ceremony_3_vtx_B990
+0x00BAF0 vtx ceremony_3_vtx_BAF0
+0x00BD10 vtx ceremony_3_vtx_BD10
+0x00BED0 vtx ceremony_3_vtx_BED0
+0x00BF70 vtx ceremony_3_vtx_BF70
+0x00C0B0 vtx ceremony_3_vtx_C0B0
+0x00C1F0 vtx ceremony_3_vtx_C1F0
+0x00C330 vtx ceremony_3_vtx_C330
+0x00C430 vtx ceremony_3_vtx_C430
+0x00C4D0 vtx ceremony_3_vtx_C4D0
+0x00C5D0 vtx ceremony_3_vtx_C5D0
+0x00C680 vtx ceremony_3_vtx_C680
+0x00C750 vtx ceremony_3_vtx_C750
+0x00C910 vtx ceremony_3_vtx_C910
+0x00CA40 vtx ceremony_3_vtx_CA40
+0x00CB20 vtx ceremony_3_vtx_CB20
+0x00CBD0 vtx ceremony_3_vtx_CBD0
+0x00CC90 vtx ceremony_3_vtx_CC90
+0x00CDF0 vtx ceremony_3_vtx_CDF0
+0x00CEB0 vtx ceremony_3_vtx_CEB0
+0x00CF80 vtx ceremony_3_vtx_CF80
+0x00D0E0 vtx ceremony_3_vtx_D0E0
+0x00D1A0 vtx ceremony_3_vtx_D1A0
+0x00D270 vtx ceremony_3_vtx_D270
+0x00D3D0 vtx ceremony_3_vtx_D3D0
+0x00D490 vtx ceremony_3_vtx_D490
+0x00D560 vtx ceremony_3_vtx_D560
+0x00D6C0 vtx ceremony_3_vtx_D6C0
+0x00D780 vtx ceremony_3_vtx_D780
+0x00D850 tex CI8 32 32 ceremony_3_tex_D850
+0x00DC50 tlut ceremony_3_tlut_DC50
+0x00DE50 tex CI8 32 32 ceremony_3_tex_DE50
+0x00E250 tlut ceremony_3_tlut_E250
+0x00E450 tex CI8 32 32 ceremony_3_tex_E450
+0x00E850 tlut ceremony_3_tlut_E850
+0x00EA50 tex CI8 64 32 ceremony_3_tex_EA50
+0x00F250 tlut ceremony_3_tlut_F250
+0x00F450 tex CI8 64 32 ceremony_3_tex_F450
+0x00FC50 tlut ceremony_3_tlut_FC50
+0x00FE50 tex CI8 16 32 ceremony_3_tex_FE50
+0x010050 tlut ceremony_3_tlut_10050
+0x010250 tex CI8 32 16 ceremony_3_tex_10250
+0x010450 tlut ceremony_3_tlut_10450
+0x010650 tex CI8 32 32 ceremony_3_tex_10650
+0x010A50 tlut ceremony_3_tlut_10A50
+0x010C50 tex CI8 16 16 ceremony_3_tex_10C50
+0x010D50 tlut ceremony_3_tlut_10D50
+0x010F50 tex CI8 16 16 ceremony_3_tex_10F50
+0x011050 tlut ceremony_3_tlut_11050
+0x011250 tex CI8 8 16 ceremony_3_tex_11250
+0x0112D0 tlut ceremony_3_tlut_112D0
+0x0114D0 tex CI8 8 16 ceremony_3_tex_114D0
+0x011550 tlut ceremony_3_tlut_11550
+0x011750 tex CI8 8 16 ceremony_3_tex_11750
+0x0117D0 tlut ceremony_3_tlut_117D0
+0x0119D0 vtx ceremony_3_vtx_119D0
+0x011BB0 vtx ceremony_3_vtx_11BB0
+0x011C20 vtx ceremony_3_vtx_11C20
+0x011CA0 vtx ceremony_3_vtx_11CA0
+0x011F70 vtx ceremony_3_vtx_11F70
+0x012030 vtx ceremony_3_vtx_12030
+0x012040 vtx ceremony_3_vtx_12040
+0x012080 vtx ceremony_3_vtx_12080
+0x0120A0 vtx ceremony_3_vtx_120A0
+0x0120B0 vtx ceremony_3_vtx_120B0
+0x012110 vtx ceremony_3_vtx_12110
+0x012130 vtx ceremony_3_vtx_12130
+0x0121B0 vtx ceremony_3_vtx_121B0
+0x012250 vtx ceremony_3_vtx_12250
+0x0123F0 vtx ceremony_3_vtx_123F0
+0x0125D0 vtx ceremony_3_vtx_125D0
+0x0126A0 vtx ceremony_3_vtx_126A0
+0x012760 vtx ceremony_3_vtx_12760
+0x012840 vtx ceremony_3_vtx_12840
+0x0128C0 vtx ceremony_3_vtx_128C0
+0x012AC0 vtx ceremony_3_vtx_12AC0
+0x012C60 vtx ceremony_3_vtx_12C60
+0x012D10 vtx ceremony_3_vtx_12D10
+0x012D30 vtx ceremony_3_vtx_12D30
+0x012FB0 vtx ceremony_3_vtx_12FB0
+0x0130E0 vtx ceremony_3_vtx_130E0
+0x0131C0 vtx ceremony_3_vtx_131C0
+0x013270 vtx ceremony_3_vtx_13270
+0x013330 vtx ceremony_3_vtx_13330
+0x0133F0 vtx ceremony_3_vtx_133F0
+0x0134C0 vtx ceremony_3_vtx_134C0
+0x013620 vtx ceremony_3_vtx_13620
+0x0136E0 vtx ceremony_3_vtx_136E0
+0x0137B0 vtx ceremony_3_vtx_137B0
+0x013910 vtx ceremony_3_vtx_13910
+0x0139D0 vtx ceremony_3_vtx_139D0
+0x013AA0 vtx ceremony_3_vtx_13AA0
+0x013C00 vtx ceremony_3_vtx_13C00
+0x013CC0 vtx ceremony_3_vtx_13CC0
+0x013D90 vtx ceremony_3_vtx_13D90
+0x013EF0 tex CI8 16 32 ceremony_3_tex_13EF0
+0x0140F0 tlut ceremony_3_tlut_140F0
+0x0142F0 tex CI8 32 32 ceremony_3_tex_142F0
+0x0146F0 tlut ceremony_3_tlut_146F0
+0x0148F0 tex CI8 32 32 ceremony_3_tex_148F0
+0x014CF0 tlut ceremony_3_tlut_14CF0
+0x014EF0 tex CI8 32 32 ceremony_3_tex_14EF0
+0x0152F0 tlut ceremony_3_tlut_152F0
+0x0154F0 tex CI8 32 32 ceremony_3_tex_154F0
+0x0158F0 tlut ceremony_3_tlut_158F0
+0x015AF0 tex CI8 16 32 ceremony_3_tex_15AF0
+0x015CF0 tlut ceremony_3_tlut_15CF0
+0x015EF0 tex CI8 32 32 ceremony_3_tex_15EF0
+0x0162F0 tlut ceremony_3_tlut_162F0
+0x0164F0 tex CI8 16 32 ceremony_3_tex_164F0
+0x0166F0 tlut ceremony_3_tlut_166F0
+0x0168F0 tex CI8 64 32 ceremony_3_tex_168F0
+0x0170F0 tlut ceremony_3_tlut_170F0
+0x0172F0 tex CI8 16 16 ceremony_3_tex_172F0
+0x0173F0 tlut ceremony_3_tlut_173F0
+0x0175F0 tex CI8 16 16 ceremony_3_tex_175F0
+0x0176F0 tlut ceremony_3_tlut_176F0
+0x0178F0 tex CI8 8 16 ceremony_3_tex_178F0
+0x017970 tlut ceremony_3_tlut_17970
+0x017B70 tex CI8 8 16 ceremony_3_tex_17B70
+0x017BF0 tlut ceremony_3_tlut_17BF0
+0x017DF0 tex CI8 8 16 ceremony_3_tex_17DF0
+0x017E70 tlut ceremony_3_tlut_17E70
+0x018070 gfx ceremony_3_dl_18070
+0x018FB0 gfx ceremony_3_dl_18FB0
+0x018FB8 lights1 ceremony_3_lights_18FB8
+0x018FD0 gfx ceremony_3_dl_18FD0
+0x019B90 gfx ceremony_3_dl_19B90
+0x019B98 lights1 ceremony_3_lights_19B98
+0x019BB0 gfx ceremony_3_dl_19BB0
+0x01A6E0 gfx ceremony_3_dl_1A6E0
+0x01A6E8 lights1 ceremony_3_lights_1A6E8
+0x01A700 gfx ceremony_3_dl_1A700
+0x01B2C0 gfx ceremony_3_dl_1B2C0
+0x01B2C8 lights1 ceremony_3_lights_1B2C8
+0x01B2E0 gfx ceremony_3_dl_1B2E0
+0x01C180 gfx ceremony_3_dl_1C180
+0x01C188 lights1 ceremony_3_lights_1C188
+0x01C1A0 gfx ceremony_3_dl_1C1A0
+0x01CD60 gfx ceremony_3_dl_1CD60
+0x01CD68 lights1 ceremony_3_lights_1CD68
+0x01CD80 gfx ceremony_3_dl_1CD80
+0x01DCD8 gfx ceremony_3_dl_1DCD8
+0x01DCE0 lights1 ceremony_3_lights_1DCE0
+0x01DCF8 gfx ceremony_3_dl_1DCF8
+0x01E8B8 gfx ceremony_3_dl_1E8B8
+0x01E8C0 lights1 ceremony_3_lights_1E8C0

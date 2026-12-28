@@ -1,0 +1,5 @@
+rom 0x33B7F0 0x33BEB0 mio0
+base 0x08010000
+uses segment1
+0x000000 gfx erase_records_dl_0000
+0x000008 tex IA8 256 18 text_title_erase_course_records

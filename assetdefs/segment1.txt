@@ -1,0 +1,715 @@
+rom 0x0F6090 0x165C00 raw
+base 0x01000000
+0x000000 gfx segment1_dl_0000
+0x000098 gfx segment1_dl_0098
+0x000130 gfx segment1_dl_0130
+0x000138 u32 segment1_pad_0138
+0x000140 gfx segment1_dl_0140
+0x0001E0 gfx segment1_dl_01E0
+0x004740 gfx segment1_dl_4740
+0x004748 tex I8 64 64 screen_clouds_0
+0x005748 tex I8 64 64 screen_clouds_1
+0x006748 gfx segment1_dl_6748
+0x0067C0 gfx segment1_dl_67C0
+0x006840 gfx segment1_dl_6840
+0x0068B0 gfx segment1_dl_68B0
+0x0068C0 gfx segment1_dl_68C0
+0x0068C8 vtx segment1_vtx_68C8
+0x0068F8 tex IA16 32 64 segment1_tex_68F8
+0x0078F8 gfx segment1_dl_78F8
+0x007968 gfx segment1_dl_7968
+0x0079F0 gfx segment1_dl_79F0
+0x007A58 u32 segment1_pad_7A58
+0x007A60 gfx segment1_dl_7A60
+0x007A68 u32 segment1_pad_7A68
+0x007A70 gfx segment1_dl_7A70
+0x007A78 u32 segment1_pad_7A78
+0x007A80 gfx segment1_dl_7A80
+0x007A88 tex RGBA16 32 32 segment1_tex_7A88
+0x008288 u32 segment1_pad_8288
+0x008290 gfx segment1_dl_8290
+0x0082F0 gfx segment1_dl_82F0
+0x00B590 gfx segment1_dl_B590
+0x00D258 gfx segment1_dl_D258
+0x00E680 gfx segment1_dl_E680
+0x00FAA8 u32 segment1_pad_FAA8
+0x00FAB0 tex IA16 32 32 environment_100FAB0
+0x0102B0 tex IA16 4 4 environment_10102B0
+0x0102D0 gfx segment1_dl_102D0
+0x010330 gfx segment1_dl_10330
+0x0103B8 gfx segment1_dl_103B8
+0x0103F0 gfx segment1_dl_103F0
+0x010430 gfx segment1_dl_10430
+0x010470 gfx segment1_dl_10470
+0x0104B0 gfx segment1_dl_104B0
+0x010508 gfx segment1_dl_10508
+0x010518 gfx segment1_dl_10518
+0x010528 gfx segment1_dl_10528
+0x010550 vtx segment1_vtx_10550
+0x010690 ambient segment1_light_10690
+0x0106A8 ambient segment1_light_106A8
+0x0106C0 gfx segment1_dl_106C0
+0x010730 gfx segment1_dl_10730
+0x010998 gfx segment1_dl_10998
+0x0109F8 gfx segment1_dl_109F8
+0x010AE0 gfx segment1_dl_10AE0
+0x010AE8 vtx segment1_vtx_10AE8
+0x010B78 vtx segment1_vtx_10B78
+0x010C08 vtx segment1_vtx_10C08
+0x010E08 vtx segment1_vtx_10E08
+0x011008 vtx segment1_vtx_11008
+0x011208 vtx segment1_vtx_11208
+0x011408 vtx segment1_vtx_11408
+0x011608 vtx segment1_vtx_11608
+0x011788 vtx segment1_vtx_11788
+0x011888 vtx segment1_vtx_11888
+0x011918 vtx segment1_vtx_11918
+0x011B18 vtx segment1_vtx_11B18
+0x011B78 ambient segment1_light_11B78
+0x011B90 ambient segment1_light_11B90
+0x011BA8 tex RGBA16 32 32 segment1_tex_11BA8
+0x0123A8 tex RGBA16 32 32 light_green_off
+0x012BA8 tex RGBA16 32 32 light_green_on
+0x0133A8 tex RGBA16 32 32 light_red_off
+0x013BA8 tex RGBA16 32 32 light_red_on
+0x0143A8 viewport segment1_viewport_143A8
+0x0143B8 gfx segment1_dl_143B8
+0x0143D8 gfx segment1_dl_143D8
+0x014438 gfx segment1_dl_14438
+0x014450 viewport segment1_viewport_0
+0x014460 viewport segment1_viewport_1
+0x014470 viewport segment1_viewport_2
+0x014480 viewport segment1_viewport_3
+0x014490 viewport segment1_viewport_4
+0x0144A0 viewport segment1_viewport_5
+0x0144B0 viewport segment1_viewport_6
+0x0144C0 ambient segment1_light_144C0
+0x0144D8 gfx segment1_dl_144D8
+0x0144F8 gfx segment1_dl_144F8
+0x014570 vtx segment1_vtx_14570
+0x0145F0 gfx segment1_dl_145F0
+0x014618 gfx segment1_dl_14618
+0x014658 gfx segment1_dl_14658
+0x0146B0 gfx segment1_dl_146B0
+0x014708 gfx segment1_dl_14708
+0x014760 gfx segment1_dl_14760
+0x014790 gfx segment1_dl_14790
+0x0147C8 gfx segment1_dl_147C8
+0x014820 gfx segment1_dl_14820
+0x014870 gfx segment1_dl_14870
+0x0148C0 gfx segment1_dl_148C0
+0x014910 gfx segment1_dl_14910
+0x014960 vtx segment1_vtx_14960
+0x0149A0 gfx segment1_dl_149A0
+0x0149B8 vtx segment1_vtx_149B8
+0x0149F8 gfx segment1_dl_149F8
+0x014A10 gfx segment1_dl_14A10
+0x014A18 tex RGBA16 32 32 segment1_tex_14A18
+0x015218 gfx segment1_dl_15218
+0x015220 tex RGBA16 32 32 segment1_tex_15220
+0x015A20 gfx segment1_dl_15A20
+0x015A28 tex RGBA16 32 32 segment1_tex_15A28
+0x016228 gfx segment1_dl_16228
+0x016230 tex RGBA16 32 32 segment1_tex_16230
+0x016A30 gfx segment1_dl_16A30
+0x016A38 tex RGBA16 64 32 segment1_tex_16A38_0
+0x017A38 tex RGBA16 64 32 segment1_tex_16A38_1
+0x018A38 gfx segment1_dl_18A38
+0x018A98 gfx segment1_dl_18A98
+0x018AA8 gfx segment1_dl_18AA8
+0x018AB8 gfx segment1_dl_18AB8
+0x018B20 gfx segment1_dl_18B20
+0x018BB0 gfx segment1_dl_18BB0
+0x018C18 gfx segment1_dl_18C18
+0x018C90 gfx segment1_dl_18C90
+0x018D28 gfx segment1_dl_18D28
+0x018D58 gfx segment1_dl_18D58
+0x018D68 vtx segment1_vtx_18D68
+0x018DE8 vtx segment1_vtx_18DE8
+0x018E68 vtx segment1_vtx_18E68
+0x018EA8 vtx segment1_vtx_18EA8
+0x018EE8 vtx segment1_vtx_18EE8
+0x018F68 vtx segment1_vtx_18F68
+0x019078 vtx segment1_vtx_19078
+0x019188 tex RGBA16 64 32 segment1_tex_19188
+0x01A188 tex RGBA16 64 32 segment1_tex_1A188
+0x01B188 tex RGBA16 32 32 segment1_tex_1B188
+0x01B988 tex RGBA16 32 32 segment1_tex_1B988
+0x01C188 tex RGBA16 32 32 segment1_tex_1C188
+0x01C988 gfx segment1_dl_1C988
+0x01CB08 gfx segment1_dl_1CB08
+0x01CB18 gfx segment1_dl_1CB18
+0x01CB20 vtx segment1_vtx_1CB20
+0x01CCB0 vtx segment1_vtx_1CCB0
+0x01CE20 tex RGBA16 32 32 segment1_tex_1CE20
+0x01D620 tex RGBA16 64 32 segment1_tex_1D620
+0x01E620 gfx segment1_dl_1E620
+0x01EA48 gfx segment1_dl_1EA48
+0x01EA58 gfx segment1_dl_1EA58
+0x01EA60 vtx segment1_vtx_1EA60
+0x01EBD0 vtx segment1_vtx_1EBD0
+0x01EBE0 vtx segment1_vtx_1EBE0
+0x01ECA0 vtx segment1_vtx_1ECA0
+0x01ED60 gfx segment1_dl_1ED60
+0x01ED68 tex IA8 32 32 segment1_tex_1ED68
+0x01F168 gfx segment1_dl_1F168
+0x01F170 tex RGBA16 32 32 segment1_tex_1F170
+0x01F970 gfx segment1_dl_1F970
+0x01F978 tex CI8 64 64 buoy_picture_0
+0x020978 tex CI8 64 64 buoy_picture_1
+0x021978 tex CI8 64 64 buoy_picture_2
+0x022978 tex CI8 64 64 buoy_picture_3
+0x023978 tex CI8 64 64 buoy_picture_4
+0x024978 tex CI8 64 64 buoy_picture_5
+0x025978 tex CI8 64 64 buoy_picture_6
+0x026978 tex CI8 64 64 buoy_picture_7
+0x027978 tex CI8 64 64 buoy_picture_8
+0x028978 tex CI8 64 64 buoy_picture_9
+0x029978 tlut buoy_palette
+0x029B78 gfx segment1_dl_29B78
+0x029BD0 gfx segment1_dl_29BD0
+0x029BE0 gfx segment1_dl_29BE0
+0x029BF0 gfx segment1_dl_29BF0
+0x029C78 gfx segment1_dl_29C78
+0x029C88 gfx segment1_dl_29C88
+0x029C98 vtx segment1_vtx_29C98
+0x029CD8 vtx segment1_vtx_29CD8
+0x029D28 tex RGBA16 32 32 segment1_tex_29D28
+0x02A528 tex RGBA16 32 32 segment1_tex_2A528
+0x02AD28 gfx segment1_dl_2AD28
+0x02AD80 gfx segment1_dl_2AD80
+0x02AD90 gfx segment1_dl_2AD90
+0x02ADA0 gfx segment1_dl_2ADA0
+0x02AE28 gfx segment1_dl_2AE28
+0x02AE38 gfx segment1_dl_2AE38
+0x02AE48 vtx segment1_vtx_2AE48
+0x02AE88 vtx segment1_vtx_2AE88
+0x02AED8 tex RGBA16 32 32 segment1_tex_2AED8
+0x02B6D8 tex RGBA16 32 32 segment1_tex_2B6D8
+0x02BED8 gfx segment1_dl_2BED8
+0x02BF48 gfx segment1_dl_2BF48
+0x02BF58 gfx segment1_dl_2BF58
+0x02BFD8 gfx segment1_dl_2BFD8
+0x02BFE8 vtx segment1_vtx_2BFE8
+0x02C068 vtx segment1_vtx_2C068
+0x02C128 tex RGBA16 16 16 segment1_tex_2C128
+0x02C328 tex IA16 16 32 segment1_tex_2C328
+0x02C728 gfx segment1_dl_2C728
+0x02C798 gfx segment1_dl_2C798
+0x02C7A8 gfx segment1_dl_2C7A8
+0x02C828 gfx segment1_dl_2C828
+0x02C838 vtx segment1_vtx_2C838
+0x02C8B8 vtx segment1_vtx_2C8B8
+0x02C978 tex RGBA16 16 16 segment1_tex_2C978
+0x02CB78 gfx segment1_dl_2CB78
+0x02CBF8 vtx segment1_vtx_2CBF8
+0x02CC28 vtx segment1_vtx_2CC28
+0x02CC58 gfx segment1_dl_2CC58
+0x02CC70 gfx segment1_dl_2CC70
+0x02CC88 vtx segment1_vtx_2CC88
+0x02CCB8 vtx segment1_vtx_2CCB8
+0x02CCE8 gfx segment1_dl_2CCE8
+0x02CD00 gfx segment1_dl_2CD00
+0x02CD18 vtx segment1_vtx_2CD18
+0x02CD48 vtx segment1_vtx_2CD48
+0x02CD78 gfx segment1_dl_2CD78
+0x02CD90 gfx segment1_dl_2CD90
+0x02CDA8 vtx segment1_vtx_2CDA8
+0x02CDD8 vtx segment1_vtx_2CDD8
+0x02CE08 gfx segment1_dl_2CE08
+0x02CE20 gfx segment1_dl_2CE20
+0x02CE38 vtx segment1_vtx_2CE38
+0x02CE78 gfx segment1_dl_2CE78
+0x02CE90 vtx segment1_vtx_2CE90
+0x02CED0 vtx segment1_vtx_2CED0
+0x02CF10 gfx segment1_dl_2CF10
+0x02CF28 gfx segment1_dl_2CF28
+0x02CF40 gfx segment1_dl_2CF40
+0x02CF48 tex RGBA16 64 32 segment1_tex_2CF48
+0x02DF48 gfx segment1_dl_2DF48
+0x02DF50 tex RGBA32 24 12 hud_miss
+0x02E3D0 gfx segment1_dl_2E3D0
+0x02E3D8 tex RGBA32 12 12 hud_buoy
+0x02E618 gfx segment1_dl_2E618
+0x02E620 tex RGBA32 12 12 hud_buoy_missed
+0x02E860 gfx segment1_dl_2E860
+0x02E868 tex RGBA32 32 12 hud_power
+0x02EE68 gfx segment1_dl_2EE68
+0x02EE70 tex RGBA32 20 8 hud_power_arrow_0
+0x02F0F0 tex RGBA32 20 8 hud_power_arrow_1
+0x02F370 tex RGBA32 20 8 hud_power_arrow_2
+0x02F5F0 tex RGBA32 20 8 hud_power_arrow_3
+0x02F870 tex RGBA32 20 8 hud_power_arrow_4
+0x02FAF0 tex RGBA32 20 8 hud_power_arrow_5
+0x02FD70 tex RGBA32 20 8 hud_power_arrow_6
+0x02FFF0 tex RGBA32 20 8 hud_power_arrow_7
+0x030270 tex RGBA32 20 8 hud_power_arrow_8
+0x0304F0 tex RGBA32 20 8 hud_power_arrow_9
+0x030770 tex RGBA32 20 8 hud_power_arrow_10
+0x0309F0 tex RGBA32 20 8 hud_power_arrow_11
+0x030C70 tex RGBA32 20 8 hud_power_arrow_12
+0x030EF0 tex RGBA32 20 8 hud_power_arrow_13
+0x031170 tex RGBA32 20 8 hud_power_arrow_14
+0x0313F0 tex RGBA32 20 8 hud_power_arrow_15
+0x031670 tex RGBA32 20 8 hud_power_arrow_16
+0x0318F0 tex RGBA32 20 8 hud_power_arrow_17
+0x031B70 tex RGBA32 20 8 hud_power_arrow_18
+0x031DF0 tex RGBA32 20 8 hud_power_arrow_19
+0x032070 gfx segment1_dl_32070
+0x032078 tex RGBA32 24 12 hud_lap
+0x0324F8 gfx segment1_dl_324F8
+0x032500 tex RGBA32 32 12 hud_time
+0x032B00 gfx segment1_dl_32B00
+0x032B08 tex RGBA32 36 12 hud_rank
+0x0331C8 gfx segment1_dl_331C8
+0x0331D0 tex RGBA32 32 12 hud_speed
+0x0337D0 gfx segment1_dl_337D0
+0x0337D8 tex RGBA32 24 12 hud_kmh
+0x033C58 gfx segment1_dl_33C58
+0x033C60 tex IA8 8 10 hud_1033C60
+0x033CB0 gfx segment1_dl_33CB0
+0x033CB8 tex IA8 24 20 font_0_0
+0x033E98 tex IA8 24 20 font_0_1
+0x034078 tex IA8 24 20 font_0_2
+0x034258 tex IA8 24 20 font_0_3
+0x034438 tex IA8 24 20 font_0_4
+0x034618 tex IA8 24 20 font_0_5
+0x0347F8 tex IA8 24 20 font_0_6
+0x0349D8 tex IA8 24 20 font_0_7
+0x034BB8 tex IA8 24 20 font_0_8
+0x034D98 tex IA8 24 20 font_0_9
+0x034F78 tex IA8 24 20 font_0_10
+0x035158 tex IA8 24 20 font_0_11
+0x035338 tex IA8 24 20 font_0_12
+0x035518 tex IA8 24 20 font_0_13
+0x0356F8 tex IA8 24 20 font_0_14
+0x0358D8 tex IA8 24 20 font_0_15
+0x035AB8 tex IA8 24 20 font_0_16
+0x035C98 tex IA8 24 20 font_0_17
+0x035E78 tex IA8 24 20 font_0_18
+0x036058 tex IA8 24 20 font_0_19
+0x036238 tex IA8 24 20 font_0_20
+0x036418 tex IA8 24 20 font_0_21
+0x0365F8 tex IA8 24 20 font_0_22
+0x0367D8 tex IA8 24 20 font_0_23
+0x0369B8 tex IA8 24 20 font_0_24
+0x036B98 tex IA8 24 20 font_0_25
+0x036D78 tex IA8 24 20 font_0_26
+0x036F58 tex IA8 24 20 font_0_27
+0x037138 tex IA8 24 20 font_0_28
+0x037318 tex IA8 24 20 font_0_29
+0x0374F8 tex IA8 24 20 font_0_30
+0x0376D8 tex IA8 24 20 font_0_31
+0x0378B8 tex IA8 24 20 font_0_32
+0x037A98 tex IA8 24 20 font_0_33
+0x037C78 tex IA8 24 20 font_0_34
+0x037E58 tex IA8 24 20 font_0_35
+0x038038 tex IA8 24 20 font_0_36
+0x038218 tex IA8 24 20 font_0_37
+0x0383F8 tex IA8 24 20 font_0_38
+0x0385D8 tex IA8 24 20 font_0_39
+0x0387B8 gfx segment1_dl_387B8
+0x0387C0 tex IA8 8 8 font_1_0
+0x038800 tex IA8 8 8 font_1_1
+0x038840 tex IA8 8 8 font_1_2
+0x038880 tex IA8 8 8 font_1_3
+0x0388C0 tex IA8 8 8 font_1_4
+0x038900 tex IA8 8 8 font_1_5
+0x038940 tex IA8 8 8 font_1_6
+0x038980 tex IA8 8 8 font_1_7
+0x0389C0 tex IA8 8 8 font_1_8
+0x038A00 tex IA8 8 8 font_1_9
+0x038A40 tex IA8 8 8 font_1_10
+0x038A80 tex IA8 8 8 font_1_11
+0x038AC0 tex IA8 8 8 font_1_12
+0x038B00 tex IA8 8 8 font_1_13
+0x038B40 tex IA8 8 8 font_1_14
+0x038B80 tex IA8 8 8 font_1_15
+0x038BC0 tex IA8 8 8 font_1_16
+0x038C00 tex IA8 8 8 font_1_17
+0x038C40 tex IA8 8 8 font_1_18
+0x038C80 tex IA8 8 8 font_1_19
+0x038CC0 tex IA8 8 8 font_1_20
+0x038D00 tex IA8 8 8 font_1_21
+0x038D40 tex IA8 8 8 font_1_22
+0x038D80 tex IA8 8 8 font_1_23
+0x038DC0 tex IA8 8 8 font_1_24
+0x038E00 tex IA8 8 8 font_1_25
+0x038E40 tex IA8 8 8 font_1_26
+0x038E80 tex IA8 8 8 font_1_27
+0x038EC0 tex IA8 8 8 font_1_28
+0x038F00 tex IA8 8 8 font_1_29
+0x038F40 tex IA8 8 8 font_1_30
+0x038F80 tex IA8 8 8 font_1_31
+0x038FC0 tex IA8 8 8 font_1_32
+0x039000 tex IA8 8 8 font_1_33
+0x039040 tex IA8 8 8 font_1_34
+0x039080 tex IA8 8 8 font_1_35
+0x0390C0 tex IA8 8 8 font_1_36
+0x039100 tex IA8 8 8 font_1_37
+0x039140 tex IA8 8 8 font_1_38
+0x039180 tex IA8 8 8 font_1_39
+0x0391C0 tex IA8 8 8 font_1_40
+0x039200 tex IA8 8 8 font_1_41
+0x039240 gfx segment1_dl_39240
+0x039248 tex IA8 16 12 font_2_0
+0x039308 tex IA8 16 12 font_2_1
+0x0393C8 tex IA8 16 12 font_2_2
+0x039488 tex IA8 16 12 font_2_3
+0x039548 tex IA8 16 12 font_2_4
+0x039608 tex IA8 16 12 font_2_5
+0x0396C8 tex IA8 16 12 font_2_6
+0x039788 tex IA8 16 12 font_2_7
+0x039848 tex IA8 16 12 font_2_8
+0x039908 tex IA8 16 12 font_2_9
+0x0399C8 tex IA8 16 12 font_2_10
+0x039A88 tex IA8 16 12 font_2_11
+0x039B48 tex IA8 16 12 font_2_12
+0x039C08 tex IA8 16 12 font_2_13
+0x039CC8 tex IA8 16 12 font_2_14
+0x039D88 tex IA8 16 12 font_2_15
+0x039E48 tex IA8 16 12 font_2_16
+0x039F08 tex IA8 16 12 font_2_17
+0x039FC8 tex IA8 16 12 font_2_18
+0x03A088 tex IA8 16 12 font_2_19
+0x03A148 tex IA8 16 12 font_2_20
+0x03A208 tex IA8 16 12 font_2_21
+0x03A2C8 tex IA8 16 12 font_2_22
+0x03A388 tex IA8 16 12 font_2_23
+0x03A448 tex IA8 16 12 font_2_24
+0x03A508 tex IA8 16 12 font_2_25
+0x03A5C8 tex IA8 16 12 font_2_26
+0x03A688 tex IA8 16 12 font_2_27
+0x03A748 tex IA8 16 12 font_2_28
+0x03A808 tex IA8 16 12 font_2_29
+0x03A8C8 tex IA8 16 12 font_2_30
+0x03A988 tex IA8 16 12 font_2_31
+0x03AA48 tex IA8 16 12 font_2_32
+0x03AB08 tex IA8 16 12 font_2_33
+0x03ABC8 tex IA8 16 12 font_2_34
+0x03AC88 tex IA8 16 12 font_2_35
+0x03AD48 tex IA8 16 12 font_2_36
+0x03AE08 tex IA8 16 12 font_2_37
+0x03AEC8 tex IA8 16 12 font_2_38
+0x03AF88 tex IA8 16 12 font_2_39
+0x03B048 tex IA8 16 12 font_2_40
+0x03B108 tex IA8 16 12 font_2_41
+0x03B1C8 tex IA8 16 12 font_2_42
+0x03B288 tex IA8 16 12 font_2_43
+0x03B348 tex IA8 16 12 font_2_44
+0x03B408 tex IA8 16 12 font_2_45
+0x03B4C8 gfx segment1_dl_3B4C8
+0x03B4D0 tex RGBA32 12 16 font_3_0
+0x03B7D0 tex RGBA32 12 16 font_3_1
+0x03BAD0 tex RGBA32 12 16 font_3_2
+0x03BDD0 tex RGBA32 12 16 font_3_3
+0x03C0D0 tex RGBA32 12 16 font_3_4
+0x03C3D0 tex RGBA32 12 16 font_3_5
+0x03C6D0 tex RGBA32 12 16 font_3_6
+0x03C9D0 tex RGBA32 12 16 font_3_7
+0x03CCD0 tex RGBA32 12 16 font_3_8
+0x03CFD0 tex RGBA32 12 16 font_3_9
+0x03D2D0 tex RGBA32 12 16 font_3_10
+0x03D5D0 tex RGBA32 12 16 font_3_11
+0x03D8D0 gfx segment1_dl_3D8D0
+0x03D8D8 tex RGBA32 16 20 font_5_0
+0x03DDD8 tex RGBA32 16 20 font_5_1
+0x03E2D8 tex RGBA32 16 20 font_5_2
+0x03E7D8 tex RGBA32 16 20 font_5_3
+0x03ECD8 tex RGBA32 16 20 font_5_4
+0x03F1D8 tex RGBA32 16 20 font_5_5
+0x03F6D8 tex RGBA32 16 20 font_5_6
+0x03FBD8 tex RGBA32 16 20 font_5_7
+0x0400D8 tex RGBA32 16 20 font_5_8
+0x0405D8 tex RGBA32 16 20 font_5_9
+0x040AD8 tex RGBA32 16 20 font_5_10
+0x040FD8 gfx segment1_dl_40FD8
+0x040FE0 tex RGBA16 36 24 hud_plate_player
+0x0416A0 gfx segment1_dl_416A0
+0x0416A8 tex RGBA16 32 20 hud_plate_rider
+0x041BA8 gfx segment1_dl_41BA8
+0x041BB0 tex RGBA16 32 20 hud_plate_rider_chequered
+0x0420B0 gfx segment1_dl_420B0
+0x0420B8 tex RGBA16 36 24 hud_plate_player_chequered
+0x042778 gfx segment1_dl_42778
+0x042780 tex RGBA16 32 20 hud_plate_best_time
+0x042C80 gfx segment1_dl_42C80
+0x042C88 tex RGBA16 20 20 hud_face_hayami
+0x042FA8 gfx segment1_dl_42FA8
+0x042FB0 tex RGBA16 20 20 hud_face_hayami_suit2
+0x0432D0 gfx segment1_dl_432D0
+0x0432D8 tex RGBA16 20 20 hud_face_mariner
+0x0435F8 gfx segment1_dl_435F8
+0x043600 tex RGBA16 20 20 hud_face_mariner_suit2
+0x043920 gfx segment1_dl_43920
+0x043928 tex RGBA16 20 20 hud_face_stewart
+0x043C48 gfx segment1_dl_43C48
+0x043C50 tex RGBA16 20 20 hud_face_stewart_suit2
+0x043F70 gfx segment1_dl_43F70
+0x043F78 tex RGBA16 20 20 hud_face_jeter
+0x044298 gfx segment1_dl_44298
+0x0442A0 tex RGBA16 20 20 hud_face_jeter_suit2
+0x0445C0 gfx segment1_dl_445C0
+0x0445C8 tex IA8 16 12 marker_place_0
+0x044688 tex IA8 16 12 marker_place_1
+0x044748 tex IA8 16 12 marker_place_2
+0x044808 tex IA8 16 12 marker_place_3
+0x0448C8 gfx segment1_dl_448C8
+0x0448D0 tex IA8 16 24 marker_pointer
+0x044A50 gfx segment1_dl_44A50
+0x044A58 tex IA8 64 20 segment1_tex_44A58
+0x044F58 gfx segment1_dl_44F58
+0x044F60 tex IA8 128 20 segment1_tex_44F60
+0x045960 gfx segment1_dl_45960
+0x045968 tex IA8 200 20 segment1_tex_45968
+0x046908 gfx segment1_dl_46908
+0x046910 tex IA8 144 20 segment1_tex_46910
+0x047450 gfx segment1_dl_47450
+0x047458 tex RGBA16 32 32 segment1_tex_47458
+0x047C58 gfx segment1_dl_47C58
+0x047C60 tex IA16 32 32 spray_0
+0x048460 gfx segment1_dl_48460
+0x048468 tex IA16 32 32 spray_1
+0x048C68 gfx segment1_dl_48C68
+0x048C70 tex IA16 32 32 spray_2
+0x049470 gfx segment1_dl_49470
+0x049478 tex IA16 32 32 spray_3
+0x049C78 gfx segment1_dl_49C78
+0x049C80 tex IA16 32 32 spray_4
+0x04A480 gfx segment1_dl_4A480
+0x04A488 tex IA16 32 32 spray_5
+0x04AC88 gfx segment1_dl_4AC88
+0x04AC90 tex IA16 32 32 spray_6
+0x04B490 gfx segment1_dl_4B490
+0x04B498 tex IA16 32 32 spray_7
+0x04BC98 gfx segment1_dl_4BC98
+0x04BCA0 tex IA16 32 32 spray_8
+0x04C4A0 gfx segment1_dl_4C4A0
+0x04C4A8 tex IA16 32 32 spray_9
+0x04CCA8 gfx segment1_dl_4CCA8
+0x04CCB0 tex IA16 32 32 spray_10
+0x04D4B0 gfx segment1_dl_4D4B0
+0x04D4B8 tex IA16 32 64 wake_0
+0x04E4B8 gfx segment1_dl_4E4B8
+0x04E4C0 tex IA16 32 64 wake_1
+0x04F4C0 gfx segment1_dl_4F4C0
+0x04F4C8 tex IA16 32 64 wake_2
+0x0504C8 gfx segment1_dl_504C8
+0x0504D0 tex IA16 32 64 wake_3
+0x0514D0 gfx segment1_dl_514D0
+0x051540 vtx segment1_vtx_51540
+0x051580 gfx segment1_dl_51580
+0x051598 u32 segment1_pad_51598
+0x0515A0 gfx segment1_dl_515A0
+0x0515A8 tex RGBA16 256 32 panel_0
+0x0555A8 gfx segment1_dl_555A8
+0x0555B0 tex RGBA16 64 32 panel_1
+0x0565B0 gfx segment1_dl_565B0
+0x0565B8 tex RGBA16 256 32 panel_2
+0x05A5B8 gfx segment1_dl_5A5B8
+0x05A6B8 gfx segment1_dl_5A6B8
+0x05A6C8 gfx segment1_dl_5A6C8
+0x05A798 gfx segment1_dl_5A798
+0x05A7A8 vtx segment1_vtx_5A7A8
+0x05A8A8 vtx segment1_vtx_5A8A8
+0x05A8C8 vtx segment1_vtx_5A8C8
+0x05A9E8 tex IA16 32 32 segment1_tex_5A9E8
+0x05B1E8 gfx segment1_dl_5B1E8
+0x05B2E8 gfx segment1_dl_5B2E8
+0x05B2F8 gfx segment1_dl_5B2F8
+0x05B3C8 gfx segment1_dl_5B3C8
+0x05B3D8 vtx segment1_vtx_5B3D8
+0x05B4D8 vtx segment1_vtx_5B4D8
+0x05B4F8 vtx segment1_vtx_5B4F8
+0x05B618 tex RGBA16 32 32 segment1_tex_5B618
+0x05BE18 gfx segment1_dl_5BE18
+0x05BF18 gfx segment1_dl_5BF18
+0x05BF28 gfx segment1_dl_5BF28
+0x05BFF8 gfx segment1_dl_5BFF8
+0x05C008 vtx segment1_vtx_5C008
+0x05C108 vtx segment1_vtx_5C108
+0x05C128 vtx segment1_vtx_5C128
+0x05C248 tex IA16 32 32 segment1_tex_5C248
+0x05CA48 gfx segment1_dl_5CA48
+0x05CB48 gfx segment1_dl_5CB48
+0x05CB58 gfx segment1_dl_5CB58
+0x05CC28 gfx segment1_dl_5CC28
+0x05CC38 vtx segment1_vtx_5CC38
+0x05CD38 vtx segment1_vtx_5CD38
+0x05CD58 vtx segment1_vtx_5CD58
+0x05CE78 tex IA16 32 32 segment1_tex_5CE78
+0x05D678 gfx segment1_dl_5D678
+0x05D680 tex IA8 56 11 text_normal_round_1
+0x05D8E8 gfx segment1_dl_5D8E8
+0x05D8F0 tex IA8 56 11 text_normal_72
+0x05DB58 gfx segment1_dl_5DB58
+0x05DB60 tex IA8 56 11 text_normal_73
+0x05DDC8 gfx segment1_dl_5DDC8
+0x05DDD0 tex IA8 56 11 text_normal_74
+0x05E038 gfx segment1_dl_5E038
+0x05E040 tex IA8 56 11 text_normal_75
+0x05E2A8 gfx segment1_dl_5E2A8
+0x05E2B0 tex IA8 56 11 text_normal_76
+0x05E518 gfx segment1_dl_5E518
+0x05E520 tex IA8 56 11 text_normal_77
+0x05E788 gfx segment1_dl_5E788
+0x05E790 tex IA8 56 12 text_normal_78
+0x05EA30 gfx segment1_dl_5EA30
+0x05EA38 tex IA8 88 11 text_normal_final_round
+0x05EE00 gfx segment1_dl_5EE00
+0x05EE08 tex IA8 80 10 text_normal_dolphin_park
+0x05F128 gfx segment1_dl_5F128
+0x05F130 tex IA8 80 10 text_normal_sunny_beach
+0x05F450 gfx segment1_dl_5F450
+0x05F458 tex IA8 72 10 text_normal_sunset_bay
+0x05F728 gfx segment1_dl_5F728
+0x05F730 tex IA8 72 10 text_normal_drake_lake
+0x05FA00 gfx segment1_dl_5FA00
+0x05FA08 tex IA8 96 10 text_normal_marine_fortress
+0x05FDC8 gfx segment1_dl_5FDC8
+0x05FDD0 tex IA8 64 10 text_normal_port_blue
+0x060050 gfx segment1_dl_60050
+0x060058 tex IA8 80 10 text_normal_twilight_city
+0x060378 gfx segment1_dl_60378
+0x060380 tex IA8 88 10 text_normal_glacier_coast
+0x0606F0 gfx segment1_dl_606F0
+0x0606F8 tex IA8 96 10 text_normal_southern_island
+0x060AB8 gfx segment1_dl_60AB8
+0x060AC0 tex IA8 56 10 text_normal_normal
+0x060CF0 gfx segment1_dl_60CF0
+0x060CF8 tex IA8 40 10 text_normal_hard
+0x060E88 gfx segment1_dl_60E88
+0x060E90 tex IA8 56 10 text_normal_expert
+0x0610C0 gfx segment1_dl_610C0
+0x0610C8 tex IA8 64 10 text_normal_reverse
+0x061348 gfx segment1_dl_61348
+0x061350 tex IA8 112 10 text_normal_start_the_race
+0x0617B0 gfx segment1_dl_617B0
+0x0617B8 tex IA8 32 10 text_normal_time
+0x0618F8 gfx segment1_dl_618F8
+0x061900 tex IA8 48 10 text_normal_score
+0x061AE0 gfx segment1_dl_61AE0
+0x061AE8 tex IA8 32 10 text_normal_end
+0x061C28 gfx segment1_dl_61C28
+0x061C30 tex IA8 40 10 text_normal_rank
+0x061DC0 gfx segment1_dl_61DC0
+0x061DC8 tex IA8 40 10 text_normal_level
+0x061F58 gfx segment1_dl_61F58
+0x061F60 tex IA8 40 10 text_normal_rider
+0x0620F0 gfx segment1_dl_620F0
+0x0620F8 tex IA8 64 10 text_normal_execute
+0x062378 gfx segment1_dl_62378
+0x062380 tex IA8 56 10 text_normal_cancel
+0x0625B0 gfx segment1_dl_625B0
+0x0625B8 tex IA8 152 10 text_normal_points_needed
+0x062BA8 gfx segment1_dl_62BA8
+0x062BB0 tex IA8 72 10 text_normal_your_points
+0x062E80 gfx segment1_dl_62E80
+0x062E88 tex IA8 64 10 text_normal_continue
+0x063108 gfx segment1_dl_63108
+0x063110 tex IA8 72 10 text_normal_quit_game
+0x0633E0 gfx segment1_dl_633E0
+0x0633E8 tex IA8 48 10 text_normal_retire
+0x0635C8 gfx segment1_dl_635C8
+0x0635D0 tex IA8 112 10 text_normal_restart_circuit
+0x063A30 gfx segment1_dl_63A30
+0x063A38 tex IA8 64 10 text_normal_restart
+0x063CB8 gfx segment1_dl_63CB8
+0x063CC0 tex IA8 144 10 text_normal_watercraft_select
+0x064260 gfx segment1_dl_64260
+0x064268 tex IA8 104 10 text_normal_course_select
+0x064678 gfx segment1_dl_64678
+0x064680 tex IA8 48 10 text_normal_points
+0x064860 gfx segment1_dl_64860
+0x064868 tex IA8 88 10 text_normal_to_advance
+0x064BD8 gfx segment1_dl_64BD8
+0x064BE0 tex IA8 24 10 text_normal_1st
+0x064CD0 gfx segment1_dl_64CD0
+0x064CD8 tex IA8 104 10 text_normal_2nd_or_better
+0x0650E8 gfx segment1_dl_650E8
+0x0650F0 tex IA8 104 10 text_normal_3rd_or_better
+0x065500 gfx segment1_dl_65500
+0x065508 tex IA8 96 10 text_normal_4th_or_better
+0x0658C8 gfx segment1_dl_658C8
+0x0658D0 tex IA8 8 10 text_normal_dash
+0x065920 gfx segment1_dl_65920
+0x065928 tex IA8 48 10 text_normal_retry
+0x065B08 gfx segment1_dl_65B08
+0x065B10 tex IA8 24 10 text_normal_on
+0x065C00 gfx segment1_dl_65C00
+0x065C08 tex IA8 24 10 text_normal_off
+0x065CF8 gfx segment1_dl_65CF8
+0x065D00 tex IA8 168 18 text_title_8
+0x0668D0 gfx segment1_dl_668D0
+0x0668D8 tex IA8 168 18 text_title_9
+0x0674A8 gfx segment1_dl_674A8
+0x0674B0 tex IA8 144 18 text_title_10
+0x067ED0 gfx segment1_dl_67ED0
+0x067ED8 tex IA8 184 18 text_title_11
+0x068BC8 gfx segment1_dl_68BC8
+0x068BD0 tex IA8 144 18 text_title_12
+0x0695F0 gfx segment1_dl_695F0
+0x0695F8 tex IA8 128 18 text_title_13
+0x069EF8 gfx segment1_dl_69EF8
+0x069F00 tex IA8 168 18 text_title_14
+0x06AAD0 gfx segment1_dl_6AAD0
+0x06AAD8 tex IA8 160 18 text_title_15
+0x06B618 gfx segment1_dl_6B618
+0x06B620 tex IA8 184 18 text_title_22
+0x06C310 gfx segment1_dl_6C310
+0x06C318 tex IA8 176 18 text_title_race_results
+0x06CF78 gfx segment1_dl_6CF78
+0x06CF80 tex IA8 200 18 text_title_circuit_ranking
+0x06DD90 gfx segment1_dl_6DD90
+0x06DD98 tex IA8 48 10 text_setting_enter
+0x06DF78 gfx segment1_dl_6DF78
+0x06DF80 tex IA8 64 10 text_setting_go_back
+0x06E200 gfx segment1_dl_6E200
+0x06E208 tex IA8 48 8 text_small_best_lap
+0x06E388 gfx segment1_dl_6E388
+0x06E390 tex IA8 56 8 text_small_best_time
+0x06E550 gfx segment1_dl_6E550
+0x06E558 tex IA8 80 8 text_small_current_time
+0x06E7D8 gfx segment1_dl_6E7D8
+0x06E7E0 tex IA8 48 8 text_small_normal
+0x06E960 gfx segment1_dl_6E960
+0x06E968 tex IA8 32 8 text_small_hard
+0x06EA68 gfx segment1_dl_6EA68
+0x06EA70 tex IA8 48 8 text_small_expert
+0x06EBF0 gfx segment1_dl_6EBF0
+0x06EBF8 tex IA8 48 8 text_small_reverse
+0x06ED78 gfx segment1_dl_6ED78
+0x06ED80 tex IA8 40 8 text_small_points
+0x06EEC0 gfx segment1_dl_6EEC0
+0x06EEC8 tex IA8 40 8 text_small_retire
+0x06F008 viewport segment1_viewport_6F008
+0x06F018 ambient segment1_light_6F018
+0x06F030 gfx segment1_dl_6F030
+0x06F0A8 gfx segment1_dl_6F0A8
+0x06F128 gfx segment1_dl_6F128
+0x06F168 gfx segment1_dl_6F168
+0x06F1B8 gfx segment1_dl_6F1B8
+0x06F208 vtx segment1_vtx_6F208
+0x06F288 vtx segment1_vtx_6F288
+0x06F308 vtx segment1_vtx_6F308
+0x06F388 ambient segment1_light_6F388
+0x06F3A0 gfx segment1_dl_6F3A0
+0x06F408 gfx segment1_dl_6F408
+0x06F488 gfx segment1_dl_6F488
+0x06F508 gfx segment1_dl_6F508
+0x06F510 vtx segment1_vtx_6F510
+0x06F550 gfx segment1_dl_6F550
+0x06F5B0 gfx segment1_dl_6F5B0
+0x06F628 gfx segment1_dl_6F628
+0x06F6A8 ambient segment1_light_6F6A8
+0x06F6C0 gfx segment1_dl_6F6C0
+0x06F728 viewport segment1_viewport_menu_0
+0x06F738 viewport segment1_viewport_menu_1
+0x06F748 gfx segment1_dl_6F748
+0x06F7C8 vtx segment1_vtx_6F7C8
+0x06F808 gfx segment1_dl_6F808
+0x06F8A0 gfx segment1_dl_6F8A0
+0x06F8E8 gfx segment1_dl_6F8E8
+0x06F930 vtx course_background_vertices
+0x06FAF0 gfx segment1_dl_6FAF0
+0x06FB68 u32 segment1_pad_6FB68

@@ -1,0 +1,17 @@
+rom 0x33AD40 0x33B7F0 mio0
+base 0x08010000
+uses segment1
+0x000000 gfx audio_menu_dl_0000
+0x000008 tex IA8 56 10 text_normal_stereo
+0x000238 gfx audio_menu_dl_0238
+0x000240 tex IA8 40 10 text_normal_mono
+0x0003D0 gfx audio_menu_dl_03D0
+0x0003D8 tex IA8 80 10 text_normal_headphone
+0x0006F8 gfx audio_menu_dl_06F8
+0x000700 tex IA8 40 10 text_normal_music
+0x000890 gfx audio_menu_dl_0890
+0x000898 tex IA8 112 10 text_normal_listen_to_music
+0x000CF8 gfx audio_menu_dl_0CF8
+0x000D00 tex IA8 104 10 text_normal_audio_settings
+0x001110 gfx audio_menu_dl_1110
+0x001118 tex IA8 72 18 text_title_audio

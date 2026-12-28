@@ -1,0 +1,13 @@
+rom 0x338470 0x3396A0 mio0
+base 0x08060000
+uses segment1
+0x000000 gfx view_records_dl_0000
+0x000008 tex IA8 8 8 view_records_bar
+0x000048 gfx view_records_dl_0048
+0x000050 tex IA8 176 18 text_title_view_records
+0x000CB0 gfx view_records_dl_0CB0
+0x000CB8 tex IA8 224 16 text_tip_score_ranks
+0x001AB8 gfx view_records_dl_1AB8
+0x001AC0 tex IA8 200 16 text_tip_time_ranks
+0x002740 gfx view_records_dl_2740
+0x002748 tex IA8 224 16 text_tip_reverse_top_times

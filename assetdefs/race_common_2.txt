@@ -1,0 +1,5 @@
+rom 0x313A90 0x317270 mio0
+base 0x08058000
+uses segment1
+0x000000 gfx race_common_2_dl_0000
+0x000008 tex RGBA32 160 40 banner_retire

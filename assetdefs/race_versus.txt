@@ -1,0 +1,9 @@
+rom 0x30EC20 0x313A90 mio0
+base 0x0804C000
+uses segment1
+0x000000 gfx race_versus_dl_0000
+0x000008 tex RGBA32 96 32 banner_lose
+0x003008 gfx race_versus_dl_3008
+0x003010 tex RGBA32 96 32 banner_win
+0x006010 gfx race_versus_dl_6010
+0x006018 tex RGBA32 112 32 banner_draw

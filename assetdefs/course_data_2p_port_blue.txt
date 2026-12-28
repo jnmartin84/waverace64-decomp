@@ -1,0 +1,26 @@
+rom 0x2E2A40 0x2E5FB0 raw
+base 0x80306800
+uses segment1
+0x000000 s32 port_blue_2p_gate_open_side
+0x000004 place port_blue_2p_start_places
+0x000008 buoy port_blue_2p_buoys_normal
+0x000178 buoy port_blue_2p_alt_buoys_normal
+0x0002E8 buoy port_blue_2p_buoys_hard
+0x000460 buoy port_blue_2p_alt_buoys_hard
+0x0005D8 buoy port_blue_2p_buoys_expert
+0x000750 buoy port_blue_2p_alt_buoys_expert
+0x0008C8 ramp port_blue_2p_ramps
+0x0008F0 point port_blue_2p_points
+0x0008F8 wall_grid port_blue_2p_wall_grid_infos
+0x000938 wall port_blue_2p_walls
+0x0016F8 u8 port_blue_2p_wall_lists
+0x001914 s16 port_blue_2p_wall_cells
+0x003014 triangle_grid port_blue_2p_triangle_grid_infos
+0x003050 u16 port_blue_2p_triangle_cells
+0x003054 u16 port_blue_2p_triangle_lists
+0x003058 triangle port_blue_2p_triangles
+0x003098 buoy port_blue_2p_buoys_reverse
+0x003258 buoy port_blue_2p_alt_buoys_reverse
+0x003418 place port_blue_2p_boundary_points
+0x0034E8 object port_blue_2p_objects
+0x00356C u32 course_pad_2p_port_blue_pad_356C

@@ -1,0 +1,20 @@
+rom 0x271E00 0x2789E0 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 32 32 course_shared_drake_lake_tex_0000
+0x000800 tex RGBA16 64 32 course_shared_drake_lake_tex_0800
+0x001800 tex RGBA16 64 32 course_shared_drake_lake_tex_1800
+0x002800 tex RGBA16 32 32 course_shared_drake_lake_tex_2800
+0x003000 tex RGBA16 64 32 course_shared_drake_lake_tex_3000
+0x004000 tex RGBA16 64 32 course_shared_drake_lake_tex_4000
+0x005000 tex RGBA16 64 32 course_shared_drake_lake_tex_5000
+0x006000 tex RGBA16 64 32 course_shared_drake_lake_tex_6000
+0x007000 tex RGBA16 64 32 course_shared_drake_lake_tex_7000
+0x008000 tex RGBA16 32 32 course_shared_drake_lake_tex_8000
+0x008800 tex RGBA16 32 64 course_shared_drake_lake_tex_8800
+0x009800 vtx course_shared_drake_lake_vtx_9800
+0x009840 gfx course_shared_drake_lake_dl_9840
+0x0098B0 gfx course_shared_drake_lake_dl_98B0
+0x0098C0 gfx course_shared_drake_lake_dl_98C0
+0x0098C8 gfx course_shared_drake_lake_dl_98C8
+0x0098D0 tex IA8 32 64 drake_lake_scroll

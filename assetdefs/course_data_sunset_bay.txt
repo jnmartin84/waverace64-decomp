@@ -1,0 +1,33 @@
+rom 0x2B3680 0x2B7920 raw
+base 0x80306800
+uses segment1
+0x000000 s32 sunset_bay_gate_open_side
+0x000004 place sunset_bay_start_places
+0x000008 buoy sunset_bay_buoys_normal
+0x000158 buoy sunset_bay_buoys_hard
+0x0002B0 buoy sunset_bay_buoys_expert
+0x000410 ramp sunset_bay_ramps
+0x000424 point sunset_bay_points
+0x00048C wall_grid sunset_bay_wall_grid_infos
+0x0004CC wall sunset_bay_walls
+0x000CCC u8 sunset_bay_wall_lists
+0x000FA8 s16 sunset_bay_wall_cells
+0x0032A8 triangle_grid sunset_bay_triangle_grid_infos
+0x0032E4 u16 sunset_bay_triangle_cells
+0x003434 u16 sunset_bay_triangle_lists
+0x0035AC triangle sunset_bay_triangles
+0x003DAC place sunset_bay_boundary_points
+0x003EF4 hidden sunset_bay_hidden_points
+0x003F20 object sunset_bay_objects
+0x003F2C u32 course_pad_sunset_bay_pad_3F2C
+0x003F30 buoy sunset_bay_buoys_stunt
+0x003F88 ramp sunset_bay_ramps_stunt
+0x003FA8 ring sunset_bay_rings
+0x004020 point sunset_bay_points_stunt
+0x004028 u32 course_pad_sunset_bay_pad_4028
+0x004030 buoy sunset_bay_buoys_round_intro
+0x0040D8 ramp sunset_bay_ramps_round_intro
+0x0040EC point sunset_bay_points_round_intro
+0x0040F4 u32 course_pad_sunset_bay_pad_40F4
+0x004100 buoy sunset_bay_buoys_reverse
+0x004298 u32 course_pad_sunset_bay_pad_4298

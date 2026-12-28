@@ -1,0 +1,34 @@
+rom 0x3ECC60 0x3EE830 mio0
+base 0x08000000
+uses segment1
+0x000000 vtx animal_3_vtx_0000
+0x000050 vtx animal_3_vtx_0050
+0x000080 vtx animal_3_vtx_0080
+0x000110 vtx animal_3_vtx_0110
+0x000150 vtx animal_3_vtx_0150
+0x0001D0 vtx animal_3_vtx_01D0
+0x000250 vtx animal_3_vtx_0250
+0x0002D0 vtx animal_3_vtx_02D0
+0x000320 vtx animal_3_vtx_0320
+0x000350 vtx animal_3_vtx_0350
+0x0003F0 vtx animal_3_vtx_03F0
+0x000470 tex IA16 8 8 animal_3_tex_0470
+0x0004F0 tex IA16 8 8 animal_3_tex_04F0
+0x000570 tex IA16 8 8 animal_3_tex_0570
+0x0005F0 tex IA16 16 16 animal_3_tex_05F0
+0x0007F0 tex IA16 64 32 animal_3_tex_07F0
+0x0017F0 gfx animal_3_dl_17F0
+0x0019B8 gfx animal_3_dl_19B8
+0x001A38 gfx animal_3_dl_1A38
+0x001AB8 gfx animal_3_dl_1AB8
+0x001B38 gfx animal_3_dl_1B38
+0x001D20 pose animal_3_anim_0_poses
+0x002C74 s16 animal_3_anim_0_part_1
+0x002CE4 s16 animal_3_anim_0_part_2
+0x002D54 s16 animal_3_anim_0_part_3
+0x002DC4 s16 animal_3_anim_0_part_4
+0x002E34 s16 animal_3_anim_0_part_5
+0x002EA4 s16 animal_3_anim_0_part_6
+0x002F14 s16 animal_3_anim_0_part_7
+0x002F84 ptr animal_3_anim_0
+0x002FA8 ptr animal_3_anims

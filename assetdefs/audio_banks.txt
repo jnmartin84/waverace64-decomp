@@ -1,0 +1,4 @@
+# The banks, sequences and samples. They stay a binary file.
+rom 0x40B530 0x7C4C10 bin
+base 0x00000000
+0x000000 u8 audio_banks

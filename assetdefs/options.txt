@@ -1,0 +1,17 @@
+rom 0x336790 0x337780 mio0
+base 0x08000000
+uses segment1
+0x000000 gfx options_dl_0000
+0x000008 tex IA8 104 10 text_normal_change_names
+0x000418 gfx options_dl_0418
+0x000420 tex IA8 96 10 text_normal_view_records
+0x0007E0 gfx options_dl_07E0
+0x0007E8 tex IA8 144 10 text_normal_change_conditions
+0x000D88 gfx options_dl_0D88
+0x000D90 tex IA8 40 10 text_normal_audio
+0x000F20 gfx options_dl_0F20
+0x000F28 tex IA8 168 10 text_normal_erase_course_records
+0x0015B8 gfx options_dl_15B8
+0x0015C0 tex IA8 104 10 text_normal_save_and_load
+0x0019D0 gfx options_dl_19D0
+0x0019D8 tex IA8 104 18 text_title_options

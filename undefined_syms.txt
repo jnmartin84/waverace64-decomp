@@ -1,0 +1,49 @@
+gFadeTransitionDone = gFadeTransition + 0x6;
+gMusicOn = gAudioSettings + 0x4;
+D_801CE76A = gAnimalSlots + 0x2;
+D_801CE76C = gAnimalSlots + 0x4;
+D_801CE76E = gAnimalSlots + 0x6;
+D_801CE770 = gAnimalSlots + 0x8;
+D_801CE774 = gAnimalSlots + 0xC;
+D_801CE776 = gAnimalSlots + 0xE;
+D_801CE778 = gAnimalSlots + 0x10;
+D_801C293C = gRaceRiders + 0x4;
+D_801C2C70 = gRaceRiders + 0x338;
+gChangeNamesTextCopy = gChangeNamesText + 0x10;
+
+/* gScreenGridMtx is a Mtx (main/1050): the word main/5480 stores to. The other two lie in the frames
+   gGfxPools: 0x185E8 bytes into the first (main/3A580), and the second (ovl_A95D0/A95D0) */
+D_8011F8AA = gScreenGridMtx + 0xA;
+D_80137ED0 = gGfxPools + 0x185E8;
+D_801388D0 = gGfxPools + 0x18FE8;
+
+/* gPadInput.unk14, unk18 and unk1C in PadInput_Read (main/24270) */
+D_801AE96C = gPadInput + 0x14;
+D_801AE970 = gPadInput + 0x18;
+D_801AE974 = gPadInput + 0x1C;
+
+/* gSaveData.unk8[0] to [3] and gSaveData.unkC (main/24270), as main/355D0 names them */
+D_801AEA20 = gSaveData + 0x8;
+D_801AEA21 = gSaveData + 0x9;
+D_801AEA22 = gSaveData + 0xA;
+D_801AEA23 = gSaveData + 0xB;
+D_801AEA24 = gSaveData + 0xC;
+
+/* gAiTargetLine.unk18 (main/42670), as main/3AC00 and main/42670 name it, and gEnvs[0].unk108
+   (main/43DA0), as main/43DA0 names it */
+gAiTargetDistance = gAiTargetLine + 0x18;
+gEnvBlend = gEnvs + 0x108;
+
+/* Members of variables of main/4C750, as other files name them: gFurthestRound[1] to [3], gGameSettings.unk4
+   and unk6, gInput[2], and gSegments[8] and [14] */
+gFurthestRoundHard = gFurthestRound + 0x4;
+gFurthestRoundExpert = gFurthestRound + 0x8;
+gFurthestRoundReverse = gFurthestRound + 0xC;
+gGameSettingsPlayers = gGameSettings + 0x4;
+gGameSettingsRiders = gGameSettings + 0x6;
+gMergedInput = gInput + 0x38;
+gSegment8Phys = gSegments + 0x20;
+gSegment14Phys = gSegments + 0x38;
+
+/* gAudioPlayer2.unk5 (main/79B70), as main/79B70 names it */
+gCrowdSfxBase = gAudioPlayer2 + 0x5;

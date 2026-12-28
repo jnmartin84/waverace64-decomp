@@ -1,0 +1,32 @@
+rom 0x2A9F70 0x2B3680 raw
+base 0x80306800
+uses segment1
+0x000000 s32 sunny_beach_gate_open_side
+0x000004 place sunny_beach_start_places
+0x000008 buoy sunny_beach_buoys_normal
+0x0001E8 buoy sunny_beach_buoys_hard
+0x0003A8 buoy sunny_beach_buoys_expert
+0x000578 ramp sunny_beach_ramps
+0x000584 point sunny_beach_points
+0x0005A8 wall_grid sunny_beach_wall_grid_infos
+0x0005E8 wall sunny_beach_walls
+0x000C28 u8 sunny_beach_wall_lists
+0x000DA4 s16 sunny_beach_wall_cells
+0x0029A4 triangle_grid sunny_beach_triangle_grid_infos
+0x0029E0 u16 sunny_beach_triangle_cells
+0x004BE0 u16 sunny_beach_triangle_lists
+0x0057C0 triangle sunny_beach_triangles
+0x009180 place sunny_beach_boundary_points
+0x009220 object sunny_beach_objects
+0x0092CC hidden sunny_beach_hidden_points
+0x0092EC u32 course_pad_sunny_beach_pad_92EC
+0x0092F0 buoy sunny_beach_buoys_stunt
+0x009398 ramp sunny_beach_ramps_stunt
+0x0093AC ring sunny_beach_rings
+0x009448 point sunny_beach_points_stunt
+0x009468 u32 course_pad_sunny_beach_pad_9468
+0x009470 buoy sunny_beach_buoys_round_intro
+0x009518 ramp sunny_beach_ramps_round_intro
+0x009538 point sunny_beach_points_round_intro
+0x00954C u32 course_pad_sunny_beach_pad_954C
+0x009550 buoy sunny_beach_buoys_reverse

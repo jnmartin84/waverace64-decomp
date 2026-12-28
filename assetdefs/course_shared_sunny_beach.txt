@@ -1,0 +1,32 @@
+rom 0x257D40 0x2631D0 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 64 32 course_shared_sunny_beach_tex_0000
+0x001000 tex RGBA16 32 32 course_shared_sunny_beach_tex_1000
+0x001800 tex RGBA16 64 32 course_shared_sunny_beach_tex_1800
+0x002800 tex RGBA16 64 32 course_shared_sunny_beach_tex_2800
+0x003800 tex RGBA16 64 32 course_shared_sunny_beach_tex_3800
+0x004800 tex RGBA16 64 32 course_shared_sunny_beach_tex_4800
+0x005800 tex RGBA16 128 16 course_shared_sunny_beach_tex_5800
+0x006800 tex RGBA16 64 32 course_shared_sunny_beach_tex_6800
+0x007800 tex RGBA16 64 32 course_shared_sunny_beach_tex_7800
+0x008800 tex RGBA16 64 32 course_shared_sunny_beach_tex_8800
+0x009800 tex RGBA16 64 32 course_shared_sunny_beach_tex_9800
+0x00A800 tex RGBA16 64 32 course_shared_sunny_beach_tex_A800
+0x00B800 tex RGBA16 64 32 course_shared_sunny_beach_tex_B800
+0x00C800 tex RGBA16 32 32 course_shared_sunny_beach_tex_C800
+0x00D000 tex RGBA16 64 32 course_shared_sunny_beach_tex_D000
+0x00E000 tex RGBA16 64 32 course_shared_sunny_beach_tex_E000
+0x00F000 tex RGBA16 64 32 course_shared_sunny_beach_tex_F000
+0x010000 tex RGBA16 32 32 course_shared_sunny_beach_tex_10000
+0x010800 tex RGBA16 32 64 course_shared_sunny_beach_tex_10800
+0x011800 tex RGBA16 32 32 course_shared_sunny_beach_tex_11800
+0x012000 tex RGBA16 64 32 course_shared_sunny_beach_tex_12000
+0x013000 tex RGBA16 64 32 course_shared_sunny_beach_tex_13000
+0x014000 tex RGBA16 32 32 course_shared_sunny_beach_tex_14000
+0x014800 tex RGBA16 32 32 course_shared_sunny_beach_tex_14800
+0x015000 tex RGBA16 16 16 course_shared_sunny_beach_tex_15000
+0x015200 tex RGBA16 32 32 course_shared_sunny_beach_tex_15200
+0x015A00 tex RGBA16 64 32 course_shared_sunny_beach_tex_15A00
+0x016A00 tex RGBA16 32 32 course_shared_sunny_beach_tex_16A00
+0x017200 tex RGBA16 32 32 course_shared_sunny_beach_tex_17200

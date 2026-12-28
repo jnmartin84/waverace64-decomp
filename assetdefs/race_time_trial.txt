@@ -1,0 +1,5 @@
+rom 0x31CF40 0x320D10 mio0
+base 0x08049000
+uses segment1
+0x000000 gfx race_time_trial_dl_0000
+0x000008 tex RGBA32 204 30 banner_new_record

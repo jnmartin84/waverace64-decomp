@@ -1,0 +1,44 @@
+rom 0x289570 0x295DB0 mio0
+base 0x0E000000
+uses segment1
+0x000000 tex RGBA16 64 32 course_shared_southern_island_tex_0000
+0x001000 tex RGBA16 64 32 course_shared_southern_island_tex_1000
+0x002000 tex RGBA16 128 16 course_shared_southern_island_tex_2000
+0x003000 tex RGBA16 64 32 course_shared_southern_island_tex_3000
+0x004000 tex RGBA16 64 32 course_shared_southern_island_tex_4000
+0x005000 tex RGBA16 64 32 course_shared_southern_island_tex_5000
+0x006000 tex RGBA16 64 32 course_shared_southern_island_tex_6000
+0x007000 tex RGBA16 32 64 course_shared_southern_island_tex_7000
+0x008000 tex RGBA16 32 32 course_shared_southern_island_tex_8000
+0x008800 tex RGBA16 64 32 course_shared_southern_island_tex_8800
+0x009800 tex RGBA16 64 32 course_shared_southern_island_tex_9800
+0x00A800 tex RGBA16 64 32 course_shared_southern_island_tex_A800
+0x00B800 tex RGBA16 32 32 course_shared_southern_island_tex_B800
+0x00C000 tex RGBA16 64 32 course_shared_southern_island_tex_C000
+0x00D000 tex RGBA16 64 32 course_shared_southern_island_tex_D000
+0x00E000 tex RGBA16 64 32 course_shared_southern_island_tex_E000
+0x00F000 tex RGBA16 32 32 course_shared_southern_island_tex_F000
+0x00F800 tex RGBA16 32 32 course_shared_southern_island_tex_F800
+0x010000 tex RGBA16 16 16 course_shared_southern_island_tex_10000
+0x010200 tex RGBA16 32 32 course_shared_southern_island_tex_10200
+0x010A00 tex RGBA16 32 64 course_shared_southern_island_tex_10A00
+0x011A00 tex RGBA16 32 64 course_shared_southern_island_tex_11A00
+0x012A00 tex RGBA16 32 64 course_shared_southern_island_tex_12A00
+0x013A00 tex RGBA16 64 32 course_shared_southern_island_tex_13A00
+0x014A00 tex RGBA16 32 64 course_shared_southern_island_tex_14A00
+0x015A00 tex RGBA16 32 64 course_shared_southern_island_tex_15A00
+0x016A00 tex RGBA16 32 32 course_shared_southern_island_tex_16A00
+0x017200 tex RGBA16 32 64 course_shared_southern_island_tex_17200
+0x018200 tex RGBA16 64 32 course_shared_southern_island_tex_18200
+0x019200 tex RGBA16 32 32 course_shared_southern_island_tex_19200
+0x019A00 tex RGBA16 64 32 course_shared_southern_island_tex_19A00
+0x01AA00 tex RGBA16 32 32 course_shared_southern_island_tex_1AA00
+0x01B200 vtx course_shared_southern_island_vtx_1B200
+0x01B3A0 vtx course_shared_southern_island_vtx_1B3A0
+0x01B460 vtx course_shared_southern_island_vtx_1B460
+0x01B4E0 vtx course_shared_southern_island_vtx_1B4E0
+0x01B5C0 gfx course_shared_southern_island_dl_1B5C0
+0x01B660 gfx course_shared_southern_island_dl_1B660
+0x01B678 gfx course_shared_southern_island_dl_1B678
+0x01B7D0 gfx course_shared_southern_island_dl_1B7D0
+0x01B7E8 lights1 course_shared_southern_island_lights_1B7E8
